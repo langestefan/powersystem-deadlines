@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//powersystemdeadlines.org//powersystem-deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DTU PES Summer School 2027 deadlines
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-CALDESC:Deadlines and dates for DTU Power and Energy Systems Summer Sc
+ hool 2027.
+SOURCE;VALUE=URI:https://powersystemdeadlines.org/preview/pr-40/conference/
+ dtu-pes-summer-school27.ics
+BEGIN:VEVENT
+UID:dtu-pes-summer-school27-application@powersystemdeadlines.org
+DTSTAMP:20261209T223802Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+TRANSP:TRANSPARENT
+SUMMARY:DTU PES Summer School 2027: Application (23:59 CET)
+DESCRIPTION:DTU Power and Energy Systems Summer School (DTU PES Summer Scho
+ ol 2027)\n\nApplication: 29 Jan 2027\, 23:59 CET\n\nSchool: May 23-28\, 20
+ 27\nLocation: Kongens Lyngby\, Denmark\nVenue: DTU Lyngby Campus\, with on
+ e day at DTU Risø\n\nAll dates:\n  Application: 29 Jan 2027\, 23:59 CET\n
+   Notification of acceptance: 12 Feb 2027\, 23:59 UTC+12 (assumed)\n  Paym
+ ent of the fee: 26 Feb 2027\, 23:59 UTC+12 (assumed)\n\nThe call for paper
+ s states no timezone. This is counted as UTC+12\, the earliest it could pl
+ ausibly mean\, so the countdown runs out before the real deadline rather t
+ han after it.\n\n10th edition. 2.5 ECTS. Fee 7\,000 DKK for MSc and PhD st
+ udents\, 9\,500 DKK for academia and SMEs\, 16\,000 DKK for large companie
+ s\; it covers lunches\, the social programme and the bus to Risø\, not tr
+ avel or accommodation. Applications open 12 November 2026\, through the fo
+ rm on the apply page.\n\nWebsite: https://energy-markets-school.dk/school-
+ 2027/\nDetails: https://powersystemdeadlines.org/preview/pr-40/conference/
+ dtu-pes-summer-school27
+LOCATION:Kongens Lyngby\, Denmark
+URL;VALUE=URI:https://energy-markets-school.dk/school-2027/
+CATEGORIES:Energy Markets,Power Systems,Computation & Optimization
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dtu-pes-summer-school27-notification@powersystemdeadlines.org
+DTSTAMP:20261209T223802Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+TRANSP:TRANSPARENT
+SUMMARY:DTU PES Summer School 2027: Notification of acceptance (23:59 UTC+1
+ 2 (assumed))
+DESCRIPTION:DTU Power and Energy Systems Summer School (DTU PES Summer Scho
+ ol 2027)\n\nNotification of acceptance: 12 Feb 2027\, 23:59 UTC+12 (assume
+ d)\n\nSchool: May 23-28\, 2027\nLocation: Kongens Lyngby\, Denmark\nVenue:
+  DTU Lyngby Campus\, with one day at DTU Risø\n\nAll dates:\n  Applicatio
+ n: 29 Jan 2027\, 23:59 CET\n  Notification of acceptance: 12 Feb 2027\, 23
+ :59 UTC+12 (assumed)\n  Payment of the fee: 26 Feb 2027\, 23:59 UTC+12 (as
+ sumed)\n\nThe call for papers states no timezone. This is counted as UTC+1
+ 2\, the earliest it could plausibly mean\, so the countdown runs out befor
+ e the real deadline rather than after it.\n\n10th edition. 2.5 ECTS. Fee 7
+ \,000 DKK for MSc and PhD students\, 9\,500 DKK for academia and SMEs\, 16
+ \,000 DKK for large companies\; it covers lunches\, the social programme a
+ nd the bus to Risø\, not travel or accommodation. Applications open 12 No
+ vember 2026\, through the form on the apply page.\n\nWebsite: https://ener
+ gy-markets-school.dk/school-2027/\nDetails: https://powersystemdeadlines.o
+ rg/preview/pr-40/conference/dtu-pes-summer-school27
+LOCATION:Kongens Lyngby\, Denmark
+URL;VALUE=URI:https://energy-markets-school.dk/school-2027/
+CATEGORIES:Energy Markets,Power Systems,Computation & Optimization
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dtu-pes-summer-school27-payment@powersystemdeadlines.org
+DTSTAMP:20261209T223802Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+TRANSP:TRANSPARENT
+SUMMARY:DTU PES Summer School 2027: Payment of the fee (23:59 UTC+12 (assum
+ ed))
+DESCRIPTION:DTU Power and Energy Systems Summer School (DTU PES Summer Scho
+ ol 2027)\n\nPayment of the fee: 26 Feb 2027\, 23:59 UTC+12 (assumed)\n\nSc
+ hool: May 23-28\, 2027\nLocation: Kongens Lyngby\, Denmark\nVenue: DTU Lyn
+ gby Campus\, with one day at DTU Risø\n\nAll dates:\n  Application: 29 Ja
+ n 2027\, 23:59 CET\n  Notification of acceptance: 12 Feb 2027\, 23:59 UTC+
+ 12 (assumed)\n  Payment of the fee: 26 Feb 2027\, 23:59 UTC+12 (assumed)\n
+ \nThe call for papers states no timezone. This is counted as UTC+12\, the 
+ earliest it could plausibly mean\, so the countdown runs out before the re
+ al deadline rather than after it.\n\n10th edition. 2.5 ECTS. Fee 7\,000 DK
+ K for MSc and PhD students\, 9\,500 DKK for academia and SMEs\, 16\,000 DK
+ K for large companies\; it covers lunches\, the social programme and the b
+ us to Risø\, not travel or accommodation. Applications open 12 November 2
+ 026\, through the form on the apply page.\n\nWebsite: https://energy-marke
+ ts-school.dk/school-2027/\nDetails: https://powersystemdeadlines.org/previ
+ ew/pr-40/conference/dtu-pes-summer-school27
+LOCATION:Kongens Lyngby\, Denmark
+URL;VALUE=URI:https://energy-markets-school.dk/school-2027/
+CATEGORIES:Energy Markets,Power Systems,Computation & Optimization
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dtu-pes-summer-school27-event@powersystemdeadlines.org
+DTSTAMP:20261209T223802Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270529
+TRANSP:TRANSPARENT
+SUMMARY:DTU PES Summer School 2027
+DESCRIPTION:DTU Power and Energy Systems Summer School (DTU PES Summer Scho
+ ol 2027)\n\nSchool: May 23-28\, 2027\nLocation: Kongens Lyngby\, Denmark\n
+ Venue: DTU Lyngby Campus\, with one day at DTU Risø\n\nAll dates:\n  Appl
+ ication: 29 Jan 2027\, 23:59 CET\n  Notification of acceptance: 12 Feb 202
+ 7\, 23:59 UTC+12 (assumed)\n  Payment of the fee: 26 Feb 2027\, 23:59 UTC+
+ 12 (assumed)\n\nThe call for papers states no timezone. This is counted as
+  UTC+12\, the earliest it could plausibly mean\, so the countdown runs out
+  before the real deadline rather than after it.\n\n10th edition. 2.5 ECTS.
+  Fee 7\,000 DKK for MSc and PhD students\, 9\,500 DKK for academia and SME
+ s\, 16\,000 DKK for large companies\; it covers lunches\, the social progr
+ amme and the bus to Risø\, not travel or accommodation. Applications open
+  12 November 2026\, through the form on the apply page.\n\nWebsite: https:
+ //energy-markets-school.dk/school-2027/\nDetails: https://powersystemdeadl
+ ines.org/preview/pr-40/conference/dtu-pes-summer-school27
+LOCATION:DTU Lyngby Campus\, with one day at DTU Risø\, Kongens Lyngby\, D
+ enmark
+URL;VALUE=URI:https://energy-markets-school.dk/school-2027/
+CATEGORIES:Energy Markets,Power Systems,Computation & Optimization
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
