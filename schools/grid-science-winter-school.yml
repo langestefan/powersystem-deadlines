@@ -1,0 +1,42 @@
+name: Grid Science Winter School
+full_name: Grid Science Winter School and Conference
+link: https://web.cvent.com/event/d6dcb6c5-dee0-4a22-b782-873001f3fed4/summary
+society:
+  - Other
+frequency: biennial
+tags:
+  - power-systems
+  - computation-optimization
+  - control
+description: >-
+  Los Alamos National Laboratory's school on the theory and algorithms of
+  electrical and interdependent energy networks: AI, optimization and control
+  for energy systems. Three days of lectures for 30-40 graduate students and
+  postdocs, chosen by application, followed by a two-day conference. Funded by
+  the US Department of Energy's Office of Electricity.
+
+editions:
+  - year: 2027
+    id: grid-science-winter-school27
+    city: Santa Fe
+    country: USA
+    venue: Eldorado Hotel and Spa
+    date: January 11-15, 2027
+    verified: 2026-12-09
+    start: 2027-01-11
+    end: 2027-01-15
+    format: in-person
+    deadlines:
+      - type: application
+        label: Scholarship application
+        date: '2026-10-09 23:59:00'
+      - type: notification
+        label: Scholarship decision
+        date: '2026-10-30 23:59:59'
+    note: >-
+      7th edition. Every student attendee presents a poster; the best become
+      contributed talks. Scholarships, applied for during registration with a
+      poster abstract and CV, refund the registration fee and cover lodging and
+      up to $2000 of travel; LANL staff and students are not eligible. The
+      Eldorado's group rate of $205 a night is available until 14 December
+      2026, with group code "LANL 2027 Grid".

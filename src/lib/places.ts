@@ -61,6 +61,7 @@ const PLACES: Record<string, LatLon> = {
   'Sacramento, USA': [38.58, -121.49],
   'Salt Lake City, USA': [40.76, -111.89],
   'San Francisco, USA': [37.77, -122.42],
+  'Santa Fe, USA': [35.69, -105.94],
   'Urbana-Champaign, USA': [40.11, -88.23],
   'Vancouver, Canada': [49.28, -123.12],
   'Waikoloa, USA': [19.94, -155.79],
