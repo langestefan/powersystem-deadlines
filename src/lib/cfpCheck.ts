@@ -288,6 +288,8 @@ const DEADLINE_KINDS: ReadonlyArray<{ kind: string; words: RegExp; types: RegExp
     types: /^presentation_upload$/,
   },
   { kind: 'registration', words: /\bregistrations?\b/i, types: /_registration$/ },
+  { kind: 'payment', words: /\bpayments?\b/i, types: /^payment$/ },
+  { kind: 'application', words: /\bapplications?\b/i, types: /^application$/ },
   { kind: 'tutorial', words: /\btutorials?\b/i, types: /^tutorial_proposal$/ },
   { kind: 'panel', words: /\bpanels?\b/i, types: /^panel_proposal$/ },
   {

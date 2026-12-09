@@ -33,10 +33,17 @@ as usual (`type: poster`, `type: abstract`); a registration deadline is `type: e
 Give `start:` and `end:` whenever the dates are known: an event without a deadline counts down to
 its start.
 
+Summer and winter schools go in [`schools/`](schools/): copy
+[`schools/_TEMPLATE.yml`](schools/_TEMPLATE.yml) to `schools/<slug>.yml`. Schools are listed on
+`/schools`, ordered by when they take place. The application deadline is `type: application`
+(it drives the countdown), and a deadline to pay and confirm the place is `type: payment`. Once
+applications close, the card counts down to the school's start.
+
 An event (or a conference) can list its programme under `program:`, in order and in the venue's
 local time. Each slot needs a quoted `time` (`'09:15'`) and a `session` (`Presentation`, `Break`,
 as the programme words it), and may add a `title`, a `speaker` and `details`. It is shown on the
-edition page.
+edition page. A programme over several days gives every slot a `day:` (`2027-05-24`), and the page
+shows one heading per day; validation checks that each day falls within `start:` and `end:`.
 
 ## Adding a new year to a conference that is already listed
 
@@ -114,7 +121,7 @@ deadlines:
   `abstract` · `paper` · `notification` · `rebuttal_start` · `rebuttal_end` · `camera_ready` ·
   `early_registration` · `author_registration` · `tutorial_proposal` · `panel_proposal` ·
   `workshop_proposal` · `session_proposal` (invited or special session) · `poster` ·
-  `presentation_upload`
+  `presentation_upload` · `application` · `payment` (both for schools)
 
   The headline countdown uses the soonest deadline that is something an author has to *submit*, so
   a notification date never hides a paper deadline.

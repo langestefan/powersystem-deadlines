@@ -1,0 +1,156 @@
+---
+import { formatSlotLength, programDays, type ConferenceEdition } from '@/lib/conferences';
+import { PROGRAM_SLOT_STYLES } from '@/lib/taxonomy';
+
+/**
+ * An edition's programme as a linear schedule: one card per slot, with its start
+ * and length in a coloured block on the left (solid for talks, tinted for other
+ * sessions, grey for breaks) and what happens on the right.
+ *
+ * A programme over several days gets day tabs. Server-rendered first, like the
+ * rest of the site: without JavaScript every day is shown under its heading and
+ * the tabs are links to them; the one inline script below turns them into tabs
+ * that show one day at a time, opening on today when the school is under way.
+ */
+interface Props {
+  edition: ConferenceEdition;
+}
+
+const { edition } = Astro.props;
+const days = programDays(edition);
+const tabbed = days.length > 1 && days.every((group) => group.day);
+const panelId = (day?: string) => `programme-${day}`;
+---
+
+<div data-program class="group">
+  {
+    tabbed && (
+      <nav class="-mx-4 mb-4 overflow-x-auto border-b px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        <div class="flex gap-1" data-program-tabs>
+          {days.map((group) => (
+            <a
+              href={`#${panelId(group.day)}`}
+              id={`${panelId(group.day)}-tab`}
+              data-program-tab={group.day}
+              class="-mb-px shrink-0 border-b-2 border-transparent px-2.5 py-2 text-xs font-medium tracking-wide whitespace-nowrap text-muted-foreground uppercase transition-colors hover:text-foreground aria-selected:border-primary aria-selected:text-primary"
+            >
+              {group.shortHeading}
+            </a>
+          ))}
+        </div>
+      </nav>
+    )
+  }
+
+  <div class="space-y-6">
+    {
+      days.map((group) => (
+        <div id={tabbed ? panelId(group.day) : undefined} data-program-day={group.day} class="scroll-mt-28">
+          {group.heading && (
+            <h3 class="mb-2 text-sm font-semibold group-data-tabs:sr-only">
+              <time datetime={group.day}>{group.heading}</time>
+            </h3>
+          )}
+          <ol class="space-y-1.5">
+            {group.items.map((item) => {
+              const style = PROGRAM_SLOT_STYLES[item.kind];
+              const isBreak = item.kind === 'break';
+              return (
+                <li class:list={['flex overflow-hidden rounded-md text-sm', style.card]}>
+                  <div
+                    class:list={[
+                      'flex w-16 shrink-0 flex-col items-center justify-center px-1 text-center',
+                      isBreak ? 'py-1.5' : 'py-2.5',
+                      style.block,
+                    ]}
+                  >
+                    <time class="font-semibold tabular-nums">{item.time}</time>
+                    {item.minutes && (
+                      <span class="text-xs tabular-nums opacity-80">
+                        {formatSlotLength(item.minutes)}
+                      </span>
+                    )}
+                  </div>
+                  <div
+                    class:list={[
+                      'min-w-0 flex-1 px-3 wrap-break-word',
+                      isBreak ? 'self-center py-1.5' : 'py-2.5',
+                    ]}
+                  >
+                    {item.title ? (
+                      <>
+                        <p class="font-medium">{item.title}</p>
+                        {item.speaker && <p class="mt-0.5 text-muted-foreground">{item.speaker}</p>}
+                        {item.details && <p class="mt-0.5 text-muted-foreground">{item.details}</p>}
+                        <p class:list={['mt-1.5 text-xs font-medium', style.label]}>{item.session}</p>
+                      </>
+                    ) : (
+                      <>
+                        <p class:list={[isBreak ? 'text-muted-foreground' : 'font-medium']}>
+                          {item.session}
+                        </p>
+                        {item.speaker && <p class="mt-0.5 text-muted-foreground">{item.speaker}</p>}
+                        {item.details && (
+                          <p class="mt-0.5 text-xs text-muted-foreground">{item.details}</p>
+                        )}
+                      </>
+                    )}
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      ))
+    }
+  </div>
+</div>
+
+<script>
+  // Day tabs over the server-rendered days: one listener per programme, no
+  // re-rendering. Without this script every day simply stays visible.
+  for (const program of document.querySelectorAll<HTMLElement>('[data-program]')) {
+    const tabs = [...program.querySelectorAll<HTMLAnchorElement>('[data-program-tab]')];
+    if (tabs.length < 2) continue;
+    const panels = tabs.map((tab) => document.getElementById(tab.hash.slice(1))!);
+
+    program.dataset.tabs = '';
+    tabs[0]!.parentElement!.setAttribute('role', 'tablist');
+    tabs.forEach((tab, i) => {
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-controls', panels[i]!.id);
+      panels[i]!.setAttribute('role', 'tabpanel');
+      panels[i]!.setAttribute('aria-labelledby', tab.id);
+    });
+
+    const select = (index: number, focus = false) => {
+      tabs.forEach((tab, i) => {
+        tab.setAttribute('aria-selected', String(i === index));
+        tab.tabIndex = i === index ? 0 : -1;
+        panels[i]!.hidden = i !== index;
+      });
+      if (focus) tabs[index]!.focus();
+      tabs[index]!.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    };
+
+    // Open on the linked day, else today if the programme includes it, else the first day.
+    const today = new Date().toLocaleDateString('sv-SE'); // YYYY-MM-DD, local
+    const fromHash = tabs.findIndex((tab) => tab.hash === location.hash);
+    const fromToday = tabs.findIndex((tab) => tab.dataset.programTab === today);
+    select(fromHash >= 0 ? fromHash : Math.max(fromToday, 0));
+
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', (event) => {
+        event.preventDefault();
+        select(i);
+        history.replaceState(null, '', tab.hash);
+      });
+      tab.addEventListener('keydown', (event) => {
+        const step = event.key === 'ArrowRight' ? 1 : event.key === 'ArrowLeft' ? -1 : 0;
+        if (!step) return;
+        event.preventDefault();
+        select((i + step + tabs.length) % tabs.length, true);
+      });
+    });
+  }
+</script>

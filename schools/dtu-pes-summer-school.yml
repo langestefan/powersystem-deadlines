@@ -1,0 +1,246 @@
+name: DTU PES Summer School
+full_name: DTU Power and Energy Systems Summer School
+link: https://wind.dtu.dk/Education/Summer-Winter-Schools/Power-and-Energy-Systems-Summer-School
+society:
+  - Other
+frequency: annual
+tags:
+  - energy-markets
+  - power-systems
+  - computation-optimization
+description: >-
+  An intensive week at the Technical University of Denmark on power systems
+  and electricity markets, with machine learning and optimization for energy
+  systems: talks by leading researchers and industry, a poster session and
+  panels. Open to PhD students, postdocs, researchers, industry professionals
+  and final-year MSc students; held every year since 2016.
+
+editions:
+  - year: 2027
+    id: dtu-pes-summer-school27
+    link: https://energy-markets-school.dk/school-2027/
+    # The deadlines are on the apply page, which the daily check does not find on its own.
+    check_links:
+      - https://energy-markets-school.dk/school-2027/apply/
+    city: Kongens Lyngby
+    country: Denmark
+    venue: DTU Lyngby Campus, with one day at DTU Risø
+    date: May 23-28, 2027
+    verified: 2026-12-09
+    start: 2027-05-23
+    end: 2027-05-28
+    format: in-person
+    deadlines:
+      - type: application
+        label: Application
+        date: '2027-01-29 23:59:00'
+        timezone: CET
+      - type: notification
+        label: Notification of acceptance
+        date: '2027-02-12 23:59:59'
+      - type: payment
+        label: Payment of the fee
+        date: '2027-02-26 23:59:59'
+    note: >-
+      10th edition, on energy markets and analytics: coordination through
+      design, algorithms and information. Welcome reception on Sunday evening
+      in central Copenhagen. 2.5 ECTS. Fee 7,000 DKK for MSc and PhD students,
+      9,500 DKK for academia and SMEs, 16,000 DKK for large companies; it
+      covers lunches, the social programme and the bus to Risø, not travel or
+      accommodation. Applications open 12 November 2026, through the form on
+      the apply page.
+    # From the timetable PDF on energy-markets-school.dk/school-2027/program/.
+    # It is a grid without printed times, so each start is read off its row.
+    program:
+      - day: 2027-05-23
+        time: '14:15'
+        session: Introduction
+      - day: 2027-05-23
+        time: '14:45'
+        session: Poster Session I
+      - day: 2027-05-23
+        time: '15:30'
+        session: Coffee break
+      - day: 2027-05-23
+        time: '15:45'
+        session: Poster Session II
+      - day: 2027-05-23
+        time: '16:30'
+        session: Transport
+        details: 'Bus from DTU Lyngby to the welcome reception in central Copenhagen'
+      - day: 2027-05-23
+        time: '17:30'
+        session: Welcome reception
+        details: 'Central Copenhagen, venue TBD; until 20:00'
+      - day: 2027-05-24
+        time: '09:00'
+        session: Keynote
+        title: '50 Years of Market Design Theory & Experience in the US: The Challenge of Supporting Investment with Spot Prices'
+        speaker: Ben Hobbs
+      - day: 2027-05-24
+        time: '10:30'
+        session: Coffee break
+      - day: 2027-05-24
+        time: '10:45'
+        session: Keynote
+        title: 'The European Electricity Market Model: Achievements, Emerging Challenges and Regulatory Responses'
+        speaker: Clara Poletti
+      - day: 2027-05-24
+        time: '12:15'
+        session: Lunch
+      - day: 2027-05-24
+        time: '13:15'
+        session: Keynote
+        title: 'Information is in Control'
+        speaker: Munther Dahleh
+      - day: 2027-05-24
+        time: '14:45'
+        session: Coffee break
+      - day: 2027-05-24
+        time: '15:00'
+        session: Keynote Panel
+      - day: 2027-05-24
+        time: '15:45'
+        session: Poster Session III
+      - day: 2027-05-24
+        time: '16:30'
+        session: Coffee break
+      - day: 2027-05-24
+        time: '16:45'
+        session: Poster Session IV
+      - day: 2027-05-25
+        time: '09:00'
+        session: Excellence Scholarship Presentation
+      - day: 2027-05-25
+        time: '09:30'
+        session: Lecture
+        title: 'Congestion Management in Electricity Markets (1/2)'
+        speaker: Mette Bjørndal
+      - day: 2027-05-25
+        time: '10:30'
+        session: Coffee break
+      - day: 2027-05-25
+        time: '10:45'
+        session: Lecture
+        title: 'Congestion Management in Electricity Markets (2/2)'
+        speaker: Mette Bjørndal
+      - day: 2027-05-25
+        time: '12:00'
+        session: Lunch
+      - day: 2027-05-25
+        time: '13:30'
+        session: Lecture
+        title: 'Long-Duration Energy Storage: Investment Challenges and Hedging Contracts (1/2)'
+        speaker: Elina Spyrou
+      - day: 2027-05-25
+        time: '14:45'
+        session: Coffee break
+      - day: 2027-05-25
+        time: '15:00'
+        session: Lecture
+        title: 'Long-Duration Energy Storage: Investment Challenges and Hedging Contracts (2/2)'
+        speaker: Elina Spyrou
+      - day: 2027-05-25
+        time: '16:00'
+        session: Coffee break
+      - day: 2027-05-25
+        time: '16:15'
+        session: Lecture
+        title: 'Trustworthy Foundation Models for Power Grids'
+        speaker: Spyros Chatzivasileiadis
+      - day: 2027-05-26
+        time: '08:30'
+        session: Transport
+        details: 'Bus from Copenhagen Bus Terminal to DTU Risø Campus. The day is at DTU Risø, Building 112, Auditorium Niels Bohr.'
+      - day: 2027-05-26
+        time: '10:00'
+        session: Coffee break
+      - day: 2027-05-26
+        time: '10:30'
+        session: Lecture
+        title: 'Algorithmic Trading and Multi-Market Strategies for Battery Storage in Short-Term Electricity Markets (1/2)'
+        speaker: David Wozabal
+      - day: 2027-05-26
+        time: '11:30'
+        session: Coffee break
+      - day: 2027-05-26
+        time: '11:45'
+        session: Lecture
+        title: 'Algorithmic Trading and Multi-Market Strategies for Battery Storage in Short-Term Electricity Markets (2/2)'
+        speaker: David Wozabal
+      - day: 2027-05-26
+        time: '13:00'
+        session: Lunch
+      - day: 2027-05-26
+        time: '14:30'
+        session: Lab Visits
+        details: 'DTU Risø Campus: Syslab and Hybrid Power Plant'
+      - day: 2027-05-26
+        time: '16:00'
+        session: Transport
+        details: 'Bus from DTU Risø Campus to the social event at Tivoli Gardens and Anarkist Bar'
+      - day: 2027-05-27
+        time: '09:00'
+        session: Best Poster Presentation I
+      - day: 2027-05-27
+        time: '09:30'
+        session: Lecture
+        title: 'Algorithmic Collusion in Short-Term Trading, Learning Dynamics, and Market Outcomes (1/2)'
+        speaker: Ibrahim Abada
+      - day: 2027-05-27
+        time: '10:30'
+        session: Coffee break
+      - day: 2027-05-27
+        time: '10:45'
+        session: Lecture
+        title: 'Algorithmic Collusion in Short-Term Trading, Learning Dynamics, and Market Outcomes (2/2)'
+        speaker: Ibrahim Abada
+      - day: 2027-05-27
+        time: '12:00'
+        session: Lunch
+      - day: 2027-05-27
+        time: '13:30'
+        session: Lecture
+        title: 'Data Privacy and Fairness (tentative) (1/2)'
+        speaker: Rachel Cummings
+      - day: 2027-05-27
+        time: '14:45'
+        session: Coffee break
+      - day: 2027-05-27
+        time: '15:00'
+        session: Lecture
+        title: 'Data Privacy and Fairness (tentative) (2/2)'
+        speaker: Rachel Cummings
+      - day: 2027-05-27
+        time: '16:00'
+        session: Coffee break
+      - day: 2027-05-27
+        time: '16:15'
+        session: Lecture
+        title: 'PPA Design: Bargaining over Contracts and Sharing Imbalance Costs'
+        speaker: 'L. Mitridati & J. Kazempour'
+      - day: 2027-05-28
+        time: '09:00'
+        session: Best Poster Presentation II
+      - day: 2027-05-28
+        time: '09:30'
+        session: Lecture
+        title: 'Learning on Shared and Uncertain Data: Privacy-Preserving and Resilient Methods for Forecasting and Market Participation (1/2)'
+        speaker: 'G. Kariniotakis & S. Camal'
+      - day: 2027-05-28
+        time: '10:30'
+        session: Coffee break
+      - day: 2027-05-28
+        time: '10:45'
+        session: Lecture
+        title: 'Learning on Shared and Uncertain Data: Privacy-Preserving and Resilient Methods for Forecasting and Market Participation (2/2)'
+        speaker: 'G. Kariniotakis & S. Camal'
+      - day: 2027-05-28
+        time: '12:00'
+        session: Lunch
+      - day: 2027-05-28
+        time: '13:30'
+        session: Conclusion
+      - day: 2027-05-28
+        time: '14:30'
+        session: Friday Bar

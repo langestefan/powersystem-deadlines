@@ -94,7 +94,8 @@ editions:
       Third edition, on grid flexibility. Free; registration required.
 
     # Optional: the programme, in order, in the venue's local time. Quote each
-    # time. Only `time` and `session` are required; `session` is the kind of
+    # time. For an event over several days, add `day: YYYY-MM-DD` to every slot.
+    # Only `time` and `session` are required; `session` is the kind of
     # slot as the programme words it (Presentation, Break, Panel discussion).
     program:
       - time: '09:30'

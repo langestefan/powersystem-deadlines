@@ -38,7 +38,7 @@ npm run check-cfps -- --only dpsp-europe27 --dump /tmp/cfp   # one edition, keep
 Data flows one way: YAML → content-collection schema → flattened editions → pages and feeds.
 
 ```
-conferences/*.yml, events/*.yml   one file per SERIES, one entry per year under `editions:`
+conferences/, events/, schools/*.yml   one file per SERIES, one entry per year under `editions:`
   ↓ validated by
 src/content.config.ts          the Zod schema; a violation fails `astro build`, so CI rejects bad YAML
   ↓ read by
@@ -96,16 +96,23 @@ Layer boundaries that exist on purpose, and should stay:
   domain-free HTML → text and "call for papers" link discovery it reads from. Both are pure;
   `scripts/check-cfps.ts` does the fetching.
 
-A series' `kind` is `conference` or `event` (research meetings, PhD days), and the **directory
-decides it**: `conferences/` or `events/`, each its own content collection with its own
-`_TEMPLATE.yml`. There is no `kind:` field in the YAML; `validate.ts` rejects one, and a file name
+A series' `kind` is `conference`, `event` (research meetings, PhD days) or `school` (summer and
+winter schools), and the **directory decides it**: `conferences/`, `events/` or `schools/`, each
+its own content collection with its own `_TEMPLATE.yml`. There is no `kind:` field in the YAML; `validate.ts` rejects one, and a file name
 used in both directories, because the file name is the series id. `KINDS` in `taxonomy.ts` maps
 each kind to its directory (`kindDir()`), and every reader (`conferences.ts`, `validate.ts`,
-`check-cfps.ts`, `tests/places.test.ts`) iterates it rather than naming the folders. Both flow
-through the same pipeline, edition page (`/conference/<id>`), calendar and feeds; only the listing
-splits: the homepage shows conferences, `/events` shows events ordered by start date, and an event
-card with no deadline ahead counts down to its start instead. An edition may carry an optional
-`program:` (local `HH:MM` times, never converted), shown on its page.
+`check-cfps.ts`, `tests/places.test.ts`) iterates it rather than naming the folders. `KINDS` also
+holds every word and behaviour that differs by kind (`kindInfo()`: list page, labels, badge,
+counting down to the start, whether deadlines are expected), so pages never test
+`kind === 'event'`. All kinds flow through the same pipeline, edition page (`/conference/<id>`),
+calendar and feeds; only the listing splits: the homepage shows conferences, while `/events` and
+`/schools` share `KindListing.astro`, ordered by start date, where a card with no deadline ahead
+counts down to its start instead. A school's deadlines are `application` (a submission, so it
+drives the countdown), `notification` and `payment`. An edition may carry an optional
+`program:` (local `HH:MM` times, never converted), shown on its page; a multi-day one gives each
+slot a `day:`, and `programDays()` in `edition.ts` groups it by day. `ProgramSchedule.astro` draws it as
+a linear schedule (a time block per slot, coloured by `programSlotKind()` through `PROGRAM_SLOT_STYLES`),
+with one inline script turning the server-rendered days into tabs.
 
 `submissionStatus()` in `edition.ts` decides the homepage bucket. `closed` (every dated deadline
 has passed) and `unannounced` (TBA, or nothing listed) are deliberately separate states: they are
@@ -157,7 +164,7 @@ Every page must survive a 375px viewport with no horizontal scroll, which is che
 `documentElement.scrollWidth` against `clientWidth`, not by eye. Two rules earn their keep: a grid
 or flex child holding something wide needs `min-w-0` or it grows the page instead of scrolling
 inside its own `overflow-x-auto`, and the header nav only shares a row with the brand and controls
-from `lg` up, because the seven links plus everything else need about 985px. Subscribe is the
+from `xl` up, because the eight links plus everything else need about 1050px (at 1024px they overflow). Subscribe is the
 primary button among the controls, not a nav link, and stays visible at every width (icon-only
 on a phone).
 
@@ -226,7 +233,7 @@ privileges. Keep it that way:
   `persist-credentials: false`, no Bash, `Edit` limited to that edition's file and `WebFetch`
   to the hosts the detector read for it. Its only output is a patch and a PR description.
 - **`open-prs`**: no Claude; the only job that can write. `scripts/open-cfp-pr.sh` refuses any
-  patch that touches more than one `conferences/` or `events/` YAML file or fails
+  patch that touches more than one `conferences/`, `events/` or `schools/` YAML file or fails
   `scripts/guard-cfp-proposal.ts` (against the branch as it stands), then runs validate + tests
   and commits it to the rolling PR.
   **`cfpGuard.ts`** is that envelope: one edition's dates, labels, venue, note and an
@@ -241,7 +248,7 @@ check.
 `tests/*.test.ts` mirrors `src/lib/*` one file per module, and covers exactly the modules that keep
 away from `astro:content`: `time`, `ics`, `calendar`, `overview`, `feeds`, `verification`,
 `addToCalendar`, `changelog`, `map`, `places`, `cfpCheck`, `pageText`, `cfpGuard`, `cfpPrBody`. `tests/places.test.ts` also reads every
-`conferences/*.yml` and `events/*.yml` to check each city has coordinates. `tests/ics.test.ts` asserts RFC 5545 details (75-octet folding, escaping order,
+series file in every kind's directory to check each city has coordinates. `tests/ics.test.ts` asserts RFC 5545 details (75-octet folding, escaping order,
 CRLF) that are easy to regress invisibly, since a malformed feed still looks fine on the page.
 
 ## Working with conference data

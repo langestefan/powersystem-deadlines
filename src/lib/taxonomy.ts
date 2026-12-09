@@ -181,29 +181,86 @@ export function tagLabel(id: string): string {
 /**
  * What a series is. A conference runs a call for papers; an event (a research
  * meeting, a PhD day, a workshop) may only have dates and a registration, or a
- * single poster deadline. Conferences fill the homepage, events get /events.
+ * single poster deadline; a school (a summer or winter school) takes
+ * applications. Conferences fill the homepage; each other kind gets its own
+ * page, ordered by when it takes place.
  *
  * Deliberately not a tag: tags are topic areas, and each one creates a feed.
  *
  * The kind is set by the directory a series file lives in, never by a field in
- * the file: `dir` is that directory, relative to the repository root.
+ * the file: `dir` is that directory, relative to the repository root. Every
+ * word and behaviour that differs between kinds lives here, so a page asks
+ * `kindInfo()` rather than testing `kind === 'event'`.
  */
 export const KINDS = [
-  { id: 'conference', label: 'Conference', dir: 'conferences' },
-  { id: 'event', label: 'Event', dir: 'events' },
+  {
+    id: 'conference',
+    label: 'Conference',
+    plural: 'Conferences',
+    dir: 'conferences',
+    /** The page that lists this kind. */
+    listPath: '/',
+    backLabel: '← All deadlines',
+    datesLabel: 'Conference dates',
+    /** What the edition's `link:` is called. */
+    linkLabel: 'Call for papers',
+    checkedLabel: 'Checked against the CFP',
+    /** Shown as a badge on the card; the homepage's own kind needs none. */
+    badge: false,
+    /** Once no deadline is ahead, the card counts down to the start instead. */
+    countsDownToStart: false,
+    /**
+     * Something to submit is expected: an empty `deadlines:` is a validation
+     * warning, and the edition page keeps its key-dates card even when empty.
+     */
+    expectsDeadlines: true,
+  },
+  {
+    id: 'event',
+    label: 'Event',
+    plural: 'Events',
+    dir: 'events',
+    listPath: '/events',
+    backLabel: '← All events',
+    datesLabel: 'Event dates',
+    linkLabel: 'Website',
+    checkedLabel: 'Checked against the official site',
+    badge: true,
+    countsDownToStart: true,
+    expectsDeadlines: false,
+  },
+  {
+    id: 'school',
+    label: 'School',
+    plural: 'Schools',
+    dir: 'schools',
+    listPath: '/schools',
+    backLabel: '← All schools',
+    datesLabel: 'School dates',
+    linkLabel: 'Website',
+    checkedLabel: 'Checked against the official site',
+    badge: true,
+    countsDownToStart: true,
+    expectsDeadlines: true,
+  },
 ] as const;
 
 export type EntryKind = (typeof KINDS)[number]['id'];
+export type KindInfo = (typeof KINDS)[number];
 
 export const KIND_IDS = KINDS.map((kind) => kind.id) as unknown as [EntryKind, ...EntryKind[]];
 
+export function kindInfo(kind: EntryKind): KindInfo {
+  return KINDS.find((entry) => entry.id === kind)!;
+}
+
 export function kindLabel(kind: EntryKind): string {
-  return KINDS.find((entry) => entry.id === kind)?.label ?? kind;
+  return kindInfo(kind).label;
 }
 
 /** The directory a series of this kind lives in, e.g. `events`. */
 export function kindDir(kind: EntryKind): string {
-  return KINDS.find((entry) => entry.id === kind)!.dir;
+  return kindInfo(kind).dir;
 }
 
 /** Organising bodies. Used for filtering and shown on the conference card. */
@@ -265,6 +322,8 @@ export const DEADLINE_TYPES = [
   'session_proposal',
   'poster',
   'presentation_upload',
+  'application',
+  'payment',
 ] as const;
 
 export type DeadlineType = (typeof DEADLINE_TYPES)[number];
@@ -302,7 +361,33 @@ export const DEADLINE_TYPE_STYLES: Record<string, DeadlineTypeStyle> = {
   session_proposal: { label: 'Proposal', dotClass: 'bg-fuchsia-500' },
   author_registration: { label: 'Registration', dotClass: 'bg-rose-500' },
   early_registration: { label: 'Registration', dotClass: 'bg-rose-500' },
+  // A school's: applying is the submission, and paying is what secures the place.
+  application: { label: 'Application', dotClass: 'bg-orange-500' },
+  payment: { label: 'Registration', dotClass: 'bg-rose-500' },
 };
+
+/**
+ * How each kind of programme slot is drawn on the edition page: a solid time
+ * block for talks, the accent tint for other sessions, muted grey for breaks.
+ * Literal, never interpolated, so the JIT compiler sees every class.
+ */
+export const PROGRAM_SLOT_STYLES = {
+  talk: {
+    card: 'border bg-card',
+    block: 'bg-primary text-primary-foreground',
+    label: 'text-primary',
+  },
+  session: {
+    card: 'border bg-card',
+    block: 'bg-accent text-accent-foreground',
+    label: 'text-muted-foreground',
+  },
+  break: {
+    card: 'border border-transparent bg-muted',
+    block: 'bg-muted-foreground/15 text-muted-foreground',
+    label: 'text-muted-foreground',
+  },
+} as const;
 
 /** `type` is free text in the schema, so this has to answer for anything. */
 const UNKNOWN_DEADLINE_TYPE: DeadlineTypeStyle = { label: 'Other', dotClass: 'bg-slate-400' };
@@ -325,4 +410,5 @@ export const SUBMISSION_DEADLINE_TYPES = new Set<string>([
   'workshop_proposal',
   'session_proposal',
   'presentation_upload',
+  'application',
 ]);

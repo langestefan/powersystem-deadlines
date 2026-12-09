@@ -297,6 +297,20 @@ describe('labelDates', () => {
     ).toEqual(['2026-11-27=paper', '2027-01-22=notification']);
   });
 
+  it("reads a school's application, notification and payment dates", () => {
+    // Labels before their dates, as on the DTU PES Summer School's apply page.
+    const text =
+      'Application submission ends: January 29th, 2027 23:59 CET\n' +
+      'Notification of acceptance: February 12th, 2027\n' +
+      'Payment deadline: February 26th, 2027';
+    const labelled = labelDates(text, extractDates(text), 'before');
+    expect([...labelled].map(([date, kind]) => `${date.day}=${kind}`)).toEqual([
+      '2027-01-29=application',
+      '2027-02-12=notification',
+      '2027-02-26=payment',
+    ]);
+  });
+
   it('leaves a date with no deadline wording nearby unlabelled', () => {
     expect(labels('The conference runs on 14 April 2027 in Munich.')).toEqual([]);
   });

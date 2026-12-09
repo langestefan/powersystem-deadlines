@@ -16,7 +16,7 @@ import { parse } from 'yaml';
 
 import { coordinatesFor } from '../src/lib/places.ts';
 import { regionForCountry } from '../src/lib/regions.ts';
-import { KINDS, REGIONS, TAGS } from '../src/lib/taxonomy.ts';
+import { KINDS, kindInfo, REGIONS, TAGS } from '../src/lib/taxonomy.ts';
 import {
   fixedOffsetMinutes,
   isIanaZone,
@@ -63,7 +63,7 @@ function asDay(value: unknown): string | null {
   return null;
 }
 
-// One directory per kind (KINDS in taxonomy.ts): conferences/ and events/.
+// One directory per kind (KINDS in taxonomy.ts): conferences/, events/, schools/.
 const files = KINDS.flatMap(({ id: kind, dir }) => {
   const path = join(ROOT, dir);
   if (!existsSync(path)) return [];
@@ -119,8 +119,9 @@ for (const { kind, dir, name, path } of files) {
       file,
       'kind',
       'error',
-      `Remove \`kind:\`; the directory decides. Conferences go in conferences/, ` +
-        `events in events/ (this file is in ${dir}/).`,
+      `Remove \`kind:\`; the directory decides: ` +
+        `${KINDS.map((k) => `${k.plural.toLowerCase()} go in ${k.dir}/`).join(', ')} ` +
+        `(this file is in ${dir}/).`,
     );
   }
 
@@ -237,17 +238,39 @@ for (const { kind, dir, name, path } of files) {
     }
 
     // --- programme --------------------------------------------------------
-    // The schema checks each slot; only the order across slots is checked here.
-    // "HH:MM" strings compare correctly as text.
+    // The schema checks each slot; only what spans slots is checked here.
+    // "YYYY-MM-DD HH:MM" strings compare correctly as text.
     const program: any[] = Array.isArray(edition.program) ? edition.program : [];
+    const programDays = program.map((item) => asDay(item?.day));
+    const dated = programDays.filter(Boolean).length;
+    if (dated > 0 && dated < program.length) {
+      report(
+        file,
+        where,
+        'error',
+        'Give `day:` on every programme slot or on none; some slots have one and some do not.',
+      );
+    }
+    const firstDay = asDay(edition.start);
+    const lastDay = asDay(edition.end) ?? firstDay;
+    for (const day of new Set(programDays.filter((d): d is string => Boolean(d)))) {
+      if ((firstDay && day < firstDay) || (lastDay && day > lastDay)) {
+        report(
+          file,
+          where,
+          'error',
+          `Programme day ${day} is outside the edition's dates (${firstDay} to ${lastDay}).`,
+        );
+      }
+    }
+    const slot = (i: number) => `${programDays[i] ?? ''} ${String(program[i]?.time)}`.trim();
     for (let i = 1; i < program.length; i++) {
-      const [before, after] = [String(program[i - 1]?.time), String(program[i]?.time)];
-      if (after < before) {
+      if (slot(i) < slot(i - 1)) {
         report(
           file,
           where,
           'warning',
-          `Programme slot at ${after} comes after one at ${before}. List the programme in order.`,
+          `Programme slot at ${slot(i)} comes after one at ${slot(i - 1)}. List the programme in order.`,
         );
       }
     }
@@ -267,7 +290,7 @@ for (const { kind, dir, name, path } of files) {
     deadlineCount += deadlines.length;
 
     // An event may have nothing to submit; its card counts down to its start.
-    if (deadlines.length === 0 && kind !== 'event') {
+    if (deadlines.length === 0 && kindInfo(kind).expectsDeadlines) {
       report(file, where, 'warning', 'No deadlines listed, so it shows as "dates not announced".');
     }
 

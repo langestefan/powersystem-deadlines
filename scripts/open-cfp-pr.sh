@@ -14,7 +14,7 @@
 # is dropped, with a comment on the PR; the next check proposes that edition afresh.
 #
 # A proposal becomes a commit only if it applies cleanly, touches exactly one
-# conferences/*.yml or events/*.yml file, passes scripts/guard-cfp-proposal.ts, and
+# conferences/, events/ or schools/ YAML file, passes scripts/guard-cfp-proposal.ts, and
 # passes validate + tests.
 #
 #   scripts/open-cfp-pr.sh proposals
@@ -88,8 +88,8 @@ for dir in "$root"/proposal-*/; do
   fi
 
   mapfile -t files < <(git diff --cached --name-only)
-  if [[ ${#files[@]} -ne 1 || ! ${files[0]} =~ ^(conferences|events)/[a-z0-9-]+\.yml$ ]]; then
-    refuse "$id: the proposal touches '${files[*]:-nothing}', not one conferences/ or events/ YAML file"
+  if [[ ${#files[@]} -ne 1 || ! ${files[0]} =~ ^(conferences|events|schools)/[a-z0-9-]+\.yml$ ]]; then
+    refuse "$id: the proposal touches '${files[*]:-nothing}', not one conferences/, events/ or schools/ YAML file"
     echo "::endgroup::"
     continue
   fi

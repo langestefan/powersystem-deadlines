@@ -12,7 +12,7 @@ import {
   UNSTATED_TIMEZONE_NOTE,
 } from '@/lib/conferences';
 import { withBase } from '@/lib/site';
-import { getTag, tagLabel } from '@/lib/taxonomy';
+import { getTag, kindInfo, tagLabel } from '@/lib/taxonomy';
 import { formatInZone } from '@/lib/time';
 import { describeAge, editionVerification } from '@/lib/verification';
 
@@ -22,14 +22,15 @@ interface Props {
 
 const { edition } = Astro.props;
 
-const isEvent = edition.kind === 'event';
+const kind = kindInfo(edition.kind);
 const now = new Date();
 const upcoming = edition.nextDeadline ?? edition.nextAnyDeadline;
 
 // Many events have nothing to submit, or only a poster deadline that has gone,
-// so once no deadline is ahead their card counts down to the event itself.
+// and a school's applications close long before it starts, so once no deadline
+// is ahead their card counts down to the start itself.
 const startsIn =
-  isEvent && !upcoming && edition.start && edition.start.getTime() > now.getTime()
+  kind.countsDownToStart && !upcoming && edition.start && edition.start.getTime() > now.getTime()
     ? edition.start
     : null;
 const headline = startsIn ? null : (upcoming ?? edition.deadlines[0] ?? null);
@@ -55,7 +56,7 @@ const verification = editionVerification(edition);
         >
           {edition.name} {edition.year}
         </a>
-        {isEvent && <Badge class="border bg-transparent text-muted-foreground">Event</Badge>}
+        {kind.badge && <Badge class="border bg-transparent text-muted-foreground">{kind.label}</Badge>}
         {
           edition.cancelled && (
             <Badge class="bg-urgent/15 text-urgent">Cancelled</Badge>
@@ -79,11 +80,11 @@ const verification = editionVerification(edition);
         ) : startsIn ? (
           <>
             <Countdown target={startsIn} class="text-base" />
-            <p class="mt-0.5 text-xs text-muted-foreground">Until the event starts</p>
+            <p class="mt-0.5 text-xs text-muted-foreground">Until the {kind.label.toLowerCase()} starts</p>
           </>
         ) : (
           <p class="text-sm text-muted-foreground">
-            {isEvent ? eventNote : 'No deadlines listed'}
+            {kind.countsDownToStart ? eventNote : 'No deadlines listed'}
           </p>
         )
       }
@@ -97,7 +98,7 @@ const verification = editionVerification(edition);
       <dd>{locationLabel(edition)}</dd>
     </div>
     <div class="flex items-center gap-1.5">
-      <dt class="sr-only">{isEvent ? 'Event dates' : 'Conference dates'}</dt>
+      <dt class="sr-only">{kind.datesLabel}</dt>
       <CalendarDays class="size-3.5 shrink-0" aria-hidden="true" />
       <dd>{edition.dateLabel}</dd>
     </div>

@@ -1,0 +1,133 @@
+---
+import ConferenceCard from '@/components/ConferenceCard.astro';
+import FilterBar from '@/components/FilterBar.tsx';
+import {
+  filterAttributes,
+  filterOptions,
+  getPastEditions,
+  getUpcomingEditions,
+  locationLabel,
+  sortByStart,
+} from '@/lib/conferences';
+import { REPO_URL, withBase } from '@/lib/site';
+import { type EntryKind, kindInfo } from '@/lib/taxonomy';
+
+/**
+ * The listing of one kind that is not a conference (events, schools), below the
+ * page's own heading.
+ *
+ * Unlike the homepage these are ordered by when they take place, because for a
+ * meeting or a school that is the date to plan around. A deadline, where one is
+ * ahead, still drives the countdown on its card.
+ */
+interface Props {
+  kind: Exclude<EntryKind, 'conference'>;
+}
+
+const { kind } = Astro.props;
+const noun = kindInfo(kind).label.toLowerCase();
+
+const editions = sortByStart(
+  (await getUpcomingEditions()).filter((edition) => edition.kind === kind),
+);
+
+/**
+ * Past editions, newest first and grouped by year, always listed below the
+ * upcoming ones: for a meeting or a school, what earlier editions looked like is
+ * worth seeing. FilterBar filters them along with the cards.
+ */
+const past = (await getPastEditions())
+  .filter((edition) => edition.kind === kind)
+  .sort((a, b) => (b.start?.getTime() ?? 0) - (a.start?.getTime() ?? 0) || b.year - a.year);
+const pastByYear = [...new Set(past.map((edition) => edition.year))].map((year) => ({
+  year,
+  editions: past.filter((edition) => edition.year === year),
+}));
+const plural = kindInfo(kind).plural;
+
+const monthLabel = (day: Date) =>
+  day.toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+
+/** One heading per month they start in, then everything still undated. */
+const groups: { title: string; editions: typeof editions }[] = [];
+for (const edition of editions) {
+  const title = edition.start ? monthLabel(edition.start) : 'Dates not announced';
+  const last = groups.at(-1);
+  if (last?.title === title) last.editions.push(edition);
+  else groups.push({ title, editions: [edition] });
+}
+
+const options = filterOptions(editions);
+---
+
+<FilterBar
+  client:load
+  tags={options.tags}
+  societies={options.societies}
+  regions={options.regions}
+  totalCount={editions.length}
+  noun={kind}
+/>
+
+{
+  editions.length === 0 && (
+    <p class="mt-8 rounded-lg border border-dashed p-8 text-center text-muted-foreground">
+      No upcoming {noun}s yet.{' '}
+      <a
+        class="text-primary underline underline-offset-4"
+        href={`${REPO_URL}/issues/new?template=new-conference.yml`}>Add one</a
+      >.
+    </p>
+  )
+}
+
+<div class="mt-6 space-y-8">
+  {
+    groups.map((group) => (
+      <section data-card-group>
+        <h2 class="text-sm font-semibold tracking-wide uppercase opacity-70">{group.title}</h2>
+        <div class="mt-3 space-y-3">
+          {group.editions.map((edition) => (
+            <div data-card-slot>
+              <ConferenceCard edition={edition} />
+            </div>
+          ))}
+        </div>
+      </section>
+    ))
+  }
+</div>
+
+{
+  past.length > 0 && (
+    <section data-past class="mt-12 border-t pt-8">
+      <h2 class="text-lg font-semibold tracking-tight">Past {plural.toLowerCase()}</h2>
+      <div class="mt-4 space-y-6">
+        {pastByYear.map((group) => (
+          <div data-past-group>
+            <h3 class="text-sm font-semibold tracking-wide uppercase opacity-70">{group.year}</h3>
+            <ul class="mt-2 divide-y rounded-lg border bg-card text-sm">
+              {group.editions.map((edition) => (
+                <li data-past-entry {...filterAttributes(edition)}>
+                  <a
+                    href={withBase(`/conference/${edition.id}`)}
+                    class="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 px-4 py-2.5 hover:bg-accent"
+                  >
+                    <span class="font-medium">
+                      {edition.name} {edition.year}
+                    </span>
+                    <span class="text-muted-foreground">
+                      {locationLabel(edition)} · {edition.dateLabel}
+                      {edition.cancelled && ' · Cancelled'}
+                      {edition.program.length > 0 && ' · Programme'}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  )
+}
