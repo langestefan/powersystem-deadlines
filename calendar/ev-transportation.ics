@@ -12,7 +12,7 @@ SOURCE;VALUE=URI:https://powersystemdeadlines.org/calendar/ev-transportatio
  n.ics
 BEGIN:VEVENT
 UID:rpg-global27-paper@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -50,7 +50,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rpg-global27-notification@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 TRANSP:TRANSPARENT
@@ -87,7 +87,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rpg-global27-author_registration@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
@@ -124,17 +124,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-abstract@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
+DTSTAMP:20261209T222909Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
 TRANSP:TRANSPARENT
 SUMMARY:IEMDC 2027: Digest submission (23:59 UTC+12 (assumed))
 DESCRIPTION:IEEE International Electric Machines and Drives Conference (IEM
- DC 2027)\n\nDigest submission: 15 Nov 2026\, 23:59 UTC+12 (assumed)\n\nCon
+ DC 2027)\n\nDigest submission: 22 Nov 2026\, 23:59 UTC+12 (assumed)\n\nCon
  ference: May 17-20\, 2027\nLocation: Milwaukee\, USA\n\nAll dates:\n  Dige
- st submission: 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special session pro
- posal (extended): 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  Tutorial proposa
- l: 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special session notification: 1
+ st submission: 22 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special session pro
+ posal (extended): 30 Nov 2026\, 23:59 UTC+12 (assumed)\n  Tutorial proposa
+ l: 30 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special session notification: 1
  8 Dec 2026\, 23:59 UTC+12 (assumed)\n  Digest acceptance notification: 15 
  Jan 2027\, 23:59 UTC+12 (assumed)\n  Final paper submission and early regi
  stration: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Special session final pr
@@ -162,18 +162,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-workshop_proposal@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
+DTSTAMP:20261209T222909Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
 TRANSP:TRANSPARENT
 SUMMARY:IEMDC 2027: Special session proposal (extended) (23:59 UTC+12 (assu
  med))
 DESCRIPTION:IEEE International Electric Machines and Drives Conference (IEM
- DC 2027)\n\nSpecial session proposal (extended): 15 Nov 2026\, 23:59 UTC+1
+ DC 2027)\n\nSpecial session proposal (extended): 30 Nov 2026\, 23:59 UTC+1
  2 (assumed)\n\nConference: May 17-20\, 2027\nLocation: Milwaukee\, USA\n\n
- All dates:\n  Digest submission: 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  S
- pecial session proposal (extended): 15 Nov 2026\, 23:59 UTC+12 (assumed)\n
-   Tutorial proposal: 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special sessi
+ All dates:\n  Digest submission: 22 Nov 2026\, 23:59 UTC+12 (assumed)\n  S
+ pecial session proposal (extended): 30 Nov 2026\, 23:59 UTC+12 (assumed)\n
+   Tutorial proposal: 30 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special sessi
  on notification: 18 Dec 2026\, 23:59 UTC+12 (assumed)\n  Digest acceptance
   notification: 15 Jan 2027\, 23:59 UTC+12 (assumed)\n  Final paper submiss
  ion and early registration: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Specia
@@ -202,17 +202,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-tutorial_proposal@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
+DTSTAMP:20261209T222909Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
 TRANSP:TRANSPARENT
 SUMMARY:IEMDC 2027: Tutorial proposal (23:59 UTC+12 (assumed))
 DESCRIPTION:IEEE International Electric Machines and Drives Conference (IEM
- DC 2027)\n\nTutorial proposal: 15 Nov 2026\, 23:59 UTC+12 (assumed)\n\nCon
+ DC 2027)\n\nTutorial proposal: 30 Nov 2026\, 23:59 UTC+12 (assumed)\n\nCon
  ference: May 17-20\, 2027\nLocation: Milwaukee\, USA\n\nAll dates:\n  Dige
- st submission: 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special session pro
- posal (extended): 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  Tutorial proposa
- l: 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special session notification: 1
+ st submission: 22 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special session pro
+ posal (extended): 30 Nov 2026\, 23:59 UTC+12 (assumed)\n  Tutorial proposa
+ l: 30 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special session notification: 1
  8 Dec 2026\, 23:59 UTC+12 (assumed)\n  Digest acceptance notification: 15 
  Jan 2027\, 23:59 UTC+12 (assumed)\n  Final paper submission and early regi
  stration: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Special session final pr
@@ -240,7 +240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-session_notification@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -248,9 +248,9 @@ SUMMARY:IEMDC 2027: Special session notification (23:59 UTC+12 (assumed))
 DESCRIPTION:IEEE International Electric Machines and Drives Conference (IEM
  DC 2027)\n\nSpecial session notification: 18 Dec 2026\, 23:59 UTC+12 (assu
  med)\n\nConference: May 17-20\, 2027\nLocation: Milwaukee\, USA\n\nAll dat
- es:\n  Digest submission: 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special 
- session proposal (extended): 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  Tutor
- ial proposal: 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special session noti
+ es:\n  Digest submission: 22 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special 
+ session proposal (extended): 30 Nov 2026\, 23:59 UTC+12 (assumed)\n  Tutor
+ ial proposal: 30 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special session noti
  fication: 18 Dec 2026\, 23:59 UTC+12 (assumed)\n  Digest acceptance notifi
  cation: 15 Jan 2027\, 23:59 UTC+12 (assumed)\n  Final paper submission and
   early registration: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Special sessi
@@ -278,7 +278,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-notification@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
@@ -286,9 +286,9 @@ SUMMARY:IEMDC 2027: Digest acceptance notification (23:59 UTC+12 (assumed))
 DESCRIPTION:IEEE International Electric Machines and Drives Conference (IEM
  DC 2027)\n\nDigest acceptance notification: 15 Jan 2027\, 23:59 UTC+12 (as
  sumed)\n\nConference: May 17-20\, 2027\nLocation: Milwaukee\, USA\n\nAll d
- ates:\n  Digest submission: 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  Specia
- l session proposal (extended): 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  Tut
- orial proposal: 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special session no
+ ates:\n  Digest submission: 22 Nov 2026\, 23:59 UTC+12 (assumed)\n  Specia
+ l session proposal (extended): 30 Nov 2026\, 23:59 UTC+12 (assumed)\n  Tut
+ orial proposal: 30 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special session no
  tification: 18 Dec 2026\, 23:59 UTC+12 (assumed)\n  Digest acceptance noti
  fication: 15 Jan 2027\, 23:59 UTC+12 (assumed)\n  Final paper submission a
  nd early registration: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Special ses
@@ -316,7 +316,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -325,9 +325,9 @@ SUMMARY:IEMDC 2027: Final paper submission and early registration (23:59 UT
 DESCRIPTION:IEEE International Electric Machines and Drives Conference (IEM
  DC 2027)\n\nFinal paper submission and early registration: 15 Mar 2027\, 2
  3:59 UTC+12 (assumed)\n\nConference: May 17-20\, 2027\nLocation: Milwaukee
- \, USA\n\nAll dates:\n  Digest submission: 15 Nov 2026\, 23:59 UTC+12 (ass
- umed)\n  Special session proposal (extended): 15 Nov 2026\, 23:59 UTC+12 (
- assumed)\n  Tutorial proposal: 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  Spe
+ \, USA\n\nAll dates:\n  Digest submission: 22 Nov 2026\, 23:59 UTC+12 (ass
+ umed)\n  Special session proposal (extended): 30 Nov 2026\, 23:59 UTC+12 (
+ assumed)\n  Tutorial proposal: 30 Nov 2026\, 23:59 UTC+12 (assumed)\n  Spe
  cial session notification: 18 Dec 2026\, 23:59 UTC+12 (assumed)\n  Digest 
  acceptance notification: 15 Jan 2027\, 23:59 UTC+12 (assumed)\n  Final pap
  er submission and early registration: 15 Mar 2027\, 23:59 UTC+12 (assumed)
@@ -356,7 +356,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-presentation_upload@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -365,9 +365,9 @@ SUMMARY:IEMDC 2027: Special session final presentation upload (23:59 UTC+12
 DESCRIPTION:IEEE International Electric Machines and Drives Conference (IEM
  DC 2027)\n\nSpecial session final presentation upload: 15 Mar 2027\, 23:59
   UTC+12 (assumed)\n\nConference: May 17-20\, 2027\nLocation: Milwaukee\, U
- SA\n\nAll dates:\n  Digest submission: 15 Nov 2026\, 23:59 UTC+12 (assumed
- )\n  Special session proposal (extended): 15 Nov 2026\, 23:59 UTC+12 (assu
- med)\n  Tutorial proposal: 15 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special
+ SA\n\nAll dates:\n  Digest submission: 22 Nov 2026\, 23:59 UTC+12 (assumed
+ )\n  Special session proposal (extended): 30 Nov 2026\, 23:59 UTC+12 (assu
+ med)\n  Tutorial proposal: 30 Nov 2026\, 23:59 UTC+12 (assumed)\n  Special
   session notification: 18 Dec 2026\, 23:59 UTC+12 (assumed)\n  Digest acce
  ptance notification: 15 Jan 2027\, 23:59 UTC+12 (assumed)\n  Final paper s
  ubmission and early registration: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  
@@ -396,7 +396,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rpg-china27-abstract@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -439,7 +439,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rpg-china27-notification@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 TRANSP:TRANSPARENT
@@ -483,7 +483,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rpg-china27-paper@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270518
 TRANSP:TRANSPARENT
@@ -526,7 +526,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rpg-china27-notification-2@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 TRANSP:TRANSPARENT
@@ -570,7 +570,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rpg-china27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 TRANSP:TRANSPARENT
@@ -614,7 +614,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rpg-china27-camera_ready-2@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 TRANSP:TRANSPARENT
@@ -657,7 +657,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rpg-china27-early_registration@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 TRANSP:TRANSPARENT
@@ -700,7 +700,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-paper@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 TRANSP:TRANSPARENT
@@ -737,7 +737,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-notification@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 TRANSP:TRANSPARENT
@@ -774,7 +774,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 TRANSP:TRANSPARENT
@@ -810,7 +810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-author_registration@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 TRANSP:TRANSPARENT
@@ -845,7 +845,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:upec27-paper@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 TRANSP:TRANSPARENT
@@ -884,7 +884,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:upec27-notification@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 TRANSP:TRANSPARENT
@@ -923,7 +923,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:upec27-early_registration@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 TRANSP:TRANSPARENT
@@ -962,7 +962,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:upec27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 TRANSP:TRANSPARENT
@@ -1002,7 +1002,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sest26-abstract@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20260302
 DTEND;VALUE=DATE:20260303
 TRANSP:TRANSPARENT
@@ -1041,7 +1041,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sest26-paper@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20260427
 DTEND;VALUE=DATE:20260428
 TRANSP:TRANSPARENT
@@ -1081,7 +1081,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sest26-notification@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20260615
 DTEND;VALUE=DATE:20260616
 TRANSP:TRANSPARENT
@@ -1120,7 +1120,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sest26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260630
 TRANSP:TRANSPARENT
@@ -1159,7 +1159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sest26-author_registration@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20260713
 DTEND;VALUE=DATE:20260714
 TRANSP:TRANSPARENT
@@ -1199,7 +1199,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce26-abstract@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 TRANSP:TRANSPARENT
@@ -1236,7 +1236,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce26-notification@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 TRANSP:TRANSPARENT
@@ -1273,7 +1273,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20260710
 DTEND;VALUE=DATE:20260711
 TRANSP:TRANSPARENT
@@ -1311,7 +1311,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:apec27-abstract@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 TRANSP:TRANSPARENT
@@ -1349,7 +1349,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:apec27-notification@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 TRANSP:TRANSPARENT
@@ -1386,7 +1386,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:apec27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 TRANSP:TRANSPARENT
@@ -1424,7 +1424,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pes-grid-edge27-paper@powersystemdeadlines.org
-DTSTAMP:20261209T222833Z
+DTSTAMP:20261209T222909Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 TRANSP:TRANSPARENT
