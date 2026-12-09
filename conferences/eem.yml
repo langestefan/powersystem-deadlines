@@ -17,16 +17,65 @@ editions:
     id: eem27
     city: Dresden
     country: Germany
+    venue: TU Dresden
     date: September 14-17, 2027
-    verified: 2026-11-13
+    verified: 2026-12-09
     start: 2027-09-14
     end: 2027-09-17
     format: in-person
     proceedings: IEEE Xplore
+    submission_type: abstract-first
     deadlines:
+      - type: abstract
+        label: Extended abstract submission
+        date: '2027-02-28 23:59:59'
+      - type: notification
+        label: Abstract review notification
+        date: '2027-03-29 23:59:59'
       - type: paper
-        label: Paper submission
-        date: 'TBA'
+        label: Full paper submission
+        date: '2027-05-30 23:59:59'
+      - type: notification
+        label: Paper review notification
+        date: '2027-06-30 23:59:59'
+      - type: early_registration
+        label: Early registration
+        date: '2027-07-15 23:59:59'
+      - type: camera_ready
+        label: Final paper submission
+        date: '2027-08-30 23:59:59'
+      - type: author_registration
+        label: Final registration
+        date: '2027-08-31 23:59:59'
     note: >-
-      23rd edition, hosted by the Chair of Energy Economics at TU Dresden. The
-      call for papers is expected to be announced in late 2026.
+      23rd edition, hosted by the Chair of Energy Economics at TU Dresden.
+      Extended abstracts first; authors of accepted abstracts submit a full
+      paper, and presenting requires its acceptance. The call for papers PDF
+      gives 30 August 2027 for the final paper, the website 31 August; the
+      earlier date is listed.
+    changes:
+      - date: 2026-12-09
+        field: abstract
+        new: '2027-02-28'
+      - date: 2026-12-09
+        field: notification
+        new: '2027-03-29'
+      - date: 2026-12-09
+        field: paper
+        old: TBA
+        new: '2027-05-30'
+      - date: 2026-12-09
+        field: notification
+        new: '2027-06-30'
+      - date: 2026-12-09
+        field: early_registration
+        new: '2027-07-15'
+      - date: 2026-12-09
+        field: camera_ready
+        new: '2027-08-30'
+      - date: 2026-12-09
+        field: author_registration
+        new: '2027-08-31'
+      - date: 2026-12-09
+        field: venue
+        new: TU Dresden
