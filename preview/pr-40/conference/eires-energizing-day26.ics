@@ -13,7 +13,7 @@ SOURCE;VALUE=URI:https://powersystemdeadlines.org/preview/pr-40/conference/
  eires-energizing-day26.ics
 BEGIN:VEVENT
 UID:eires-energizing-day26-event@powersystemdeadlines.org
-DTSTAMP:20261209T225144Z
+DTSTAMP:20261209T225638Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT

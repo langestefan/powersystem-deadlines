@@ -13,7 +13,7 @@ SOURCE;VALUE=URI:https://powersystemdeadlines.org/preview/pr-40/conference/
  futuregrid27.ics
 BEGIN:VEVENT
 UID:futuregrid27-event@powersystemdeadlines.org
-DTSTAMP:20261209T225144Z
+DTSTAMP:20261209T225638Z
 DTSTART;VALUE=DATE:20271003
 DTEND;VALUE=DATE:20271007
 TRANSP:TRANSPARENT
