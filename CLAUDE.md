@@ -206,6 +206,10 @@ branch `cfp-bot/checks`, one commit per edition with its id in a `CFP-Edition:` 
 how `detect` knows what is already under review). While that PR is open, each run rebuilds the
 branch on today's main, adds the new commits and rewrites the PR's title and body from the commit
 messages; a commit that no longer applies is dropped with a PR comment and gets re-proposed.
+**`cfpPrBody.ts`** writes that title and body (via `scripts/cfp-pr-body.ts`): the editions whose
+data changed come first, in a table of old → new read from each commit's YAML diff (not Claude's
+prose) with the call-for-papers page to check against; Claude's evidence and every edition that
+only had `verified:` bumped are collapsed `<details>`.
 Pages that can't be read (`fetch-failed`, `no-dates`) go into one rolling "CFP check: needs a
 human" issue, but only once the edition's `verified:` is stale (`needsHandCheck()` in
 `cfpCheck.ts`): a hand check plus a `verified:` bump clears it until it falls due again, so
@@ -236,7 +240,7 @@ check.
 
 `tests/*.test.ts` mirrors `src/lib/*` one file per module, and covers exactly the modules that keep
 away from `astro:content`: `time`, `ics`, `calendar`, `overview`, `feeds`, `verification`,
-`addToCalendar`, `changelog`, `map`, `places`, `cfpCheck`, `pageText`, `cfpGuard`. `tests/places.test.ts` also reads every
+`addToCalendar`, `changelog`, `map`, `places`, `cfpCheck`, `pageText`, `cfpGuard`, `cfpPrBody`. `tests/places.test.ts` also reads every
 `conferences/*.yml` and `events/*.yml` to check each city has coordinates. `tests/ics.test.ts` asserts RFC 5545 details (75-octet folding, escaping order,
 CRLF) that are easy to regress invisibly, since a malformed feed still looks fine on the page.
 
