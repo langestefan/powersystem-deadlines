@@ -150,6 +150,21 @@ export default function FilterBar({
     const archive = document.querySelector<HTMLElement>('[data-archive-matches]');
     if (archive) archive.hidden = archivedShown === 0;
 
+    // A page that always lists its past editions (/events, /schools) filters
+    // them like the cards: every filter applies, not only a search.
+    const filtering =
+      next.query.trim() !== '' || next.tags.size + next.societies.size + next.regions.size > 0;
+    for (const entry of document.querySelectorAll<HTMLElement>('[data-past-entry]')) {
+      const show = matches(entry, next);
+      entry.hidden = !show;
+      if (show && filtering) archivedShown += 1;
+    }
+    for (const group of document.querySelectorAll<HTMLElement>('[data-past-group]')) {
+      group.hidden = group.querySelector('[data-past-entry]:not([hidden])') === null;
+    }
+    const past = document.querySelector<HTMLElement>('[data-past]');
+    if (past) past.hidden = past.querySelector('[data-past-entry]:not([hidden])') === null;
+
     setVisible(shown);
     setArchived(archivedShown);
   }, []);
@@ -272,15 +287,16 @@ export default function FilterBar({
         </div>
       </details>
 
-      {ready && visible === 0 && archived > 0 && (
+      {ready && active > 0 && visible === 0 && archived > 0 && (
         <p className="mt-4 border-t pt-4 text-sm text-muted-foreground">
           No upcoming {noun}s match.{' '}
-          {archived === 1 ? 'One past edition does' : `${archived} past editions do`}; see “In the
-          archive” below.
+          {archived === 1
+            ? 'One past edition does; it is listed below.'
+            : `${archived} past editions do; they are listed below.`}
         </p>
       )}
 
-      {ready && visible === 0 && archived === 0 && (
+      {ready && active > 0 && visible === 0 && archived === 0 && (
         <p className="mt-4 border-t pt-4 text-sm text-muted-foreground">
           No {noun}s match these filters.{' '}
           <button
