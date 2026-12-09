@@ -1,0 +1,48 @@
+name: DTU PES Summer School
+full_name: DTU Power and Energy Systems Summer School
+link: https://wind.dtu.dk/Education/Summer-Winter-Schools/Power-and-Energy-Systems-Summer-School
+society:
+  - Other
+frequency: annual
+tags:
+  - energy-markets
+  - power-systems
+  - computation-optimization
+description: >-
+  An intensive week at the Technical University of Denmark on power systems
+  and electricity markets, with machine learning and optimization for energy
+  systems: talks by leading researchers and industry, a poster session and
+  panels. Open to PhD students, postdocs, researchers, industry professionals
+  and final-year MSc students; held every year since 2016.
+
+editions:
+  - year: 2027
+    id: dtu-pes-summer-school27
+    link: https://energy-markets-school.dk/school-2027/
+    # The deadlines are on the apply page, which the daily check does not find on its own.
+    check_links:
+      - https://energy-markets-school.dk/school-2027/apply/
+    city: Kongens Lyngby
+    country: Denmark
+    venue: DTU Lyngby Campus, with one day at DTU Risø
+    date: May 23-28, 2027
+    verified: 2026-12-09
+    start: 2027-05-23
+    end: 2027-05-28
+    format: in-person
+    deadlines:
+      - type: application
+        label: Application
+        date: '2027-01-29 23:59:00'
+        timezone: CET
+      - type: notification
+        label: Notification of acceptance
+        date: '2027-02-12 23:59:59'
+      - type: payment
+        label: Payment of the fee
+        date: '2027-02-26 23:59:59'
+    note: >-
+      10th edition. 2.5 ECTS. Fee 7,000 DKK for MSc and PhD students, 9,500 DKK
+      for academia and SMEs, 16,000 DKK for large companies; it covers lunches,
+      the social programme and the bus to Risø, not travel or accommodation.
+      Applications open 12 November 2026, through the form on the apply page.

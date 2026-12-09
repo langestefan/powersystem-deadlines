@@ -16,7 +16,7 @@ import { parse } from 'yaml';
 
 import { coordinatesFor } from '../src/lib/places.ts';
 import { regionForCountry } from '../src/lib/regions.ts';
-import { KINDS, REGIONS, TAGS } from '../src/lib/taxonomy.ts';
+import { KINDS, kindInfo, REGIONS, TAGS } from '../src/lib/taxonomy.ts';
 import {
   fixedOffsetMinutes,
   isIanaZone,
@@ -63,7 +63,7 @@ function asDay(value: unknown): string | null {
   return null;
 }
 
-// One directory per kind (KINDS in taxonomy.ts): conferences/ and events/.
+// One directory per kind (KINDS in taxonomy.ts): conferences/, events/, schools/.
 const files = KINDS.flatMap(({ id: kind, dir }) => {
   const path = join(ROOT, dir);
   if (!existsSync(path)) return [];
@@ -119,8 +119,9 @@ for (const { kind, dir, name, path } of files) {
       file,
       'kind',
       'error',
-      `Remove \`kind:\`; the directory decides. Conferences go in conferences/, ` +
-        `events in events/ (this file is in ${dir}/).`,
+      `Remove \`kind:\`; the directory decides: ` +
+        `${KINDS.map((k) => `${k.plural.toLowerCase()} go in ${k.dir}/`).join(', ')} ` +
+        `(this file is in ${dir}/).`,
     );
   }
 
@@ -267,7 +268,7 @@ for (const { kind, dir, name, path } of files) {
     deadlineCount += deadlines.length;
 
     // An event may have nothing to submit; its card counts down to its start.
-    if (deadlines.length === 0 && kind !== 'event') {
+    if (deadlines.length === 0 && kindInfo(kind).expectsDeadlines) {
       report(file, where, 'warning', 'No deadlines listed, so it shows as "dates not announced".');
     }
 

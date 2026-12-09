@@ -1,0 +1,19 @@
+---
+import KindListing from '@/components/KindListing.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+/** Summer and winter schools: series in schools/. */
+---
+
+<BaseLayout
+  path="/schools"
+  title="Schools"
+  description="Summer and winter schools on power and energy systems, with their application deadlines."
+>
+  <h1 class="text-2xl font-bold tracking-tight sm:text-3xl">Schools</h1>
+  <p class="mt-2 mb-6 max-w-2xl text-muted-foreground">
+    Summer and winter schools for PhD students, researchers and engineers.
+  </p>
+
+  <KindListing kind="school" />
+</BaseLayout>

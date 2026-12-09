@@ -19,9 +19,10 @@ export async function getAllEditions(now: Date = new Date()): Promise<Conference
   if (cache) return cache;
 
   // The directory a file lives in is its kind; see KINDS in taxonomy.ts.
-  const sources: Array<[EntryKind, CollectionEntry<'conferences' | 'events'>[]]> = [
+  const sources: Array<[EntryKind, CollectionEntry<'conferences' | 'events' | 'schools'>[]]> = [
     ['conference', await getCollection('conferences')],
     ['event', await getCollection('events')],
+    ['school', await getCollection('schools')],
   ];
   const editions = sources.flatMap(([kind, entries]) =>
     entries.flatMap((entry) =>

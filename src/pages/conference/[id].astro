@@ -24,7 +24,7 @@ import {
 } from '@/lib/conferences';
 import { conferenceFeedPath, feedUrl, googleSubscribeUrl, webcalUrl } from '@/lib/feeds';
 import { repoEditUrl, withBase } from '@/lib/site';
-import { getTag, kindDir, tagLabel } from '@/lib/taxonomy';
+import { getTag, kindDir, kindInfo, tagLabel } from '@/lib/taxonomy';
 import ChangelogTable from '@/components/ChangelogTable.astro';
 import { editionChangelog } from '@/lib/changelog';
 import { describeAge, editionVerification } from '@/lib/verification';
@@ -67,14 +67,14 @@ const facts = [
   },
   {
     icon: CalendarDays,
-    label: edition.kind === 'event' ? 'Event dates' : 'Conference dates',
+    label: kindInfo(edition.kind).datesLabel,
     value: edition.dateLabel,
   },
   { icon: Users, label: 'Organised by', value: edition.society.join(', ') },
   { icon: FileText, label: 'Proceedings', value: edition.proceedings },
   {
     icon: ShieldCheck,
-    label: edition.kind === 'event' ? 'Checked against the official site' : 'Checked against the CFP',
+    label: kindInfo(edition.kind).checkedLabel,
     value: verification.stale
       ? `${describeAge(verification.ageDays)} - may be out of date`
       : describeAge(verification.ageDays),
@@ -96,9 +96,9 @@ const submissionLabels: Record<string, string> = {
   <nav class="mb-4 text-sm">
     <a
       class="inline-flex min-h-6 items-center text-muted-foreground hover:text-foreground"
-      href={withBase(edition.kind === 'event' ? '/events' : '/')}
+      href={withBase(kindInfo(edition.kind).listPath)}
     >
-      {edition.kind === 'event' ? '← All events' : '← All deadlines'}
+      {kindInfo(edition.kind).backLabel}
     </a>
   </nav>
 
@@ -141,7 +141,7 @@ const submissionLabels: Record<string, string> = {
       <!-- An event often has nothing to submit, and "no deadlines listed yet"
            would promise some are coming. A conference keeps the card either way. -->
       {
-        (edition.kind === 'conference' || edition.deadlines.length > 0) && (
+        (kindInfo(edition.kind).expectsDeadlines || edition.deadlines.length > 0) && (
           <section class="rounded-lg border bg-card p-4 shadow-sm">
             <h2 class="mb-3 text-sm font-semibold tracking-wide uppercase opacity-70">
               Key dates

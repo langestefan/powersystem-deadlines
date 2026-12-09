@@ -1,0 +1,111 @@
+# ---------------------------------------------------------------------------
+# School template. Copy this file to <school-slug>.yml and fill it in.
+# Files starting with "_" are ignored by the site.
+#
+# A school is a summer or winter school: a course of lectures, usually for PhD
+# students, that you apply to. Schools are listed on /schools, ordered by when
+# they take place, not on the homepage. The folder a file is in decides what
+# it is: conferences go in conferences/, other events in events/.
+#
+# One file per SERIES. Each year the school runs becomes one entry under
+# `editions:`. Do not create a second file for a new year.
+#
+# Run `npm run validate` before opening your pull request.
+# ---------------------------------------------------------------------------
+
+# Short name, as people say it out loud.
+name: Grid Summer School
+
+# Full official name, spelled out.
+full_name: International Summer School on Power Grid Operation
+
+# The organiser's page for the school (an edition can override this below).
+link: https://example.org/grid-summer-school
+
+# Organising body. One or more of:
+#   IEEE PES, IEEE PELS, IEEE IAS, IEEE IES, IEEE VTS, IEEE ComSoc, IEEE CSS,
+#   CIGRE, CIRED, IET, EPE, ACM, PSCC, VDE ETG, IFAC, EUCA, AACC, Other
+# A university or research group is `Other`.
+society:
+  - Other
+
+# annual | biennial | irregular
+frequency: annual
+
+# One or more tags. See CONTRIBUTING.md for the full list; unknown tags fail CI.
+tags:
+  - power-systems
+
+# Optional. One or two sentences shown on the school page: what it covers and
+# who it is for.
+description: >-
+  A week of lectures and exercises on operating power grids, for PhD students
+  and early-career researchers.
+
+editions:
+  - year: 2027
+
+    # Unique across the whole site. Convention: lowercase name + two-digit year.
+    id: grid-summer-school27
+
+    # Optional, only when this edition has its own page.
+    link: https://example.org/grid-summer-school-2027
+
+    # Optional: extra official pages the daily deadline check should read, for
+    # instance an "Apply" page holding the dates that the link above does not
+    # show. Never shown on the site.
+    # check_links:
+    #   - https://example.org/grid-summer-school-2027/apply
+
+    city: Delft
+    country: Netherlands
+    venue: Faculty of Electrical Engineering, TU Delft
+
+    # Human-readable dates, shown exactly as written.
+    date: June 14-18, 2027
+
+    # The date you last read the organiser's announcement and confirmed the
+    # details below. Required. Bump it whenever you re-check, even if nothing
+    # changed -- "still correct on this date" is the useful part.
+    verified: 2026-11-10
+
+    # Give both whenever the dates are known. Once applications close, the
+    # card counts down to the start.
+    start: 2027-06-14
+    end: 2027-06-18
+
+    # in-person | hybrid | online
+    format: in-person
+
+    # `date` must be quoted: 'YYYY-MM-DD HH:mm:ss', or the literal 'TBA'.
+    # Types: application (drives the countdown), notification, payment.
+    #
+    # Add `timezone:` (per deadline, or for the whole edition) ONLY when the
+    # announcement states one. If it does not, leave it out: the site then
+    # reads the time as UTC+12, the earliest it could mean, and labels it
+    # "assumed".
+    deadlines:
+      - type: application
+        label: Application
+        date: '2027-03-01 23:59:59'
+      - type: notification
+        label: Notification of acceptance
+        date: '2027-03-31 23:59:59'
+      - type: payment
+        label: Payment of the fee
+        date: '2027-04-30 23:59:59'
+
+    # Optional free text: fee, ECTS, who may apply.
+    note: >-
+      2 ECTS. Fee 500 EUR for PhD students, covering lunches and the social
+      programme.
+
+    # Leave out for a new edition. When you later correct or update one, add an
+    # entry per changed field: the date of your edit, the field (a deadline's
+    # `type` for a deadline), and its old and new value. Omit `old` for a value
+    # that was added. The site's changelog table is built from these.
+    # changes:
+    #   - date: 2027-02-01
+    #     field: application
+    #     old: '2027-03-01'
+    #     new: '2027-03-15'

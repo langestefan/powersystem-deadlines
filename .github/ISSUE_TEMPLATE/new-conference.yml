@@ -1,5 +1,5 @@
-name: Add a conference or event
-description: Report a power system conference or researcher event that is not listed yet.
+name: Add a conference, event or school
+description: Report a power system conference, researcher event or summer/winter school that is not listed yet.
 title: 'Add: '
 labels: [new-conference]
 body:
@@ -10,7 +10,8 @@ body:
 
         If you are comfortable with a pull request, adding the YAML file yourself
         is faster. Copy [`conferences/_TEMPLATE.yml`](../blob/main/conferences/_TEMPLATE.yml)
-        (or [`events/_TEMPLATE.yml`](../blob/main/events/_TEMPLATE.yml) for an event)
+        (or [`events/_TEMPLATE.yml`](../blob/main/events/_TEMPLATE.yml) for an event,
+        [`schools/_TEMPLATE.yml`](../blob/main/schools/_TEMPLATE.yml) for a summer or winter school)
         and see [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md). Otherwise fill this
         in and someone will open the PR for you.
 
@@ -20,10 +21,12 @@ body:
       label: Kind
       description: >-
         An event is a research meeting, PhD day or similar. It may have only a
-        registration or poster deadline, or none at all.
+        registration or poster deadline, or none at all. A school is a summer or
+        winter school that takes applications.
       options:
         - Conference
         - Event
+        - School
     validations:
       required: true
 

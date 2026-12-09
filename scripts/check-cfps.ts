@@ -194,7 +194,7 @@ interface Target {
 function loadTargets(): Target[] {
   const targets: Target[] = [];
 
-  // One directory per kind (KINDS in taxonomy.ts): conferences/ and events/.
+  // One directory per kind (KINDS in taxonomy.ts): conferences/, events/, schools/.
   for (const { id: kind, dir } of KINDS) {
     const path = join(ROOT, dir);
     if (!existsSync(path)) continue;

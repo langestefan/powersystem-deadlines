@@ -13,6 +13,7 @@ const { path } = Astro.props;
 const links = [
   { href: '/', label: 'Deadlines' },
   { href: '/events', label: 'Events' },
+  { href: '/schools', label: 'Schools' },
   { href: '/overview', label: 'Calendar' },
   { href: '/map', label: 'Map' },
   { href: '/past', label: 'Archive' },
@@ -26,8 +27,8 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
 <!--
   Subscribe is the primary button among the controls, not a nav link, so it
   is shown at every width: icon-only on a phone, labelled from `sm`. The
-  brand, seven links and the controls need about 985px on one row, so they only
-  share a row from `lg`:
+  brand, eight links and the controls need about 1050px on one row (measured:
+  1024px overflows), so they only share a row from `xl`:
   below it the nav wraps onto a row of its own (`w-full` plus flex-wrap) and
   scrolls sideways if even that is not enough. Ordering keeps the source in
   reading order while putting the controls at the right-hand end of both
@@ -35,7 +36,7 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
 -->
 <header class="sticky top-0 z-40 border-b bg-background/85 backdrop-blur">
   <div
-    class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 px-4 pt-3 pb-1.5 sm:px-6 lg:flex-nowrap lg:py-3"
+    class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 px-4 pt-3 pb-1.5 sm:px-6 xl:flex-nowrap xl:py-3"
   >
     <a
       href={withBase('/')}
@@ -46,7 +47,7 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
     </a>
 
     <nav
-      class="order-3 -mx-4 flex w-full items-center gap-1 overflow-x-auto px-4 pt-1.5 text-sm [scrollbar-width:none] sm:-mx-6 sm:px-6 lg:order-2 lg:mx-0 lg:ml-auto lg:w-auto lg:overflow-visible lg:px-0 lg:pt-0 [&::-webkit-scrollbar]:hidden"
+      class="order-3 -mx-4 flex w-full items-center gap-1 overflow-x-auto px-4 pt-1.5 text-sm [scrollbar-width:none] sm:-mx-6 sm:px-6 xl:order-2 xl:mx-0 xl:ml-auto xl:w-auto xl:overflow-visible xl:px-0 xl:pt-0 [&::-webkit-scrollbar]:hidden"
       aria-label="Main"
     >
       {
@@ -65,7 +66,7 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
       }
     </nav>
 
-    <div class="order-2 ml-auto flex items-center gap-1 lg:order-3 lg:ml-0">
+    <div class="order-2 ml-auto flex items-center gap-1 xl:order-3 xl:ml-0">
       <a
         href={withBase('/subscribe')}
         class="inline-flex items-center gap-1.5 rounded-md bg-primary p-2 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90 sm:px-3 sm:py-1.5"

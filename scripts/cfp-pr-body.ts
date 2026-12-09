@@ -37,7 +37,7 @@ for (const sha of git('rev-list', '--reverse', '--no-merges', `${base}..${head}`
   if (!id) continue;
   const file = git('diff-tree', '--no-commit-id', '--name-only', '-r', sha)
     .split('\n')
-    .find((path) => /^(conferences|events)\/[a-z0-9-]+\.yml$/.test(path));
+    .find((path) => /^(conferences|events|schools)\/[a-z0-9-]+\.yml$/.test(path));
   const body = git('log', '-1', '--format=%b', sha)
     .split('\n')
     .filter((line) => !line.startsWith(`${TRAILER}:`))

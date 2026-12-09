@@ -6,6 +6,7 @@ import type {
 } from '../content.config';
 import { regionForCountry } from './regions';
 import {
+  kindInfo,
   kindLabel,
   REGIONS,
   SOCIETIES,
@@ -76,7 +77,7 @@ export interface ConferenceEdition {
    * Set by conferences.ts from the collection entry; absent in unit tests.
    */
   sourcePath?: string;
-  /** "conference", or "event" for a meeting listed on /events instead of the homepage. */
+  /** "conference"; or "event" or "school", listed on their own page instead of the homepage. */
   kind: EntryKind;
   name: string;
   fullName: string;
@@ -278,10 +279,10 @@ export function submissionStatus(
 
 /**
  * What the edition's `link` is called. A conference links its call for papers;
- * an event often has none, only a page with the programme and a sign-up form.
+ * an event or school links its website, with the programme and a sign-up form.
  */
 export function officialLinkLabel(edition: ConferenceEdition): string {
-  return edition.kind === 'event' ? 'Website' : 'Call for papers';
+  return kindInfo(edition.kind).linkLabel;
 }
 
 /**

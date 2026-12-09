@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 
 import { REPO_URL } from '@/lib/site';
+import type { EntryKind } from '@/lib/taxonomy';
 import { cn } from '@/lib/utils';
 
 /**
@@ -27,7 +28,7 @@ interface FilterBarProps {
   regions: FilterOption[];
   totalCount: number;
   /** What the cards are, for the search label and empty states. */
-  noun?: 'conference' | 'event';
+  noun?: EntryKind;
 }
 
 interface FilterState {

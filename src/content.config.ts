@@ -178,7 +178,7 @@ const conferenceSchema = z.object({
 
 // Derived from the schemas via parse() rather than z.infer, because the `z`
 // re-exported by astro:content is a value export and carries no type namespace.
-// `kind` is not in the YAML: the directory decides it (conferences/ or events/),
+// `kind` is not in the YAML: the directory decides it (conferences/, events/, schools/),
 // and src/lib/conferences.ts adds it when reading each collection.
 export type ConferenceSeriesData = ReturnType<typeof conferenceSchema.parse> & { kind: EntryKind };
 export type EditionData = ReturnType<typeof editionSchema.parse>;
@@ -197,4 +197,5 @@ function seriesCollection(base: string) {
 export const collections = {
   conferences: seriesCollection('./conferences'),
   events: seriesCollection('./events'),
+  schools: seriesCollection('./schools'),
 };

@@ -29,6 +29,7 @@ const PLACES: Record<string, LatLon> = {
   'Eindhoven, Netherlands': [51.44, 5.47],
   'Guimarães, Portugal': [41.44, -8.3],
   'Heidelberg, Germany': [49.4, 8.67],
+  'Kongens Lyngby, Denmark': [55.77, 12.5],
   'Larnaca, Cyprus': [34.92, 33.62],
   'Limassol, Cyprus': [34.69, 33.04],
   'Lisbon, Portugal': [38.72, -9.14],

@@ -5,6 +5,7 @@ import {
   filterAttributes,
   flattenEdition,
   googleMapsUrl,
+  officialLinkLabel,
   resolveDeadline,
   sortByStart,
   submissionStatus,
@@ -186,6 +187,26 @@ describe('kind', () => {
   it('carries the series kind onto each edition', () => {
     expect(edition({}).kind).toBe('conference');
     expect(edition({ kind: 'event' }).kind).toBe('event');
+  });
+
+  it('makes a school findable by searching for "school"', () => {
+    expect(filterAttributes(edition({ kind: 'school' }))['data-search']).toContain('school');
+  });
+
+  it("names the edition's link by kind", () => {
+    expect(officialLinkLabel(edition({}))).toBe('Call for papers');
+    expect(officialLinkLabel(edition({ kind: 'school' }))).toBe('Website');
+  });
+
+  it("counts a school's application as the deadline to beat, not its notification", () => {
+    const school = edition({
+      kind: 'school',
+      deadlines: [
+        { type: 'notification', label: 'Notification', date: '2026-10-01 23:59:59' },
+        { type: 'application', label: 'Application', date: '2026-11-01 23:59:59' },
+      ],
+    });
+    expect(school.nextDeadline?.type).toBe('application');
   });
 
   it('makes an event findable by searching for "event"', () => {
