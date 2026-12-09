@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//powersystemdeadlines.org//powersystem-deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grid Science Winter School 2027 deadlines
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-CALDESC:Deadlines and dates for Grid Science Winter School and Confere
+ nce 2027.
+SOURCE;VALUE=URI:https://powersystemdeadlines.org/preview/pr-42/conference/
+ grid-science-winter-school27.ics
+BEGIN:VEVENT
+UID:grid-science-winter-school27-application@powersystemdeadlines.org
+DTSTAMP:20261209T230628Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+TRANSP:TRANSPARENT
+SUMMARY:Grid Science Winter School 2027: Scholarship application (23:59 UTC
+ +12 (assumed))
+DESCRIPTION:Grid Science Winter School and Conference (Grid Science Winter 
+ School 2027)\n\nScholarship application: 9 Oct 2026\, 23:59 UTC+12 (assume
+ d)\n\nSchool: January 11-15\, 2027\nLocation: Santa Fe\, USA\nVenue: Eldor
+ ado Hotel and Spa\n\nAll dates:\n  Scholarship application: 9 Oct 2026\, 2
+ 3:59 UTC+12 (assumed)\n  Scholarship decision: 30 Oct 2026\, 23:59 UTC+12 
+ (assumed)\n\nThe call for papers states no timezone. This is counted as UT
+ C+12\, the earliest it could plausibly mean\, so the countdown runs out be
+ fore the real deadline rather than after it.\n\n7th edition. Every student
+  attendee presents a poster\; the best become contributed talks. Scholarsh
+ ips\, applied for during registration with a poster abstract and CV\, refu
+ nd the registration fee and cover lodging and up to $2000 of travel\; LANL
+  staff and students are not eligible. The Eldorado's group rate of $205 a 
+ night is available until 14 December 2026\, with group code "LANL 2027 Gri
+ d".\n\nWebsite: https://web.cvent.com/event/d6dcb6c5-dee0-4a22-b782-873001
+ f3fed4/summary\nDetails: https://powersystemdeadlines.org/preview/pr-42/co
+ nference/grid-science-winter-school27
+LOCATION:Santa Fe\, USA
+URL;VALUE=URI:https://web.cvent.com/event/d6dcb6c5-dee0-4a22-b782-873001f3f
+ ed4/summary
+CATEGORIES:Power Systems,Computation & Optimization,Control
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grid-science-winter-school27-notification@powersystemdeadlines.org
+DTSTAMP:20261209T230628Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+TRANSP:TRANSPARENT
+SUMMARY:Grid Science Winter School 2027: Scholarship decision (23:59 UTC+12
+  (assumed))
+DESCRIPTION:Grid Science Winter School and Conference (Grid Science Winter 
+ School 2027)\n\nScholarship decision: 30 Oct 2026\, 23:59 UTC+12 (assumed)
+ \n\nSchool: January 11-15\, 2027\nLocation: Santa Fe\, USA\nVenue: Eldorad
+ o Hotel and Spa\n\nAll dates:\n  Scholarship application: 9 Oct 2026\, 23:
+ 59 UTC+12 (assumed)\n  Scholarship decision: 30 Oct 2026\, 23:59 UTC+12 (a
+ ssumed)\n\nThe call for papers states no timezone. This is counted as UTC+
+ 12\, the earliest it could plausibly mean\, so the countdown runs out befo
+ re the real deadline rather than after it.\n\n7th edition. Every student a
+ ttendee presents a poster\; the best become contributed talks. Scholarship
+ s\, applied for during registration with a poster abstract and CV\, refund
+  the registration fee and cover lodging and up to $2000 of travel\; LANL s
+ taff and students are not eligible. The Eldorado's group rate of $205 a ni
+ ght is available until 14 December 2026\, with group code "LANL 2027 Grid"
+ .\n\nWebsite: https://web.cvent.com/event/d6dcb6c5-dee0-4a22-b782-873001f3
+ fed4/summary\nDetails: https://powersystemdeadlines.org/preview/pr-42/conf
+ erence/grid-science-winter-school27
+LOCATION:Santa Fe\, USA
+URL;VALUE=URI:https://web.cvent.com/event/d6dcb6c5-dee0-4a22-b782-873001f3f
+ ed4/summary
+CATEGORIES:Power Systems,Computation & Optimization,Control
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:grid-science-winter-school27-event@powersystemdeadlines.org
+DTSTAMP:20261209T230628Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:Grid Science Winter School 2027
+DESCRIPTION:Grid Science Winter School and Conference (Grid Science Winter 
+ School 2027)\n\nSchool: January 11-15\, 2027\nLocation: Santa Fe\, USA\nVe
+ nue: Eldorado Hotel and Spa\n\nAll dates:\n  Scholarship application: 9 Oc
+ t 2026\, 23:59 UTC+12 (assumed)\n  Scholarship decision: 30 Oct 2026\, 23:
+ 59 UTC+12 (assumed)\n\nThe call for papers states no timezone. This is cou
+ nted as UTC+12\, the earliest it could plausibly mean\, so the countdown r
+ uns out before the real deadline rather than after it.\n\n7th edition. Eve
+ ry student attendee presents a poster\; the best become contributed talks.
+  Scholarships\, applied for during registration with a poster abstract and
+  CV\, refund the registration fee and cover lodging and up to $2000 of tra
+ vel\; LANL staff and students are not eligible. The Eldorado's group rate 
+ of $205 a night is available until 14 December 2026\, with group code "LAN
+ L 2027 Grid".\n\nWebsite: https://web.cvent.com/event/d6dcb6c5-dee0-4a22-b
+ 782-873001f3fed4/summary\nDetails: https://powersystemdeadlines.org/previe
+ w/pr-42/conference/grid-science-winter-school27
+LOCATION:Eldorado Hotel and Spa\, Santa Fe\, USA
+URL;VALUE=URI:https://web.cvent.com/event/d6dcb6c5-dee0-4a22-b782-873001f3f
+ ed4/summary
+CATEGORIES:Power Systems,Computation & Optimization,Control
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
