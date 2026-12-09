@@ -13,7 +13,7 @@ SOURCE;VALUE=URI:https://powersystemdeadlines.org/preview/pr-42/conference/
  grid-science-winter-school27.ics
 BEGIN:VEVENT
 UID:grid-science-winter-school27-application@powersystemdeadlines.org
-DTSTAMP:20261209T230628Z
+DTSTAMP:20261209T231443Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 TRANSP:TRANSPARENT
@@ -32,9 +32,9 @@ DESCRIPTION:Grid Science Winter School and Conference (Grid Science Winter
  nd the registration fee and cover lodging and up to $2000 of travel\; LANL
   staff and students are not eligible. The Eldorado's group rate of $205 a 
  night is available until 14 December 2026\, with group code "LANL 2027 Gri
- d".\n\nWebsite: https://web.cvent.com/event/d6dcb6c5-dee0-4a22-b782-873001
- f3fed4/summary\nDetails: https://powersystemdeadlines.org/preview/pr-42/co
- nference/grid-science-winter-school27
+ d". The programme is still a draft.\n\nWebsite: https://web.cvent.com/even
+ t/d6dcb6c5-dee0-4a22-b782-873001f3fed4/summary\nDetails: https://powersyst
+ emdeadlines.org/preview/pr-42/conference/grid-science-winter-school27
 LOCATION:Santa Fe\, USA
 URL;VALUE=URI:https://web.cvent.com/event/d6dcb6c5-dee0-4a22-b782-873001f3f
  ed4/summary
@@ -54,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:grid-science-winter-school27-notification@powersystemdeadlines.org
-DTSTAMP:20261209T230628Z
+DTSTAMP:20261209T231443Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 TRANSP:TRANSPARENT
@@ -73,9 +73,9 @@ DESCRIPTION:Grid Science Winter School and Conference (Grid Science Winter
   the registration fee and cover lodging and up to $2000 of travel\; LANL s
  taff and students are not eligible. The Eldorado's group rate of $205 a ni
  ght is available until 14 December 2026\, with group code "LANL 2027 Grid"
- .\n\nWebsite: https://web.cvent.com/event/d6dcb6c5-dee0-4a22-b782-873001f3
- fed4/summary\nDetails: https://powersystemdeadlines.org/preview/pr-42/conf
- erence/grid-science-winter-school27
+ . The programme is still a draft.\n\nWebsite: https://web.cvent.com/event/
+ d6dcb6c5-dee0-4a22-b782-873001f3fed4/summary\nDetails: https://powersystem
+ deadlines.org/preview/pr-42/conference/grid-science-winter-school27
 LOCATION:Santa Fe\, USA
 URL;VALUE=URI:https://web.cvent.com/event/d6dcb6c5-dee0-4a22-b782-873001f3f
  ed4/summary
@@ -95,7 +95,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:grid-science-winter-school27-event@powersystemdeadlines.org
-DTSTAMP:20261209T230628Z
+DTSTAMP:20261209T231443Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
@@ -112,9 +112,10 @@ DESCRIPTION:Grid Science Winter School and Conference (Grid Science Winter
   CV\, refund the registration fee and cover lodging and up to $2000 of tra
  vel\; LANL staff and students are not eligible. The Eldorado's group rate 
  of $205 a night is available until 14 December 2026\, with group code "LAN
- L 2027 Grid".\n\nWebsite: https://web.cvent.com/event/d6dcb6c5-dee0-4a22-b
- 782-873001f3fed4/summary\nDetails: https://powersystemdeadlines.org/previe
- w/pr-42/conference/grid-science-winter-school27
+ L 2027 Grid". The programme is still a draft.\n\nWebsite: https://web.cven
+ t.com/event/d6dcb6c5-dee0-4a22-b782-873001f3fed4/summary\nDetails: https:/
+ /powersystemdeadlines.org/preview/pr-42/conference/grid-science-winter-sch
+ ool27
 LOCATION:Eldorado Hotel and Spa\, Santa Fe\, USA
 URL;VALUE=URI:https://web.cvent.com/event/d6dcb6c5-dee0-4a22-b782-873001f3f
  ed4/summary
