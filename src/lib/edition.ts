@@ -246,7 +246,7 @@ export interface ProgramDay {
 }
 
 const BREAK_WORDS =
-  /\b(break|coffee|lunch|dinner|breakfast|transport|bus|walk-in|registration|reception|bar|drinks)\b/i;
+  /\b(break|coffee|lunch|dinner|breakfast|transport|bus|walk-in|registration|reception|bar|drinks|day ends)\b/i;
 const TALK_WORDS = /\b(keynote|lecture|talk|presentation|tutorial|plenary)\b/i;
 
 /**

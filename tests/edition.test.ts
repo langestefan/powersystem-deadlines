@@ -279,6 +279,8 @@ describe('programSlotKind', () => {
     ['Welcome reception', 'break'],
     ['Friday Bar', 'break'],
     ['Drinks', 'break'],
+    ['Day ends', 'break'],
+    ['Banquet talk', 'talk'],
     ['Poster Session I', 'session'],
     ['Best Poster Presentation I', 'session'],
     ['Excellence Scholarship Presentation', 'session'],
