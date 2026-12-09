@@ -100,6 +100,24 @@ editions:
       2 ECTS. Fee 500 EUR for PhD students, covering lunches and the social
       programme.
 
+    # Optional: the programme, in order, in the venue's local time. For a school
+    # that runs over several days, give every slot its `day:`; the page then
+    # shows one heading per day. Quote each time. Only `time` and `session` are
+    # required; `session` is the kind of slot as the programme words it.
+    # program:
+    #   - day: 2027-06-14
+    #     time: '09:00'
+    #     session: Lecture
+    #     title: The lecture's title
+    #     speaker: Name and affiliation
+    #   - day: 2027-06-14
+    #     time: '12:30'
+    #     session: Lunch
+    #   - day: 2027-06-15
+    #     time: '09:00'
+    #     session: Lab visit
+    #     details: Where it is and how to get there
+
     # Leave out for a new edition. When you later correct or update one, add an
     # entry per changed field: the date of your edit, the field (a deadline's
     # `type` for a deadline), and its old and new value. Omit `old` for a value

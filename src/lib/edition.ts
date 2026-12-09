@@ -224,6 +224,38 @@ export function sortEditions(editions: ConferenceEdition[]): ConferenceEdition[]
  * day it happens is the thing to plan around; a poster deadline, if it has one,
  * still shows on its card.
  */
+/** The programme slots of one day, under a heading such as "Sunday 23 May". */
+export interface ProgramDay {
+  /** YYYY-MM-DD, or undefined for a programme that gives no days. */
+  day?: string;
+  heading?: string;
+  items: ProgramItemData[];
+}
+
+/**
+ * The programme split into its days, in the order listed. A one-day programme,
+ * whose slots give no `day:`, comes back as a single group without a heading.
+ */
+export function programDays(edition: Pick<ConferenceEdition, 'program'>): ProgramDay[] {
+  const days: ProgramDay[] = [];
+  for (const item of edition.program) {
+    const last = days.at(-1);
+    if (last && last.day === item.day) last.items.push(item);
+    else days.push({ day: item.day, heading: item.day && dayHeading(item.day), items: [item] });
+  }
+  return days;
+}
+
+/** "Sunday 23 May", read as a calendar day, so no timezone can move it. */
+function dayHeading(day: string): string {
+  return new Date(`${day}T00:00:00Z`).toLocaleDateString('en-GB', {
+    weekday: 'long',
+    day: 'numeric',
+    month: 'long',
+    timeZone: 'UTC',
+  });
+}
+
 export function sortByStart(editions: ConferenceEdition[]): ConferenceEdition[] {
   const key = (edition: ConferenceEdition) => edition.start?.getTime() ?? Number.MAX_SAFE_INTEGER;
   return [...editions].sort((a, b) => key(a) - key(b) || a.name.localeCompare(b.name));

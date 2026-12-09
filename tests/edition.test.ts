@@ -6,6 +6,7 @@ import {
   flattenEdition,
   googleMapsUrl,
   officialLinkLabel,
+  programDays,
   resolveDeadline,
   sortByStart,
   submissionStatus,
@@ -234,6 +235,26 @@ describe('sortByStart', () => {
 describe('program', () => {
   it('is empty when the YAML lists none', () => {
     expect(edition({}).program).toEqual([]);
+  });
+});
+
+describe('programDays', () => {
+  const slot = (time: string, day?: string) => ({ time, session: 'Lecture', day });
+
+  it('keeps a one-day programme as one group without a heading', () => {
+    expect(programDays({ program: [slot('09:00'), slot('10:00')] })).toEqual([
+      { day: undefined, heading: undefined, items: [slot('09:00'), slot('10:00')] },
+    ]);
+  });
+
+  it('splits a multi-day programme under one heading per day', () => {
+    const days = programDays({
+      program: [slot('14:15', '2027-05-23'), slot('09:00', '2027-05-24'), slot('10:45', '2027-05-24')],
+    });
+    expect(days.map((d) => [d.heading, d.items.map((i) => i.time)])).toEqual([
+      ['Sunday 23 May', ['14:15']],
+      ['Monday 24 May', ['09:00', '10:45']],
+    ]);
   });
 });
 

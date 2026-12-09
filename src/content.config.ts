@@ -107,6 +107,11 @@ const changeSchema = z
  * submission closes, so no timezone is involved.
  */
 const programItemSchema = z.object({
+  /**
+   * The day of a programme that runs over several days, YYYY-MM-DD. Give it on
+   * every slot or on none: the edition page groups slots under one heading per day.
+   */
+  day: dayString.optional(),
   time: z
     .string({
       error: 'Programme `time` must be a quoted "HH:MM" string, e.g. time: \'09:15\'.',

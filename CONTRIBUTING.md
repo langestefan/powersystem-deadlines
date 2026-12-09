@@ -42,7 +42,8 @@ applications close, the card counts down to the school's start.
 An event (or a conference) can list its programme under `program:`, in order and in the venue's
 local time. Each slot needs a quoted `time` (`'09:15'`) and a `session` (`Presentation`, `Break`,
 as the programme words it), and may add a `title`, a `speaker` and `details`. It is shown on the
-edition page.
+edition page. A programme over several days gives every slot a `day:` (`2027-05-24`), and the page
+shows one heading per day; validation checks that each day falls within `start:` and `end:`.
 
 ## Adding a new year to a conference that is already listed
 
