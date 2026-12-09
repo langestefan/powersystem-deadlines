@@ -41,7 +41,8 @@ function canonical(value: unknown): string {
   return JSON.stringify(value);
 }
 
-const same = (a: unknown, b: unknown) => canonical(a) === canonical(b);
+/** Deep equality that ignores key order. */
+export const same = (a: unknown, b: unknown) => canonical(a) === canonical(b);
 
 type Doc = Record<string, unknown>;
 

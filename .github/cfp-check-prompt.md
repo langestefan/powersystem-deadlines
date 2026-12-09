@@ -42,15 +42,20 @@ Read `CLAUDE.md` first, especially "Working with conference data". Its rules app
      `venue`, …), and `old:` / `new:` are the old and new values as `YYYY-MM-DD` strings (or
      `TBA`). Never alter existing entries. Follow the examples in `conferences/*.yml` and `events/*.yml`.
    - Set the edition's `verified:` to today.
-3. If you changed the YAML, write `cfp-proposals/<edition id>.md`:
-   - First line: the title, `CFP check: <Name> <year> – <what changed>`.
-   - Then one bullet per changed field (old → new). Each bullet gives the URL and the exact
-     sentence from the page that supports it, as a quote.
-   - Then list anything you looked at and left alone, and why.
+3. If you changed the YAML, write `cfp-proposals/<edition id>.md`. The pull request already
+   shows each change (old → new, read from your `changes:` entries) and links the official
+   pages, so the description only has to prove the change. Keep it short:
+   - First line: the title, `CFP check: <Name> <year> – <what changed>`, under 70 characters.
+   - Then one bullet per changed field: `<label>: <old> → <new>`, the URL, and the exact
+     sentence from the page that supports it, as a quote. One line each.
+   - Then `Left alone:` with at most three one-line bullets, only for what a reviewer would
+     otherwise ask about (pages that disagree, a date you judged ambiguous, a timezone the
+     page states but the data lacks). Skip dates that simply match.
 4. If the page confirms the data is already correct, and the findings include `stale`, set only
    `verified:` to today. Write the description titled `CFP check: <Name> <year> – re-verified,
-   no change`, quoting the dates you confirmed. Otherwise, if nothing changed, edit nothing and
-   write nothing.
+   no change`, then one line naming the page that confirms the dates, and at most three
+   one-line bullets for anything a maintainer should act on. Do not list every confirmed date.
+   Otherwise, if nothing changed, edit nothing and write nothing.
 
 ## Safety
 

@@ -145,44 +145,13 @@ if [[ $(git rev-list --count origin/main..HEAD) -eq 0 ]]; then
   exit $status
 fi
 
-mapfile -t commits < <(git rev-list --reverse origin/main..HEAD)
-editions=0
-for commit in "${commits[@]}"; do
-  if [[ -n $(git log -1 --format="%(trailers:key=$trailer,valueonly)" "$commit") ]]; then
-    editions=$((editions + 1))
-  fi
-done
-if [[ $editions -eq 1 ]]; then title='CFP check: 1 edition re-checked'
-else title="CFP check: $editions editions re-checked"; fi
+title=$(npx tsx scripts/cfp-pr-body.ts origin/main HEAD --title)
 
+# Changed editions first, with what changed and the page to check it against; the
+# evidence and the editions only re-verified are collapsed (src/lib/cfpPrBody.ts).
 {
-  # One row per commit. Subjects read "CFP check: <Name> <year> – <result>"; pipes are
-  # escaped because the subject came via a web page.
-  printf '| Edition | Result | Commit |\n|---|---|---|\n'
-  for commit in "${commits[@]}"; do
-    subject=$(git log -1 --format=%s "$commit" | sed -e 's/^CFP check: //' -e 's/|/\\|/g')
-    name=${subject%% – *}
-    result=${subject#"$name"}
-    result=${result# – }
-    printf '| %s | %s | %s |\n' "$name" "$result" "$(git rev-parse --short=8 "$commit")"
-  done
-  for commit in "${commits[@]}"; do
-    [[ -n $(git log -1 --format="%(trailers:key=$trailer,valueonly)" "$commit") ]] || continue
-    printf '\n---\n\n## %s\n\n' "$(git log -1 --format=%s "$commit" | sed 's/^CFP check: //')"
-    git log -1 --format=%b "$commit" | sed "/^$trailer:/d"
-  done
-} | defuse | cat -s > "$tmp/sections.md"
-{
-  if [[ $(wc -c < "$tmp/sections.md") -gt 60000 ]]; then
-    head -c 60000 "$tmp/sections.md"
-    printf '\n\n*Truncated: each commit message holds its full section.*\n'
-  else
-    cat "$tmp/sections.md"
-  fi
-  printf '\n---\n'
-  printf 'Proposed by the daily CFP check (`.github/workflows/check-deadlines.yml`), which '
-  printf 'keeps adding to this pull request until it is merged or closed. '
-  printf 'Check every change against the quoted official page before merging.\n\n'
+  npx tsx scripts/cfp-pr-body.ts origin/main HEAD | defuse | cat -s
+  printf '\n---\n\n'
   printf '🤖 Generated with [Claude Code](https://claude.com/claude-code)\n'
 } > "$tmp/body.md"
 
