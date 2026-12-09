@@ -110,7 +110,9 @@ calendar and feeds; only the listing splits: the homepage shows conferences, whi
 counts down to its start instead. A school's deadlines are `application` (a submission, so it
 drives the countdown), `notification` and `payment`. An edition may carry an optional
 `program:` (local `HH:MM` times, never converted), shown on its page; a multi-day one gives each
-slot a `day:`, and `programDays()` in `edition.ts` groups it under one heading per day.
+slot a `day:`, and `programDays()` in `edition.ts` groups it by day. `ProgramSchedule.astro` draws it as
+a linear schedule (a time block per slot, coloured by `programSlotKind()` through `PROGRAM_SLOT_STYLES`),
+with one inline script turning the server-rendered days into tabs.
 
 `submissionStatus()` in `edition.ts` decides the homepage bucket. `closed` (every dated deadline
 has passed) and `unannounced` (TBA, or nothing listed) are deliberately separate states: they are

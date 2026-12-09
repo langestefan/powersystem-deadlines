@@ -224,34 +224,86 @@ export function sortEditions(editions: ConferenceEdition[]): ConferenceEdition[]
  * day it happens is the thing to plan around; a poster deadline, if it has one,
  * still shows on its card.
  */
+/** How a programme slot is drawn: a talk, a break, or any other session. */
+export type ProgramSlotKind = 'talk' | 'break' | 'session';
+
+/** One programme slot, with what the page needs to draw it. */
+export interface ProgramSlot extends ProgramItemData {
+  kind: ProgramSlotKind;
+  /** Until the next slot that day; unknown for a day's last slot. */
+  minutes?: number;
+}
+
 /** The programme slots of one day, under a heading such as "Sunday 23 May". */
 export interface ProgramDay {
   /** YYYY-MM-DD, or undefined for a programme that gives no days. */
   day?: string;
+  /** "Sunday 23 May". */
   heading?: string;
-  items: ProgramItemData[];
+  /** "Sun 23 May", for a day tab. */
+  shortHeading?: string;
+  items: ProgramSlot[];
 }
 
+const BREAK_WORDS =
+  /\b(break|coffee|lunch|dinner|breakfast|transport|bus|walk-in|registration|reception|bar|drinks)\b/i;
+const TALK_WORDS = /\b(keynote|lecture|talk|presentation|tutorial|plenary)\b/i;
+
 /**
- * The programme split into its days, in the order listed. A one-day programme,
- * whose slots give no `day:`, comes back as a single group without a heading.
+ * What a slot is, from how the programme words its `session`. A break wins over
+ * a talk ("Coffee break"), and a presentation of prizes or posters is not a
+ * talk, so "Best Poster Presentation" stays a plain session.
+ */
+export function programSlotKind(session: string): ProgramSlotKind {
+  if (BREAK_WORDS.test(session)) return 'break';
+  if (/\b(poster|scholarship|award)\b/i.test(session)) return 'session';
+  if (TALK_WORDS.test(session)) return 'talk';
+  return 'session';
+}
+
+const toMinutes = (time: string) => Number(time.slice(0, 2)) * 60 + Number(time.slice(3, 5));
+
+/**
+ * The programme split into its days, in the order listed, each slot with its
+ * kind and length. A one-day programme, whose slots give no `day:`, comes back
+ * as a single group without a heading.
  */
 export function programDays(edition: Pick<ConferenceEdition, 'program'>): ProgramDay[] {
   const days: ProgramDay[] = [];
   for (const item of edition.program) {
+    const slot: ProgramSlot = { ...item, kind: programSlotKind(item.session) };
     const last = days.at(-1);
-    if (last && last.day === item.day) last.items.push(item);
-    else days.push({ day: item.day, heading: item.day && dayHeading(item.day), items: [item] });
+    if (last && last.day === item.day) {
+      const previous = last.items.at(-1)!;
+      const minutes = toMinutes(item.time) - toMinutes(previous.time);
+      if (minutes > 0) previous.minutes = minutes;
+      last.items.push(slot);
+    } else {
+      days.push({
+        day: item.day,
+        heading: item.day && dayHeading(item.day, 'long'),
+        shortHeading: item.day && dayHeading(item.day, 'short'),
+        items: [slot],
+      });
+    }
   }
   return days;
 }
 
-/** "Sunday 23 May", read as a calendar day, so no timezone can move it. */
-function dayHeading(day: string): string {
+/** "45min", "1h", "1h30min", as a schedule writes it. */
+export function formatSlotLength(minutes: number): string {
+  const hours = Math.floor(minutes / 60);
+  const rest = minutes % 60;
+  if (!hours) return `${rest}min`;
+  return rest ? `${hours}h${rest}min` : `${hours}h`;
+}
+
+/** "Sunday 23 May" or "Sun 23 May", read as a calendar day, so no timezone can move it. */
+function dayHeading(day: string, weekday: 'long' | 'short'): string {
   return new Date(`${day}T00:00:00Z`).toLocaleDateString('en-GB', {
-    weekday: 'long',
+    weekday,
     day: 'numeric',
-    month: 'long',
+    month: weekday === 'long' ? 'long' : 'short',
     timeZone: 'UTC',
   });
 }

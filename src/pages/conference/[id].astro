@@ -14,13 +14,13 @@ import Badge from '@/components/Badge.astro';
 import Countdown from '@/components/Countdown.astro';
 import GitHubIcon from '@/components/GitHubIcon.astro';
 import DeadlineTable from '@/components/DeadlineTable.astro';
+import ProgramSchedule from '@/components/ProgramSchedule.astro';
 import SubscribeLinks from '@/components/SubscribeLinks.tsx';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import {
   getAllEditions,
   googleMapsUrl,
   locationLabel,
-  programDays,
   type ConferenceEdition,
 } from '@/lib/conferences';
 import { conferenceFeedPath, feedUrl, googleSubscribeUrl, webcalUrl } from '@/lib/feeds';
@@ -163,39 +163,7 @@ const submissionLabels: Record<string, string> = {
             <h2 class="mb-3 text-sm font-semibold tracking-wide uppercase opacity-70">
               Programme
             </h2>
-            <div class="space-y-5">
-              {programDays(edition).map((group) => (
-                <div>
-                  {group.heading && (
-                    <h3 class="mb-2 border-b pb-1.5 text-sm font-semibold">
-                      <time datetime={group.day}>{group.heading}</time>
-                    </h3>
-                  )}
-                  <ol class="divide-y text-sm">
-                    {group.items.map((item) => (
-                      <li class="grid grid-cols-[3.5rem_minmax(0,1fr)] gap-x-3 py-2 first:pt-0 last:pb-0">
-                        <time class="font-medium tabular-nums">{item.time}</time>
-                        <div class="min-w-0 wrap-break-word">
-                          <p>
-                            <span class="text-muted-foreground">{item.session}</span>
-                            {item.title && (
-                              <>
-                                <span class="text-muted-foreground"> · </span>
-                                <span class="font-medium">{item.title}</span>
-                              </>
-                            )}
-                          </p>
-                          {item.speaker && <p class="mt-0.5">{item.speaker}</p>}
-                          {item.details && (
-                            <p class="mt-0.5 text-muted-foreground">{item.details}</p>
-                          )}
-                        </div>
-                      </li>
-                    ))}
-                  </ol>
-                </div>
-              ))}
-            </div>
+            <ProgramSchedule edition={edition} />
           </section>
         )
       }

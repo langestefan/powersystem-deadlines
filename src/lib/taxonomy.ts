@@ -366,6 +366,29 @@ export const DEADLINE_TYPE_STYLES: Record<string, DeadlineTypeStyle> = {
   payment: { label: 'Registration', dotClass: 'bg-rose-500' },
 };
 
+/**
+ * How each kind of programme slot is drawn on the edition page: a solid time
+ * block for talks, the accent tint for other sessions, muted grey for breaks.
+ * Literal, never interpolated, so the JIT compiler sees every class.
+ */
+export const PROGRAM_SLOT_STYLES = {
+  talk: {
+    card: 'border bg-card',
+    block: 'bg-primary text-primary-foreground',
+    label: 'text-primary',
+  },
+  session: {
+    card: 'border bg-card',
+    block: 'bg-accent text-accent-foreground',
+    label: 'text-muted-foreground',
+  },
+  break: {
+    card: 'border border-transparent bg-muted',
+    block: 'bg-muted-foreground/15 text-muted-foreground',
+    label: 'text-muted-foreground',
+  },
+} as const;
+
 /** `type` is free text in the schema, so this has to answer for anything. */
 const UNKNOWN_DEADLINE_TYPE: DeadlineTypeStyle = { label: 'Other', dotClass: 'bg-slate-400' };
 

@@ -5,8 +5,10 @@ import {
   filterAttributes,
   flattenEdition,
   googleMapsUrl,
+  formatSlotLength,
   officialLinkLabel,
   programDays,
+  programSlotKind,
   resolveDeadline,
   sortByStart,
   submissionStatus,
@@ -239,22 +241,57 @@ describe('program', () => {
 });
 
 describe('programDays', () => {
-  const slot = (time: string, day?: string) => ({ time, session: 'Lecture', day });
+  const slot = (time: string, day?: string, session = 'Lecture') => ({ time, session, day });
 
   it('keeps a one-day programme as one group without a heading', () => {
-    expect(programDays({ program: [slot('09:00'), slot('10:00')] })).toEqual([
-      { day: undefined, heading: undefined, items: [slot('09:00'), slot('10:00')] },
-    ]);
+    const [only, ...rest] = programDays({ program: [slot('09:00'), slot('10:00')] });
+    expect(rest).toEqual([]);
+    expect(only!.heading).toBeUndefined();
+    expect(only!.items.map((i) => i.time)).toEqual(['09:00', '10:00']);
   });
 
   it('splits a multi-day programme under one heading per day', () => {
     const days = programDays({
       program: [slot('14:15', '2027-05-23'), slot('09:00', '2027-05-24'), slot('10:45', '2027-05-24')],
     });
-    expect(days.map((d) => [d.heading, d.items.map((i) => i.time)])).toEqual([
-      ['Sunday 23 May', ['14:15']],
-      ['Monday 24 May', ['09:00', '10:45']],
+    expect(days.map((d) => [d.heading, d.shortHeading, d.items.map((i) => i.time)])).toEqual([
+      ['Sunday 23 May', 'Sun 23 May', ['14:15']],
+      ['Monday 24 May', 'Mon 24 May', ['09:00', '10:45']],
     ]);
+  });
+
+  it("measures each slot up to the next one that day, and not across days", () => {
+    const days = programDays({
+      program: [slot('09:00', '2027-05-24'), slot('10:30', '2027-05-24'), slot('09:00', '2027-05-25')],
+    });
+    expect(days.flatMap((d) => d.items.map((i) => i.minutes))).toEqual([90, undefined, undefined]);
+  });
+});
+
+describe('programSlotKind', () => {
+  it.each([
+    ['Keynote', 'talk'],
+    ['Lecture', 'talk'],
+    ['Presentation', 'talk'],
+    ['Coffee break', 'break'],
+    ['Lunch', 'break'],
+    ['Transport', 'break'],
+    ['Welcome reception', 'break'],
+    ['Friday Bar', 'break'],
+    ['Drinks', 'break'],
+    ['Poster Session I', 'session'],
+    ['Best Poster Presentation I', 'session'],
+    ['Excellence Scholarship Presentation', 'session'],
+    ['Keynote Panel', 'talk'],
+    ['Lab Visits', 'session'],
+  ])('reads %s as a %s', (session, kind) => {
+    expect(programSlotKind(session)).toBe(kind);
+  });
+});
+
+describe('formatSlotLength', () => {
+  it('writes lengths the way a schedule does', () => {
+    expect([45, 60, 90, 75].map(formatSlotLength)).toEqual(['45min', '1h', '1h30min', '1h15min']);
   });
 });
 
