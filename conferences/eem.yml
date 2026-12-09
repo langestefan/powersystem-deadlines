@@ -19,7 +19,7 @@ editions:
     country: Germany
     venue: TU Dresden
     date: September 14-17, 2027
-    verified: 2026-12-10
+    verified: 2026-12-09
     start: 2027-09-14
     end: 2027-09-17
     format: in-person
@@ -54,28 +54,28 @@ editions:
       gives 30 August 2027 for the final paper, the website 31 August; the
       earlier date is listed.
     changes:
-      - date: 2026-12-10
+      - date: 2026-12-09
         field: abstract
         new: '2027-02-28'
-      - date: 2026-12-10
+      - date: 2026-12-09
         field: notification
         new: '2027-03-29'
-      - date: 2026-12-10
+      - date: 2026-12-09
         field: paper
         old: TBA
         new: '2027-05-30'
-      - date: 2026-12-10
+      - date: 2026-12-09
         field: notification
         new: '2027-06-30'
-      - date: 2026-12-10
+      - date: 2026-12-09
         field: early_registration
         new: '2027-07-15'
-      - date: 2026-12-10
+      - date: 2026-12-09
         field: camera_ready
         new: '2027-08-30'
-      - date: 2026-12-10
+      - date: 2026-12-09
         field: author_registration
         new: '2027-08-31'
-      - date: 2026-12-10
+      - date: 2026-12-09
         field: venue
         new: TU Dresden
