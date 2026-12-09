@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://powersystemdeadlines.org/preview/pr-42/sitemap-index.xml
