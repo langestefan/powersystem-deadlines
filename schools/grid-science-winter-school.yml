@@ -1,0 +1,346 @@
+name: Grid Science Winter School
+full_name: Grid Science Winter School and Conference
+link: https://web.cvent.com/event/d6dcb6c5-dee0-4a22-b782-873001f3fed4/summary
+society:
+  - Other
+frequency: biennial
+tags:
+  - power-systems
+  - computation-optimization
+  - control
+description: >-
+  Los Alamos National Laboratory's school on the theory and algorithms of
+  electrical and interdependent energy networks: AI, optimization and control
+  for energy systems. Three days of lectures for 30-40 graduate students and
+  postdocs, chosen by application, followed by a two-day conference. Funded by
+  the US Department of Energy's Office of Electricity.
+
+editions:
+  - year: 2027
+    id: grid-science-winter-school27
+    city: Santa Fe
+    country: USA
+    venue: Eldorado Hotel and Spa
+    date: January 11-15, 2027
+    verified: 2026-12-09
+    start: 2027-01-11
+    end: 2027-01-15
+    format: in-person
+    deadlines:
+      - type: application
+        label: Scholarship application
+        date: '2026-10-09 23:59:00'
+      - type: notification
+        label: Scholarship decision
+        date: '2026-10-30 23:59:59'
+    note: >-
+      7th edition. Every student attendee presents a poster; the best become
+      contributed talks. Scholarships, applied for during registration with a
+      poster abstract and CV, refund the registration fee and cover lodging and
+      up to $2000 of travel; LANL staff and students are not eligible. The
+      Eldorado's group rate of $205 a night is available until 14 December
+      2026, with group code "LANL 2027 Grid". The programme is still a draft.
+    # From the draft agenda on the event site (Agenda tab, seven page images),
+    # titled "Tentative Schedule and Draft Titles". The agenda gives 12-hour
+    # times without AM or PM; 1:30 onwards is read as afternoon and evening.
+    program:
+      - day: 2027-01-11
+        time: '07:00'
+        session: Breakfast
+      - day: 2027-01-11
+        time: '08:00'
+        session: Introduction
+        speaker: 'Chris Fryer, Manuel Garcia and Harsha Nagarajan'
+      - day: 2027-01-11
+        time: '08:30'
+        session: Lecture
+        title: 'A Tutorial of LLM'
+        speaker: 'Steven Low, Caltech'
+        details: 'AI in Energy Systems'
+      - day: 2027-01-11
+        time: '10:00'
+        session: Break
+      - day: 2027-01-11
+        time: '10:30'
+        session: Lecture
+        title: 'A Foundation Model for Power System Operations'
+        speaker: 'Baosen Zhang, University of Washington'
+        details: 'AI in Energy Systems'
+      - day: 2027-01-11
+        time: '12:00'
+        session: Lunch
+      - day: 2027-01-11
+        time: '13:30'
+        session: Lecture
+        title: 'Safe, Robust, and Generalizable Machine Learning for Power Systems'
+        speaker: 'Priya Donti, MIT'
+        details: 'AI in Energy Systems'
+      - day: 2027-01-11
+        time: '15:00'
+        session: Break
+      - day: 2027-01-11
+        time: '15:30'
+        session: Hackathon 1
+        title: 'A Tutorial on GPU Acceleration for Grid Science'
+        speaker: 'Miles Lubin, NVIDIA'
+      - day: 2027-01-11
+        time: '17:30'
+        session: Break
+      - day: 2027-01-11
+        time: '18:00'
+        session: Welcome reception
+      - day: 2027-01-11
+        time: '20:00'
+        session: Day ends
+      - day: 2027-01-12
+        time: '07:00'
+        session: Breakfast
+      - day: 2027-01-12
+        time: '08:30'
+        session: Lecture
+        title: 'Classical and Quantum Machine Learning for Power Grid Operations'
+        speaker: 'Vassilis Kekatos, Purdue University'
+        details: 'Control in Energy Systems'
+      - day: 2027-01-12
+        time: '10:00'
+        session: Break
+      - day: 2027-01-12
+        time: '10:30'
+        session: Lecture
+        title: 'Does AI know physics? AI Interpretability for Physical AI'
+        speaker: 'Guannan Qu, Carnegie Mellon University'
+        details: 'Control in Energy Systems'
+      - day: 2027-01-12
+        time: '12:00'
+        session: Lunch
+      - day: 2027-01-12
+        time: '13:30'
+        session: Lecture
+        speaker: 'Saverio Bolognani, ETH Zurich'
+        details: 'Control in Energy Systems; title TBD'
+      - day: 2027-01-12
+        time: '15:00'
+        session: Break
+      - day: 2027-01-12
+        time: '15:30'
+        session: Lecture
+        title: 'Control Design and Scalable Stability Conditions for Power Systems Dominated by Power Electronics and Renewables'
+        speaker: 'Dominic Gross, University of Wisconsin'
+        details: 'Control in Energy Systems'
+      - day: 2027-01-12
+        time: '17:00'
+        session: Break
+      - day: 2027-01-12
+        time: '17:30'
+        session: Poster session
+      - day: 2027-01-12
+        time: '19:30'
+        session: Day ends
+      - day: 2027-01-13
+        time: '07:00'
+        session: Breakfast
+      - day: 2027-01-13
+        time: '08:30'
+        session: Lecture
+        title: 'Trustworthy AI for Energy Systems'
+        speaker: 'Pascal Van Hentenryck, Georgia Institute of Technology'
+        details: 'Optimization in Energy Systems'
+      - day: 2027-01-13
+        time: '10:00'
+        session: Break
+      - day: 2027-01-13
+        time: '10:30'
+        session: Lecture
+        title: 'The Dual Frontier between AI and the Power Grid'
+        speaker: 'Hao Zhu, University of Texas'
+        details: 'Optimization in Energy Systems'
+      - day: 2027-01-13
+        time: '12:00'
+        session: Lunch
+      - day: 2027-01-13
+        time: '13:30'
+        session: Lecture
+        title: 'Advances in Contingency-Aware Nodal Power Grid Planning'
+        speaker: 'Andy Sun, MIT'
+        details: 'Optimization in Energy Systems'
+      - day: 2027-01-13
+        time: '15:00'
+        session: Break
+      - day: 2027-01-13
+        time: '15:30'
+        session: Talk
+        title: 'A Generalized Framework for Sensitivity-Based Transmission Reconfiguration'
+        speaker: 'Rabab Haider, MIT'
+        details: 'Conference session 1; the conference starts'
+      - day: 2027-01-13
+        time: '16:00'
+        session: Talk
+        title: 'Low-Rank and Lifted Semidefinite Programming for AC Optimal Transmission Switching'
+        speaker: 'Samuel Chevalier, University of Vermont'
+        details: 'Conference session 1'
+      - day: 2027-01-13
+        time: '16:30'
+        session: Talk
+        title: 'Building, Solving, and Validating Nodal Production Cost Models for US-Wide Simulations'
+        speaker: 'Ignacio Aravena, Lawrence Livermore National Laboratory'
+        details: 'Conference session 1'
+      - day: 2027-01-13
+        time: '17:00'
+        session: Day ends
+      - day: 2027-01-14
+        time: '07:00'
+        session: Breakfast
+      - day: 2027-01-14
+        time: '08:30'
+        session: Talk
+        title: 'AI Compute Meets Power Grids: Understanding, Predicting, and Shaping Data Center Demand'
+        speaker: 'Yize Chen, University of Alberta'
+        details: 'Conference session 2'
+      - day: 2027-01-14
+        time: '09:00'
+        session: Talk
+        title: 'GPU-to-Grid: Grid-Aware LLM Inference via Online Feedback Optimization'
+        speaker: 'Vladimir Dvorkin, University of Michigan'
+        details: 'Conference session 2'
+      - day: 2027-01-14
+        time: '09:30'
+        session: Talk
+        title: 'Power-Flexible Data Centers: From Workload Management to Grid Integration'
+        speaker: 'Ciaran Roberts, Emerald AI'
+        details: 'Conference session 2'
+      - day: 2027-01-14
+        time: '10:00'
+        session: Break
+      - day: 2027-01-14
+        time: '10:30'
+        session: Talk
+        title: 'Flexibility is All You Need for Data Center Integration'
+        speaker: 'Yury Dvorkin, Johns Hopkins University'
+        details: 'Conference session 3'
+      - day: 2027-01-14
+        time: '11:00'
+        session: Talk
+        title: 'A Faster Path to Power: Delay-Aware Planning and Robust Compute–Storage Operation of Flexible Data Centers'
+        speaker: 'Deepyoti Deka, MIT'
+        details: 'Conference session 3'
+      - day: 2027-01-14
+        time: '11:30'
+        session: Talk
+        title: 'Reducing Concentration Risk in Solutions to Optimization Problems'
+        speaker: 'Daniel Bienstock, Columbia University'
+        details: 'Conference session 3'
+      - day: 2027-01-14
+        time: '12:00'
+        session: Lunch
+      - day: 2027-01-14
+        time: '13:30'
+        session: Talk
+        speaker: 'Johanna Mathieu, University of Michigan'
+        details: 'Conference session 4; title TBD'
+      - day: 2027-01-14
+        time: '14:00'
+        session: Talk
+        title: 'Flexible Connection of Large Loads: Hosting Capacity Characterization and Price Impacts'
+        speaker: 'Junji Qin, Purdue University'
+        details: 'Conference session 4'
+      - day: 2027-01-14
+        time: '14:30'
+        session: Talk
+        title: 'Enabling Flexible Industrial Energy Demand: From Model-based to AI-driven Approaches'
+        speaker: 'Calvin Tsay, Imperial College London'
+        details: 'Conference session 4'
+      - day: 2027-01-14
+        time: '15:00'
+        session: Break
+      - day: 2027-01-14
+        time: '15:30'
+        session: Hackathon 2
+        title: 'Optimize Over Trained Neural Networks with MathOptAI.jl'
+        speaker: 'Robert Parker, Gurobi Optimization'
+      - day: 2027-01-14
+        time: '17:30'
+        session: Break
+      - day: 2027-01-14
+        time: '18:30'
+        session: Banquet talk
+        speaker: 'Ross Baldick, University of Texas'
+        details: 'Title TBD'
+      - day: 2027-01-15
+        time: '07:00'
+        session: Breakfast
+      - day: 2027-01-15
+        time: '08:30'
+        session: Talk
+        title: 'Differentiable Programming for PDE Control and Mixed-Integer Optimization'
+        speaker: 'Jan Drgona, Johns Hopkins University'
+        details: 'Conference session 5'
+      - day: 2027-01-15
+        time: '09:00'
+        session: Talk
+        title: 'Beyond Static N−1: Real-Time Screening of Post-Fault Grid Risks'
+        speaker: 'Laurent Pagnier, University of Arizona'
+        details: 'Conference session 5'
+      - day: 2027-01-15
+        time: '09:30'
+        session: Talk
+        title: 'Geometric characterization and co-design of distance relaying'
+        speaker: 'Joshua Taylor, New Jersey Institute of Technology'
+        details: 'Conference session 5'
+      - day: 2027-01-15
+        time: '10:00'
+        session: Break
+      - day: 2027-01-15
+        time: '10:30'
+        session: Talk
+        title: 'Grid Foundation Models: Toward Generalizable AI for Power Systems'
+        speaker: 'Hendrick Hamann, Brookhaven National Laboratory'
+        details: 'Conference session 6'
+      - day: 2027-01-15
+        time: '11:00'
+        session: Talk
+        title: 'Learning in Context: Tabular Foundation Models and Prior-Data Fitted Networks for Power Grids'
+        speaker: 'Parikshit Pareek, IIT Roorkee'
+        details: 'Conference session 6'
+      - day: 2027-01-15
+        time: '11:30'
+        session: Talk
+        title: 'Fit for Purpose: Goal-Oriented Power System Modeling and Monitoring'
+        speaker: 'Manish Singh, University of Wisconsin'
+        details: 'Conference session 6'
+      - day: 2027-01-15
+        time: '12:00'
+        session: Talk
+        speaker: 'Ferdinando Fiorretto, University of Virginia'
+        details: 'Conference session 6; title TBD'
+      - day: 2027-01-15
+        time: '12:30'
+        session: Lunch
+      - day: 2027-01-15
+        time: '13:45'
+        session: Talk
+        title: 'Grid Foundation Models in the Loop: Where Learned Models Screen and Exact Solvers Decide'
+        speaker: 'Kibaek Kim, Argonne National Laboratory'
+        details: 'Conference session 7'
+      - day: 2027-01-15
+        time: '14:15'
+        session: Talk
+        title: 'PowerChain: Safety-certified Agentic AI System for Power Grid Analyses'
+        speaker: 'Amritanshu Pandey, University of Vermont'
+        details: 'Conference session 7'
+      - day: 2027-01-15
+        time: '14:45'
+        session: Talk
+        title: 'Provable security and privacy for AI agents - are we there yet?'
+        speaker: 'Krishnamurthy Dvijotham, Google DeepMind'
+        details: 'Conference session 7'
+      - day: 2027-01-15
+        time: '15:15'
+        session: Break
+      - day: 2027-01-15
+        time: '15:45'
+        session: Poster winner presentations
+        speaker: 'Poster winners'
+      - day: 2027-01-15
+        time: '17:15'
+        session: Closing
+        speaker: 'Manuel Garcia and Harsha Nagarajan'
