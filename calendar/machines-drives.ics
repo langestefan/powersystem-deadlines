@@ -11,125 +11,8 @@ X-WR-CALDESC:Deadlines for conferences tagged "Machines & Drives".
 SOURCE;VALUE=URI:https://powersystemdeadlines.org/calendar/machines-drives.
  ics
 BEGIN:VEVENT
-UID:ias-am27-abstract@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-TRANSP:TRANSPARENT
-SUMMARY:IEEE IAS Annual Meeting 2027: Digest submission (extended) (23:59 U
- TC+12 (assumed))
-DESCRIPTION:IEEE Industry Applications Society Annual Meeting (IEEE IAS Ann
- ual Meeting 2027)\n\nDigest submission (extended): 14 Dec 2026\, 23:59 UTC
- +12 (assumed)\n\nConference: June 27 - July 1\, 2027\nLocation: Rome\, Ita
- ly\nVenue: Ergife Palace Hotel Roma\n\nAll dates:\n  Digest submission (ex
- tended): 14 Dec 2026\, 23:59 UTC+12 (assumed)\n  Author notification: 15 F
- eb 2027\, 23:59 UTC+12 (assumed)\n  Final paper with IEEE copyright form: 
- 15 Apr 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states no time
- zone. This is counted as UTC+12\, the earliest it could plausibly mean\, s
- o the countdown runs out before the real deadline rather than after it.\n\
- nEvery accepted paper must be covered by a full conference registration be
- fore the final manuscript is submitted\, and must be presented in person. 
- This edition incorporates the I&CPS Europe conference.\n\nCall for papers:
-  https://ias-am.ieee.org/2027/\nDetails: https://powersystemdeadlines.org/
- conference/ias-am27
-LOCATION:Rome\, Italy
-URL;VALUE=URI:https://ias-am.ieee.org/2027/
-CATEGORIES:Machines & Drives,Power Electronics,Power Quality,Protection & A
- utomation
-STATUS:CONFIRMED
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:One week until this submission deadline
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:One day until this submission deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ias-am27-notification@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270216
-TRANSP:TRANSPARENT
-SUMMARY:IEEE IAS Annual Meeting 2027: Author notification (23:59 UTC+12 (as
- sumed))
-DESCRIPTION:IEEE Industry Applications Society Annual Meeting (IEEE IAS Ann
- ual Meeting 2027)\n\nAuthor notification: 15 Feb 2027\, 23:59 UTC+12 (assu
- med)\n\nConference: June 27 - July 1\, 2027\nLocation: Rome\, Italy\nVenue
- : Ergife Palace Hotel Roma\n\nAll dates:\n  Digest submission (extended): 
- 14 Dec 2026\, 23:59 UTC+12 (assumed)\n  Author notification: 15 Feb 2027\,
-  23:59 UTC+12 (assumed)\n  Final paper with IEEE copyright form: 15 Apr 20
- 27\, 23:59 UTC+12 (assumed)\n\nThe call for papers states no timezone. Thi
- s is counted as UTC+12\, the earliest it could plausibly mean\, so the cou
- ntdown runs out before the real deadline rather than after it.\n\nEvery ac
- cepted paper must be covered by a full conference registration before the 
- final manuscript is submitted\, and must be presented in person. This edit
- ion incorporates the I&CPS Europe conference.\n\nCall for papers: https://
- ias-am.ieee.org/2027/\nDetails: https://powersystemdeadlines.org/conferenc
- e/ias-am27
-LOCATION:Rome\, Italy
-URL;VALUE=URI:https://ias-am.ieee.org/2027/
-CATEGORIES:Machines & Drives,Power Electronics,Power Quality,Protection & A
- utomation
-STATUS:CONFIRMED
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:One week until this submission deadline
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:One day until this submission deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ias-am27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
-DTSTART;VALUE=DATE:20270415
-DTEND;VALUE=DATE:20270416
-TRANSP:TRANSPARENT
-SUMMARY:IEEE IAS Annual Meeting 2027: Final paper with IEEE copyright form 
- (23:59 UTC+12 (assumed))
-DESCRIPTION:IEEE Industry Applications Society Annual Meeting (IEEE IAS Ann
- ual Meeting 2027)\n\nFinal paper with IEEE copyright form: 15 Apr 2027\, 2
- 3:59 UTC+12 (assumed)\n\nConference: June 27 - July 1\, 2027\nLocation: Ro
- me\, Italy\nVenue: Ergife Palace Hotel Roma\n\nAll dates:\n  Digest submis
- sion (extended): 14 Dec 2026\, 23:59 UTC+12 (assumed)\n  Author notificati
- on: 15 Feb 2027\, 23:59 UTC+12 (assumed)\n  Final paper with IEEE copyrigh
- t form: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states
-  no timezone. This is counted as UTC+12\, the earliest it could plausibly 
- mean\, so the countdown runs out before the real deadline rather than afte
- r it.\n\nEvery accepted paper must be covered by a full conference registr
- ation before the final manuscript is submitted\, and must be presented in 
- person. This edition incorporates the I&CPS Europe conference.\n\nCall for
-  papers: https://ias-am.ieee.org/2027/\nDetails: https://powersystemdeadli
- nes.org/conference/ias-am27
-LOCATION:Rome\, Italy
-URL;VALUE=URI:https://ias-am.ieee.org/2027/
-CATEGORIES:Machines & Drives,Power Electronics,Power Quality,Protection & A
- utomation
-STATUS:CONFIRMED
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:One week until this submission deadline
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:One day until this submission deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:isie27-workshop_proposal@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 TRANSP:TRANSPARENT
@@ -173,7 +56,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-tutorial_proposal@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 TRANSP:TRANSPARENT
@@ -217,7 +100,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-paper@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 TRANSP:TRANSPARENT
@@ -260,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-panel_proposal@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 TRANSP:TRANSPARENT
@@ -303,7 +186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-notification@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 TRANSP:TRANSPARENT
@@ -347,7 +230,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-notification-2@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -391,7 +274,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-paper-2@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 TRANSP:TRANSPARENT
@@ -435,7 +318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
@@ -478,7 +361,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-author_registration@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
@@ -521,7 +404,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-notification-3@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 TRANSP:TRANSPARENT
@@ -565,7 +448,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-paper@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 TRANSP:TRANSPARENT
@@ -605,7 +488,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-notification@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
 TRANSP:TRANSPARENT
@@ -645,7 +528,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-paper-2@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 TRANSP:TRANSPARENT
@@ -685,7 +568,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-notification-2@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 TRANSP:TRANSPARENT
@@ -725,7 +608,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-paper-3@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 TRANSP:TRANSPARENT
@@ -765,7 +648,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-notification-3@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 TRANSP:TRANSPARENT
@@ -805,7 +688,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-paper@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 TRANSP:TRANSPARENT
@@ -845,7 +728,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-paper-2@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 TRANSP:TRANSPARENT
@@ -885,7 +768,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-tutorial_proposal@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 TRANSP:TRANSPARENT
@@ -923,7 +806,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-notification@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 TRANSP:TRANSPARENT
@@ -962,7 +845,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
@@ -1001,7 +884,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-author_registration@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
@@ -1039,7 +922,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pcim-europe27-abstract@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 TRANSP:TRANSPARENT
@@ -1077,7 +960,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pcim-europe27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 TRANSP:TRANSPARENT
@@ -1116,7 +999,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce-asia27-paper@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 TRANSP:TRANSPARENT
@@ -1151,7 +1034,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce-asia27-notification@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 TRANSP:TRANSPARENT
@@ -1186,7 +1069,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce-asia27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 TRANSP:TRANSPARENT
@@ -1222,7 +1105,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce-asia27-early_registration@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
@@ -1257,7 +1140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-abstract@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 TRANSP:TRANSPARENT
@@ -1295,7 +1178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-workshop_proposal@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 TRANSP:TRANSPARENT
@@ -1335,7 +1218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-tutorial_proposal@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 TRANSP:TRANSPARENT
@@ -1373,7 +1256,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-session_notification@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -1411,7 +1294,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-notification@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
@@ -1449,7 +1332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -1489,7 +1372,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-presentation_upload@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -1529,7 +1412,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-paper@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 TRANSP:TRANSPARENT
@@ -1566,7 +1449,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-notification@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 TRANSP:TRANSPARENT
@@ -1603,7 +1486,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 TRANSP:TRANSPARENT
@@ -1639,7 +1522,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-author_registration@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 TRANSP:TRANSPARENT
@@ -1673,8 +1556,125 @@ DESCRIPTION:One day until this submission deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ias-am27-abstract@powersystemdeadlines.org
+DTSTAMP:20261214T210756Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:IEEE IAS Annual Meeting 2027: Digest submission (extended) (23:59 U
+ TC+12 (assumed))
+DESCRIPTION:IEEE Industry Applications Society Annual Meeting (IEEE IAS Ann
+ ual Meeting 2027)\n\nDigest submission (extended): 14 Dec 2026\, 23:59 UTC
+ +12 (assumed)\n\nConference: June 27 - July 1\, 2027\nLocation: Rome\, Ita
+ ly\nVenue: Ergife Palace Hotel Roma\n\nAll dates:\n  Digest submission (ex
+ tended): 14 Dec 2026\, 23:59 UTC+12 (assumed)\n  Author notification: 15 F
+ eb 2027\, 23:59 UTC+12 (assumed)\n  Final paper with IEEE copyright form: 
+ 15 Apr 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states no time
+ zone. This is counted as UTC+12\, the earliest it could plausibly mean\, s
+ o the countdown runs out before the real deadline rather than after it.\n\
+ nEvery accepted paper must be covered by a full conference registration be
+ fore the final manuscript is submitted\, and must be presented in person. 
+ This edition incorporates the I&CPS Europe conference.\n\nCall for papers:
+  https://ias-am.ieee.org/2027/\nDetails: https://powersystemdeadlines.org/
+ conference/ias-am27
+LOCATION:Rome\, Italy
+URL;VALUE=URI:https://ias-am.ieee.org/2027/
+CATEGORIES:Machines & Drives,Power Electronics,Power Quality,Protection & A
+ utomation
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ias-am27-notification@powersystemdeadlines.org
+DTSTAMP:20261214T210756Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+TRANSP:TRANSPARENT
+SUMMARY:IEEE IAS Annual Meeting 2027: Author notification (23:59 UTC+12 (as
+ sumed))
+DESCRIPTION:IEEE Industry Applications Society Annual Meeting (IEEE IAS Ann
+ ual Meeting 2027)\n\nAuthor notification: 15 Feb 2027\, 23:59 UTC+12 (assu
+ med)\n\nConference: June 27 - July 1\, 2027\nLocation: Rome\, Italy\nVenue
+ : Ergife Palace Hotel Roma\n\nAll dates:\n  Digest submission (extended): 
+ 14 Dec 2026\, 23:59 UTC+12 (assumed)\n  Author notification: 15 Feb 2027\,
+  23:59 UTC+12 (assumed)\n  Final paper with IEEE copyright form: 15 Apr 20
+ 27\, 23:59 UTC+12 (assumed)\n\nThe call for papers states no timezone. Thi
+ s is counted as UTC+12\, the earliest it could plausibly mean\, so the cou
+ ntdown runs out before the real deadline rather than after it.\n\nEvery ac
+ cepted paper must be covered by a full conference registration before the 
+ final manuscript is submitted\, and must be presented in person. This edit
+ ion incorporates the I&CPS Europe conference.\n\nCall for papers: https://
+ ias-am.ieee.org/2027/\nDetails: https://powersystemdeadlines.org/conferenc
+ e/ias-am27
+LOCATION:Rome\, Italy
+URL;VALUE=URI:https://ias-am.ieee.org/2027/
+CATEGORIES:Machines & Drives,Power Electronics,Power Quality,Protection & A
+ utomation
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ias-am27-camera_ready@powersystemdeadlines.org
+DTSTAMP:20261214T210756Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+TRANSP:TRANSPARENT
+SUMMARY:IEEE IAS Annual Meeting 2027: Final paper with IEEE copyright form 
+ (23:59 UTC+12 (assumed))
+DESCRIPTION:IEEE Industry Applications Society Annual Meeting (IEEE IAS Ann
+ ual Meeting 2027)\n\nFinal paper with IEEE copyright form: 15 Apr 2027\, 2
+ 3:59 UTC+12 (assumed)\n\nConference: June 27 - July 1\, 2027\nLocation: Ro
+ me\, Italy\nVenue: Ergife Palace Hotel Roma\n\nAll dates:\n  Digest submis
+ sion (extended): 14 Dec 2026\, 23:59 UTC+12 (assumed)\n  Author notificati
+ on: 15 Feb 2027\, 23:59 UTC+12 (assumed)\n  Final paper with IEEE copyrigh
+ t form: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states
+  no timezone. This is counted as UTC+12\, the earliest it could plausibly 
+ mean\, so the countdown runs out before the real deadline rather than afte
+ r it.\n\nEvery accepted paper must be covered by a full conference registr
+ ation before the final manuscript is submitted\, and must be presented in 
+ person. This edition incorporates the I&CPS Europe conference.\n\nCall for
+  papers: https://ias-am.ieee.org/2027/\nDetails: https://powersystemdeadli
+ nes.org/conference/ias-am27
+LOCATION:Rome\, Italy
+URL;VALUE=URI:https://ias-am.ieee.org/2027/
+CATEGORIES:Machines & Drives,Power Electronics,Power Quality,Protection & A
+ utomation
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:tpec26-paper@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20251124
 DTEND;VALUE=DATE:20251125
 TRANSP:TRANSPARENT
@@ -1708,7 +1708,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec26-notification@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260102
 DTEND;VALUE=DATE:20260103
 TRANSP:TRANSPARENT
@@ -1742,7 +1742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit26-paper@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20251115
 DTEND;VALUE=DATE:20251116
 TRANSP:TRANSPARENT
@@ -1780,7 +1780,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit26-paper-2@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20251130
 DTEND;VALUE=DATE:20251201
 TRANSP:TRANSPARENT
@@ -1818,7 +1818,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit26-notification@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260112
 DTEND;VALUE=DATE:20260113
 TRANSP:TRANSPARENT
@@ -1855,7 +1855,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260131
 DTEND;VALUE=DATE:20260201
 TRANSP:TRANSPARENT
@@ -1892,7 +1892,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit26-author_registration@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260131
 DTEND;VALUE=DATE:20260201
 TRANSP:TRANSPARENT
@@ -1929,7 +1929,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie26-paper@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260315
 DTEND;VALUE=DATE:20260316
 TRANSP:TRANSPARENT
@@ -1966,7 +1966,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie26-notification@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 TRANSP:TRANSPARENT
@@ -2004,7 +2004,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 TRANSP:TRANSPARENT
@@ -2042,7 +2042,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie26-early_registration@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 TRANSP:TRANSPARENT
@@ -2078,7 +2078,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie26-paper-2@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 TRANSP:TRANSPARENT
@@ -2115,7 +2115,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce26-abstract@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 TRANSP:TRANSPARENT
@@ -2152,7 +2152,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce26-notification@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 TRANSP:TRANSPARENT
@@ -2189,7 +2189,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260710
 DTEND;VALUE=DATE:20260711
 TRANSP:TRANSPARENT
@@ -2227,7 +2227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iecon26-paper@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 TRANSP:TRANSPARENT
@@ -2262,7 +2262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iecon26-notification@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 TRANSP:TRANSPARENT
@@ -2297,7 +2297,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iecon26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 TRANSP:TRANSPARENT
@@ -2333,7 +2333,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:apec27-abstract@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 TRANSP:TRANSPARENT
@@ -2371,7 +2371,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:apec27-notification@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 TRANSP:TRANSPARENT
@@ -2408,7 +2408,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:apec27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261213T191321Z
+DTSTAMP:20261214T210756Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 TRANSP:TRANSPARENT
