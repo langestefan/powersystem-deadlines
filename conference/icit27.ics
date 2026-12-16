@@ -12,7 +12,7 @@ X-WR-CALDESC:Deadlines and dates for IEEE International Conference on Indus
 SOURCE;VALUE=URI:https://powersystemdeadlines.org/conference/icit27.ics
 BEGIN:VEVENT
 UID:icit27-paper@powersystemdeadlines.org
-DTSTAMP:20261216T003052Z
+DTSTAMP:20261216T080948Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 TRANSP:TRANSPARENT
@@ -25,7 +25,7 @@ DESCRIPTION:IEEE International Conference on Industrial Technology (ICIT 20
  aper submission (extended\, hard deadline): 27 Oct 2026\, 23:59 UTC+12 (as
  sumed)\n  Work-in-progress paper submission (extended\, hard deadline): 3 
  Nov 2026\, 23:59 UTC+12 (assumed)\n  Tutorial proposal: 13 Nov 2026\, 23:5
- 9 UTC+12 (assumed)\n  Paper acceptance notification: 15 Dec 2026\, 23:59 U
+ 9 UTC+12 (assumed)\n  Paper acceptance notification: 23 Dec 2026\, 23:59 U
  TC+12 (assumed)\n  Final paper submission: 18 Jan 2027\, 23:59 UTC+12 (ass
  umed)\n  Author registration: 18 Jan 2027\, 23:59 UTC+12 (assumed)\n\nThe 
  call for papers states no timezone. This is counted as UTC+12\, the earlie
@@ -52,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-paper-2@powersystemdeadlines.org
-DTSTAMP:20261216T003052Z
+DTSTAMP:20261216T080948Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 TRANSP:TRANSPARENT
@@ -65,7 +65,7 @@ DESCRIPTION:IEEE International Conference on Industrial Technology (ICIT 20
  egular paper submission (extended\, hard deadline): 27 Oct 2026\, 23:59 UT
  C+12 (assumed)\n  Work-in-progress paper submission (extended\, hard deadl
  ine): 3 Nov 2026\, 23:59 UTC+12 (assumed)\n  Tutorial proposal: 13 Nov 202
- 6\, 23:59 UTC+12 (assumed)\n  Paper acceptance notification: 15 Dec 2026\,
+ 6\, 23:59 UTC+12 (assumed)\n  Paper acceptance notification: 23 Dec 2026\,
   23:59 UTC+12 (assumed)\n  Final paper submission: 18 Jan 2027\, 23:59 UTC
  +12 (assumed)\n  Author registration: 18 Jan 2027\, 23:59 UTC+12 (assumed)
  \n\nThe call for papers states no timezone. This is counted as UTC+12\, th
@@ -92,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-tutorial_proposal@powersystemdeadlines.org
-DTSTAMP:20261216T003052Z
+DTSTAMP:20261216T080948Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 TRANSP:TRANSPARENT
@@ -104,7 +104,7 @@ DESCRIPTION:IEEE International Conference on Industrial Technology (ICIT 20
  eadline): 27 Oct 2026\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper s
  ubmission (extended\, hard deadline): 3 Nov 2026\, 23:59 UTC+12 (assumed)\
  n  Tutorial proposal: 13 Nov 2026\, 23:59 UTC+12 (assumed)\n  Paper accept
- ance notification: 15 Dec 2026\, 23:59 UTC+12 (assumed)\n  Final paper sub
+ ance notification: 23 Dec 2026\, 23:59 UTC+12 (assumed)\n  Final paper sub
  mission: 18 Jan 2027\, 23:59 UTC+12 (assumed)\n  Author registration: 18 J
  an 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states no timezone
  . This is counted as UTC+12\, the earliest it could plausibly mean\, so th
@@ -130,19 +130,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-notification@powersystemdeadlines.org
-DTSTAMP:20261216T003052Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+DTSTAMP:20261216T080948Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
 TRANSP:TRANSPARENT
 SUMMARY:ICIT 2027: Paper acceptance notification (23:59 UTC+12 (assumed))
 DESCRIPTION:IEEE International Conference on Industrial Technology (ICIT 20
- 27)\n\nPaper acceptance notification: 15 Dec 2026\, 23:59 UTC+12 (assumed)
+ 27)\n\nPaper acceptance notification: 23 Dec 2026\, 23:59 UTC+12 (assumed)
  \n\nConference: March 17-19\, 2027\nLocation: Florianópolis\, Brazil\nVen
  ue: Majestic Palace Hotel\n\nAll dates:\n  Regular paper submission (exten
  ded\, hard deadline): 27 Oct 2026\, 23:59 UTC+12 (assumed)\n  Work-in-prog
  ress paper submission (extended\, hard deadline): 3 Nov 2026\, 23:59 UTC+1
  2 (assumed)\n  Tutorial proposal: 13 Nov 2026\, 23:59 UTC+12 (assumed)\n  
- Paper acceptance notification: 15 Dec 2026\, 23:59 UTC+12 (assumed)\n  Fin
+ Paper acceptance notification: 23 Dec 2026\, 23:59 UTC+12 (assumed)\n  Fin
  al paper submission: 18 Jan 2027\, 23:59 UTC+12 (assumed)\n  Author regist
  ration: 18 Jan 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states
   no timezone. This is counted as UTC+12\, the earliest it could plausibly 
@@ -169,7 +169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261216T003052Z
+DTSTAMP:20261216T080948Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
@@ -181,7 +181,7 @@ DESCRIPTION:IEEE International Conference on Industrial Technology (ICIT 20
  ard deadline): 27 Oct 2026\, 23:59 UTC+12 (assumed)\n  Work-in-progress pa
  per submission (extended\, hard deadline): 3 Nov 2026\, 23:59 UTC+12 (assu
  med)\n  Tutorial proposal: 13 Nov 2026\, 23:59 UTC+12 (assumed)\n  Paper a
- cceptance notification: 15 Dec 2026\, 23:59 UTC+12 (assumed)\n  Final pape
+ cceptance notification: 23 Dec 2026\, 23:59 UTC+12 (assumed)\n  Final pape
  r submission: 18 Jan 2027\, 23:59 UTC+12 (assumed)\n  Author registration:
   18 Jan 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states no tim
  ezone. This is counted as UTC+12\, the earliest it could plausibly mean\, 
@@ -208,7 +208,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-author_registration@powersystemdeadlines.org
-DTSTAMP:20261216T003052Z
+DTSTAMP:20261216T080948Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
@@ -220,7 +220,7 @@ DESCRIPTION:IEEE International Conference on Industrial Technology (ICIT 20
   deadline): 27 Oct 2026\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper
   submission (extended\, hard deadline): 3 Nov 2026\, 23:59 UTC+12 (assumed
  )\n  Tutorial proposal: 13 Nov 2026\, 23:59 UTC+12 (assumed)\n  Paper acce
- ptance notification: 15 Dec 2026\, 23:59 UTC+12 (assumed)\n  Final paper s
+ ptance notification: 23 Dec 2026\, 23:59 UTC+12 (assumed)\n  Final paper s
  ubmission: 18 Jan 2027\, 23:59 UTC+12 (assumed)\n  Author registration: 18
   Jan 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states no timezo
  ne. This is counted as UTC+12\, the earliest it could plausibly mean\, so 
@@ -246,7 +246,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-event@powersystemdeadlines.org
-DTSTAMP:20261216T003052Z
+DTSTAMP:20261216T080948Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270320
 TRANSP:TRANSPARENT
@@ -257,7 +257,7 @@ DESCRIPTION:IEEE International Conference on Industrial Technology (ICIT 20
  tended\, hard deadline): 27 Oct 2026\, 23:59 UTC+12 (assumed)\n  Work-in-p
  rogress paper submission (extended\, hard deadline): 3 Nov 2026\, 23:59 UT
  C+12 (assumed)\n  Tutorial proposal: 13 Nov 2026\, 23:59 UTC+12 (assumed)\
- n  Paper acceptance notification: 15 Dec 2026\, 23:59 UTC+12 (assumed)\n  
+ n  Paper acceptance notification: 23 Dec 2026\, 23:59 UTC+12 (assumed)\n  
  Final paper submission: 18 Jan 2027\, 23:59 UTC+12 (assumed)\n  Author reg
  istration: 18 Jan 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers sta
  tes no timezone. This is counted as UTC+12\, the earliest it could plausib
