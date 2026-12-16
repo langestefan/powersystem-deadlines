@@ -54,7 +54,7 @@ editions:
     country: Brazil
     venue: Majestic Palace Hotel
     date: March 17-19, 2027
-    verified: 2026-12-10
+    verified: 2026-12-16
     start: 2027-03-17
     end: 2027-03-19
     format: in-person
@@ -72,7 +72,7 @@ editions:
         date: '2026-11-13 23:59:59'
       - type: notification
         label: Paper acceptance notification
-        date: '2026-12-15 23:59:59'
+        date: '2026-12-23 23:59:59'
       - type: camera_ready
         label: Final paper submission
         date: '2027-01-18 23:59:59'
@@ -95,3 +95,7 @@ editions:
         field: notification
         old: 2026-12-11
         new: 2026-12-15
+      - date: 2026-12-16
+        field: notification
+        old: 2026-12-15
+        new: 2026-12-23
