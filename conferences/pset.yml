@@ -1,0 +1,58 @@
+name: PSET
+full_name: International Conference on Power Systems and Electrical Technology
+link: https://pset.org/
+society:
+  - Other
+frequency: annual
+tags:
+  - power-systems
+  - power-electronics
+  - machines-drives
+description: >-
+  An annual conference on power systems, electric machinery and power
+  electronics, electrical facilities and insulation, hosted by the University
+  of Tokyo and Chongqing University.
+
+editions:
+  - year: 2027
+    id: pset27
+    city: Kyoto
+    country: Japan
+    venue: Kyoto International Conference Center
+    date: August 3-6, 2027
+    verified: 2026-12-17
+    start: 2027-08-03
+    end: 2027-08-06
+    format: in-person
+    proceedings: PSET Conference Proceedings
+    submission_type: full-paper
+    deadlines:
+      - type: paper
+        label: Submission deadline (full papers and abstracts)
+        date: '2027-04-10 23:59:59'
+      - type: notification
+        label: Notification date
+        date: '2027-05-10 23:59:59'
+      - type: author_registration
+        label: Registration due
+        date: '2027-05-30 23:59:59'
+      - type: session_proposal
+        label: Special session proposals
+        date: '2027-05-30 23:59:59'
+      - type: tutorial_proposal
+        label: Tutorial proposals
+        date: '2027-05-30 23:59:59'
+      - type: early_registration
+        label: Early bird registration
+        date: '2027-06-30 23:59:59'
+      - type: session_notification
+        label: Special session and tutorial proposal notification
+        date: '2027-06-30 23:59:59'
+      - type: camera_ready
+        label: Camera ready
+        date: '2027-07-15 23:59:59'
+    note: >-
+      6th edition. Abstract-only submissions are for presentation without
+      publication in the proceedings. The homepage gives 30 June 2027 for
+      special session proposals, but the call for special sessions says 30 May;
+      the earlier date is listed here.

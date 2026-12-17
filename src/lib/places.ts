@@ -75,6 +75,7 @@ const PLACES: Record<string, LatLon> = {
   'Bangkok, Thailand': [13.76, 100.5],
   'Doha, Qatar': [25.29, 51.53],
   'Hiroshima, Japan': [34.39, 132.46],
+  'Kyoto, Japan': [35.01, 135.77],
   'Nagasaki, Japan': [32.75, 129.88],
   'Nagoya, Japan': [35.18, 136.91],
   'Seoul, South Korea': [37.57, 126.98],
