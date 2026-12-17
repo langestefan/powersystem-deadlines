@@ -10,152 +10,8 @@ X-PUBLISHED-TTL:PT12H
 X-WR-CALDESC:Deadlines for conferences tagged "HVDC & FACTS".
 SOURCE;VALUE=URI:https://powersystemdeadlines.org/calendar/hvdc-facts.ics
 BEGIN:VEVENT
-UID:ipst27-paper@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:IPST 2027: First submission (full paper) (23:59 UTC+12 (assumed))
-DESCRIPTION:International Conference on Power Systems Transients (IPST 2027
- )\n\nFirst submission (full paper): 18 Dec 2026\, 23:59 UTC+12 (assumed)\n
- \nConference: June 6-10\, 2027\nLocation: Bologna\, Italy\nVenue: Royal Ho
- tel Carlton\n\nAll dates:\n  First submission (full paper): 18 Dec 2026\, 
- 23:59 UTC+12 (assumed)\n  Author notification: 19 Feb 2027\, 23:59 UTC+12 
- (assumed)\n  Final paper submission: 19 Mar 2027\, 23:59 UTC+12 (assumed)\
- n  Final notification to authors: 9 Apr 2027\, 23:59 UTC+12 (assumed)\n\nT
- he call for papers states no timezone. This is counted as UTC+12\, the ear
- liest it could plausibly mean\, so the countdown runs out before the real 
- deadline rather than after it.\n\nOrganised with the University of Bologna
- . Early registration runs until 6 April 2027.\n\nCall for papers: https://
- ipst2027.org/\nDetails: https://powersystemdeadlines.org/conference/ipst27
-LOCATION:Bologna\, Italy
-URL;VALUE=URI:https://ipst2027.org/
-CATEGORIES:Power Systems,Computation & Optimization,HVDC & FACTS,Protection
-  & Automation
-STATUS:CONFIRMED
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:One week until this submission deadline
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:One day until this submission deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ipst27-notification@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
-DTSTART;VALUE=DATE:20270219
-DTEND;VALUE=DATE:20270220
-TRANSP:TRANSPARENT
-SUMMARY:IPST 2027: Author notification (23:59 UTC+12 (assumed))
-DESCRIPTION:International Conference on Power Systems Transients (IPST 2027
- )\n\nAuthor notification: 19 Feb 2027\, 23:59 UTC+12 (assumed)\n\nConferen
- ce: June 6-10\, 2027\nLocation: Bologna\, Italy\nVenue: Royal Hotel Carlto
- n\n\nAll dates:\n  First submission (full paper): 18 Dec 2026\, 23:59 UTC+
- 12 (assumed)\n  Author notification: 19 Feb 2027\, 23:59 UTC+12 (assumed)\
- n  Final paper submission: 19 Mar 2027\, 23:59 UTC+12 (assumed)\n  Final n
- otification to authors: 9 Apr 2027\, 23:59 UTC+12 (assumed)\n\nThe call fo
- r papers states no timezone. This is counted as UTC+12\, the earliest it c
- ould plausibly mean\, so the countdown runs out before the real deadline r
- ather than after it.\n\nOrganised with the University of Bologna. Early re
- gistration runs until 6 April 2027.\n\nCall for papers: https://ipst2027.o
- rg/\nDetails: https://powersystemdeadlines.org/conference/ipst27
-LOCATION:Bologna\, Italy
-URL;VALUE=URI:https://ipst2027.org/
-CATEGORIES:Power Systems,Computation & Optimization,HVDC & FACTS,Protection
-  & Automation
-STATUS:CONFIRMED
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:One week until this submission deadline
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:One day until this submission deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ipst27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
-TRANSP:TRANSPARENT
-SUMMARY:IPST 2027: Final paper submission (23:59 UTC+12 (assumed))
-DESCRIPTION:International Conference on Power Systems Transients (IPST 2027
- )\n\nFinal paper submission: 19 Mar 2027\, 23:59 UTC+12 (assumed)\n\nConfe
- rence: June 6-10\, 2027\nLocation: Bologna\, Italy\nVenue: Royal Hotel Car
- lton\n\nAll dates:\n  First submission (full paper): 18 Dec 2026\, 23:59 U
- TC+12 (assumed)\n  Author notification: 19 Feb 2027\, 23:59 UTC+12 (assume
- d)\n  Final paper submission: 19 Mar 2027\, 23:59 UTC+12 (assumed)\n  Fina
- l notification to authors: 9 Apr 2027\, 23:59 UTC+12 (assumed)\n\nThe call
-  for papers states no timezone. This is counted as UTC+12\, the earliest i
- t could plausibly mean\, so the countdown runs out before the real deadlin
- e rather than after it.\n\nOrganised with the University of Bologna. Early
-  registration runs until 6 April 2027.\n\nCall for papers: https://ipst202
- 7.org/\nDetails: https://powersystemdeadlines.org/conference/ipst27
-LOCATION:Bologna\, Italy
-URL;VALUE=URI:https://ipst2027.org/
-CATEGORIES:Power Systems,Computation & Optimization,HVDC & FACTS,Protection
-  & Automation
-STATUS:CONFIRMED
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:One week until this submission deadline
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:One day until this submission deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ipst27-notification-2@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
-DTSTART;VALUE=DATE:20270409
-DTEND;VALUE=DATE:20270410
-TRANSP:TRANSPARENT
-SUMMARY:IPST 2027: Final notification to authors (23:59 UTC+12 (assumed))
-DESCRIPTION:International Conference on Power Systems Transients (IPST 2027
- )\n\nFinal notification to authors: 9 Apr 2027\, 23:59 UTC+12 (assumed)\n\
- nConference: June 6-10\, 2027\nLocation: Bologna\, Italy\nVenue: Royal Hot
- el Carlton\n\nAll dates:\n  First submission (full paper): 18 Dec 2026\, 2
- 3:59 UTC+12 (assumed)\n  Author notification: 19 Feb 2027\, 23:59 UTC+12 (
- assumed)\n  Final paper submission: 19 Mar 2027\, 23:59 UTC+12 (assumed)\n
-   Final notification to authors: 9 Apr 2027\, 23:59 UTC+12 (assumed)\n\nTh
- e call for papers states no timezone. This is counted as UTC+12\, the earl
- iest it could plausibly mean\, so the countdown runs out before the real d
- eadline rather than after it.\n\nOrganised with the University of Bologna.
-  Early registration runs until 6 April 2027.\n\nCall for papers: https://i
- pst2027.org/\nDetails: https://powersystemdeadlines.org/conference/ipst27
-LOCATION:Bologna\, Italy
-URL;VALUE=URI:https://ipst2027.org/
-CATEGORIES:Power Systems,Computation & Optimization,HVDC & FACTS,Protection
-  & Automation
-STATUS:CONFIRMED
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:One week until this submission deadline
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:One day until this submission deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:cigre-bangkok27-abstract@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 TRANSP:TRANSPARENT
@@ -197,7 +53,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-bangkok27-notification@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -241,7 +97,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-bangkok27-paper@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 TRANSP:TRANSPARENT
@@ -284,7 +140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-bangkok27-notification-2@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 TRANSP:TRANSPARENT
@@ -328,7 +184,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-bangkok27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 TRANSP:TRANSPARENT
@@ -370,7 +226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-bangkok27-camera_ready-2@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 TRANSP:TRANSPARENT
@@ -414,7 +270,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-bangkok27-presentation_upload@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271025
 TRANSP:TRANSPARENT
@@ -457,8 +313,157 @@ DESCRIPTION:One day until this submission deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ipst27-paper@powersystemdeadlines.org
+DTSTAMP:20261217T122718Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+TRANSP:TRANSPARENT
+SUMMARY:IPST 2027: First submission (full paper) (extended) (23:59 UTC+12 (
+ assumed))
+DESCRIPTION:International Conference on Power Systems Transients (IPST 2027
+ )\n\nFirst submission (full paper) (extended): 18 Jan 2027\, 23:59 UTC+12 
+ (assumed)\n\nConference: June 6-10\, 2027\nLocation: Bologna\, Italy\nVenu
+ e: Royal Hotel Carlton\n\nAll dates:\n  First submission (full paper) (ext
+ ended): 18 Jan 2027\, 23:59 UTC+12 (assumed)\n  Author notification: 26 Fe
+ b 2027\, 23:59 UTC+12 (assumed)\n  Final paper submission: 19 Mar 2027\, 2
+ 3:59 UTC+12 (assumed)\n  Final notification to authors: 9 Apr 2027\, 23:59
+  UTC+12 (assumed)\n\nThe call for papers states no timezone. This is count
+ ed as UTC+12\, the earliest it could plausibly mean\, so the countdown run
+ s out before the real deadline rather than after it.\n\nOrganised with the
+  University of Bologna. Early registration runs until 6 April 2027.\n\nCal
+ l for papers: https://ipst2027.org/\nDetails: https://powersystemdeadlines
+ .org/conference/ipst27
+LOCATION:Bologna\, Italy
+URL;VALUE=URI:https://ipst2027.org/
+CATEGORIES:Power Systems,Computation & Optimization,HVDC & FACTS,Protection
+  & Automation
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipst27-notification@powersystemdeadlines.org
+DTSTAMP:20261217T122718Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+TRANSP:TRANSPARENT
+SUMMARY:IPST 2027: Author notification (23:59 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems Transients (IPST 2027
+ )\n\nAuthor notification: 26 Feb 2027\, 23:59 UTC+12 (assumed)\n\nConferen
+ ce: June 6-10\, 2027\nLocation: Bologna\, Italy\nVenue: Royal Hotel Carlto
+ n\n\nAll dates:\n  First submission (full paper) (extended): 18 Jan 2027\,
+  23:59 UTC+12 (assumed)\n  Author notification: 26 Feb 2027\, 23:59 UTC+12
+  (assumed)\n  Final paper submission: 19 Mar 2027\, 23:59 UTC+12 (assumed)
+ \n  Final notification to authors: 9 Apr 2027\, 23:59 UTC+12 (assumed)\n\n
+ The call for papers states no timezone. This is counted as UTC+12\, the ea
+ rliest it could plausibly mean\, so the countdown runs out before the real
+  deadline rather than after it.\n\nOrganised with the University of Bologn
+ a. Early registration runs until 6 April 2027.\n\nCall for papers: https:/
+ /ipst2027.org/\nDetails: https://powersystemdeadlines.org/conference/ipst2
+ 7
+LOCATION:Bologna\, Italy
+URL;VALUE=URI:https://ipst2027.org/
+CATEGORIES:Power Systems,Computation & Optimization,HVDC & FACTS,Protection
+  & Automation
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipst27-camera_ready@powersystemdeadlines.org
+DTSTAMP:20261217T122718Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+TRANSP:TRANSPARENT
+SUMMARY:IPST 2027: Final paper submission (23:59 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems Transients (IPST 2027
+ )\n\nFinal paper submission: 19 Mar 2027\, 23:59 UTC+12 (assumed)\n\nConfe
+ rence: June 6-10\, 2027\nLocation: Bologna\, Italy\nVenue: Royal Hotel Car
+ lton\n\nAll dates:\n  First submission (full paper) (extended): 18 Jan 202
+ 7\, 23:59 UTC+12 (assumed)\n  Author notification: 26 Feb 2027\, 23:59 UTC
+ +12 (assumed)\n  Final paper submission: 19 Mar 2027\, 23:59 UTC+12 (assum
+ ed)\n  Final notification to authors: 9 Apr 2027\, 23:59 UTC+12 (assumed)\
+ n\nThe call for papers states no timezone. This is counted as UTC+12\, the
+  earliest it could plausibly mean\, so the countdown runs out before the r
+ eal deadline rather than after it.\n\nOrganised with the University of Bol
+ ogna. Early registration runs until 6 April 2027.\n\nCall for papers: http
+ s://ipst2027.org/\nDetails: https://powersystemdeadlines.org/conference/ip
+ st27
+LOCATION:Bologna\, Italy
+URL;VALUE=URI:https://ipst2027.org/
+CATEGORIES:Power Systems,Computation & Optimization,HVDC & FACTS,Protection
+  & Automation
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipst27-notification-2@powersystemdeadlines.org
+DTSTAMP:20261217T122718Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+TRANSP:TRANSPARENT
+SUMMARY:IPST 2027: Final notification to authors (23:59 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems Transients (IPST 2027
+ )\n\nFinal notification to authors: 9 Apr 2027\, 23:59 UTC+12 (assumed)\n\
+ nConference: June 6-10\, 2027\nLocation: Bologna\, Italy\nVenue: Royal Hot
+ el Carlton\n\nAll dates:\n  First submission (full paper) (extended): 18 J
+ an 2027\, 23:59 UTC+12 (assumed)\n  Author notification: 26 Feb 2027\, 23:
+ 59 UTC+12 (assumed)\n  Final paper submission: 19 Mar 2027\, 23:59 UTC+12 
+ (assumed)\n  Final notification to authors: 9 Apr 2027\, 23:59 UTC+12 (ass
+ umed)\n\nThe call for papers states no timezone. This is counted as UTC+12
+ \, the earliest it could plausibly mean\, so the countdown runs out before
+  the real deadline rather than after it.\n\nOrganised with the University 
+ of Bologna. Early registration runs until 6 April 2027.\n\nCall for papers
+ : https://ipst2027.org/\nDetails: https://powersystemdeadlines.org/confere
+ nce/ipst27
+LOCATION:Bologna\, Italy
+URL;VALUE=URI:https://ipst2027.org/
+CATEGORIES:Power Systems,Computation & Optimization,HVDC & FACTS,Protection
+  & Automation
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:cigre-heidelberg27-abstract@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 TRANSP:TRANSPARENT
@@ -498,7 +503,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-heidelberg27-notification@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 TRANSP:TRANSPARENT
@@ -540,7 +545,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-heidelberg27-paper@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -580,7 +585,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-heidelberg27-notification-2@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -622,7 +627,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-heidelberg27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 TRANSP:TRANSPARENT
@@ -663,7 +668,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-session26-abstract@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20250707
 DTEND;VALUE=DATE:20250708
 TRANSP:TRANSPARENT
@@ -704,7 +709,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-session26-notification@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20251020
 DTEND;VALUE=DATE:20251021
 TRANSP:TRANSPARENT
@@ -745,7 +750,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-session26-paper@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20260112
 DTEND;VALUE=DATE:20260113
 TRANSP:TRANSPARENT
@@ -786,7 +791,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-session26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 TRANSP:TRANSPARENT
@@ -826,7 +831,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-session26-notification-2@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20260511
 DTEND;VALUE=DATE:20260512
 TRANSP:TRANSPARENT
@@ -867,7 +872,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-session26-poster@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20260629
 DTEND;VALUE=DATE:20260630
 TRANSP:TRANSPARENT
@@ -907,7 +912,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cigre-session26-presentation_upload@powersystemdeadlines.org
-DTSTAMP:20261217T110252Z
+DTSTAMP:20261217T122718Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 TRANSP:TRANSPARENT
