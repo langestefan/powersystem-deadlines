@@ -22,18 +22,18 @@ editions:
     country: Italy
     venue: Royal Hotel Carlton
     date: June 6-10, 2027
-    verified: 2026-12-16
+    verified: 2026-12-17
     start: 2027-06-06
     end: 2027-06-10
     format: in-person
     submission_type: full-paper
     deadlines:
       - type: paper
-        label: First submission (full paper)
-        date: '2026-12-18 23:59:59'
+        label: First submission (full paper) (extended)
+        date: '2027-01-18 23:59:59'
       - type: notification
         label: Author notification
-        date: '2027-02-19 23:59:59'
+        date: '2027-02-26 23:59:59'
       - type: camera_ready
         label: Final paper submission
         date: '2027-03-19 23:59:59'
@@ -43,3 +43,12 @@ editions:
     note: >-
       Organised with the University of Bologna. Early registration runs until
       6 April 2027.
+    changes:
+      - date: 2026-12-17
+        field: paper
+        old: 2026-12-18
+        new: 2027-01-18
+      - date: 2026-12-17
+        field: notification
+        old: 2027-02-19
+        new: 2027-02-26
