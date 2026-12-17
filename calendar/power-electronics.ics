@@ -12,7 +12,7 @@ SOURCE;VALUE=URI:https://powersystemdeadlines.org/calendar/power-electronic
  s.ics
 BEGIN:VEVENT
 UID:tpec27-paper@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 TRANSP:TRANSPARENT
@@ -52,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
 TRANSP:TRANSPARENT
@@ -92,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-paper-2@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 TRANSP:TRANSPARENT
@@ -132,7 +132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-notification-2@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 TRANSP:TRANSPARENT
@@ -172,7 +172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-paper-3@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 TRANSP:TRANSPARENT
@@ -212,7 +212,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-notification-3@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 TRANSP:TRANSPARENT
@@ -252,7 +252,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-paper@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 TRANSP:TRANSPARENT
@@ -292,7 +292,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-paper-2@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 TRANSP:TRANSPARENT
@@ -332,7 +332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-tutorial_proposal@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 TRANSP:TRANSPARENT
@@ -370,7 +370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 TRANSP:TRANSPARENT
@@ -409,7 +409,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
@@ -448,7 +448,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-author_registration@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
@@ -486,7 +486,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:peci27-paper@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 TRANSP:TRANSPARENT
@@ -521,7 +521,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:peci27-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 TRANSP:TRANSPARENT
@@ -556,7 +556,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:peci27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 TRANSP:TRANSPARENT
@@ -591,7 +591,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-workshop_proposal@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 TRANSP:TRANSPARENT
@@ -635,7 +635,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-tutorial_proposal@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 TRANSP:TRANSPARENT
@@ -679,7 +679,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-paper@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 TRANSP:TRANSPARENT
@@ -722,7 +722,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-panel_proposal@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 TRANSP:TRANSPARENT
@@ -765,7 +765,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 TRANSP:TRANSPARENT
@@ -809,7 +809,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-notification-2@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -853,7 +853,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-paper-2@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 TRANSP:TRANSPARENT
@@ -897,7 +897,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
@@ -940,7 +940,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-author_registration@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
@@ -983,7 +983,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-notification-3@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 TRANSP:TRANSPARENT
@@ -1027,7 +1027,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ieses27-paper@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -1066,7 +1066,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ieses27-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 TRANSP:TRANSPARENT
@@ -1105,7 +1105,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ieses27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 TRANSP:TRANSPARENT
@@ -1144,7 +1144,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ieses27-author_registration@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 TRANSP:TRANSPARENT
@@ -1183,7 +1183,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pcim-europe27-abstract@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 TRANSP:TRANSPARENT
@@ -1221,7 +1221,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pcim-europe27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 TRANSP:TRANSPARENT
@@ -1260,7 +1260,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce-asia27-paper@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 TRANSP:TRANSPARENT
@@ -1295,7 +1295,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce-asia27-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 TRANSP:TRANSPARENT
@@ -1330,7 +1330,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce-asia27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 TRANSP:TRANSPARENT
@@ -1366,7 +1366,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce-asia27-early_registration@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
@@ -1401,7 +1401,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-abstract@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 TRANSP:TRANSPARENT
@@ -1439,7 +1439,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-workshop_proposal@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 TRANSP:TRANSPARENT
@@ -1479,7 +1479,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-tutorial_proposal@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 TRANSP:TRANSPARENT
@@ -1517,7 +1517,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-session_notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -1555,7 +1555,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
@@ -1593,7 +1593,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -1633,7 +1633,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-presentation_upload@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -1673,7 +1673,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-paper@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 TRANSP:TRANSPARENT
@@ -1710,7 +1710,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 TRANSP:TRANSPARENT
@@ -1747,7 +1747,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 TRANSP:TRANSPARENT
@@ -1783,7 +1783,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-author_registration@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 TRANSP:TRANSPARENT
@@ -1817,8 +1817,346 @@ DESCRIPTION:One day until this submission deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:pset27-paper@powersystemdeadlines.org
+DTSTAMP:20261217T141823Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Submission deadline (full papers and abstracts) (23:59 U
+ TC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nSubmission deadline (full papers and abstracts): 10 Ap
+ r 2027\, 23:59 UTC+12 (assumed)\n\nConference: August 3-6\, 2027\nLocation
+ : Kyoto\, Japan\nVenue: Kyoto International Conference Center\n\nAll dates
+ :\n  Submission deadline (full papers and abstracts): 10 Apr 2027\, 23:59 
+ UTC+12 (assumed)\n  Notification date: 10 May 2027\, 23:59 UTC+12 (assumed
+ )\n  Registration due: 30 May 2027\, 23:59 UTC+12 (assumed)\n  Special ses
+ sion proposals: 30 May 2027\, 23:59 UTC+12 (assumed)\n  Tutorial proposals
+ : 30 May 2027\, 23:59 UTC+12 (assumed)\n  Early bird registration: 30 Jun 
+ 2027\, 23:59 UTC+12 (assumed)\n  Special session and tutorial proposal not
+ ification: 30 Jun 2027\, 23:59 UTC+12 (assumed)\n  Camera ready: 15 Jul 20
+ 27\, 23:59 UTC+12 (assumed)\n\nThe call for papers states no timezone. Thi
+ s is counted as UTC+12\, the earliest it could plausibly mean\, so the cou
+ ntdown runs out before the real deadline rather than after it.\n\n6th edit
+ ion. Abstract-only submissions are for presentation without publication in
+  the proceedings. The homepage gives 30 June 2027 for special session prop
+ osals\, but the call for special sessions says 30 May\; the earlier date i
+ s listed here.\n\nCall for papers: https://pset.org/\nDetails: https://pow
+ ersystemdeadlines.org/conference/pset27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pset27-notification@powersystemdeadlines.org
+DTSTAMP:20261217T141823Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Notification date (23:59 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nNotification date: 10 May 2027\, 23:59 UTC+12 (assumed
+ )\n\nConference: August 3-6\, 2027\nLocation: Kyoto\, Japan\nVenue: Kyoto 
+ International Conference Center\n\nAll dates:\n  Submission deadline (full
+  papers and abstracts): 10 Apr 2027\, 23:59 UTC+12 (assumed)\n  Notificati
+ on date: 10 May 2027\, 23:59 UTC+12 (assumed)\n  Registration due: 30 May 
+ 2027\, 23:59 UTC+12 (assumed)\n  Special session proposals: 30 May 2027\, 
+ 23:59 UTC+12 (assumed)\n  Tutorial proposals: 30 May 2027\, 23:59 UTC+12 (
+ assumed)\n  Early bird registration: 30 Jun 2027\, 23:59 UTC+12 (assumed)\
+ n  Special session and tutorial proposal notification: 30 Jun 2027\, 23:59
+  UTC+12 (assumed)\n  Camera ready: 15 Jul 2027\, 23:59 UTC+12 (assumed)\n\
+ nThe call for papers states no timezone. This is counted as UTC+12\, the e
+ arliest it could plausibly mean\, so the countdown runs out before the rea
+ l deadline rather than after it.\n\n6th edition. Abstract-only submissions
+  are for presentation without publication in the proceedings. The homepage
+  gives 30 June 2027 for special session proposals\, but the call for speci
+ al sessions says 30 May\; the earlier date is listed here.\n\nCall for pap
+ ers: https://pset.org/\nDetails: https://powersystemdeadlines.org/conferen
+ ce/pset27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pset27-author_registration@powersystemdeadlines.org
+DTSTAMP:20261217T141823Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Registration due (23:59 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nRegistration due: 30 May 2027\, 23:59 UTC+12 (assumed)
+ \n\nConference: August 3-6\, 2027\nLocation: Kyoto\, Japan\nVenue: Kyoto I
+ nternational Conference Center\n\nAll dates:\n  Submission deadline (full 
+ papers and abstracts): 10 Apr 2027\, 23:59 UTC+12 (assumed)\n  Notificatio
+ n date: 10 May 2027\, 23:59 UTC+12 (assumed)\n  Registration due: 30 May 2
+ 027\, 23:59 UTC+12 (assumed)\n  Special session proposals: 30 May 2027\, 2
+ 3:59 UTC+12 (assumed)\n  Tutorial proposals: 30 May 2027\, 23:59 UTC+12 (a
+ ssumed)\n  Early bird registration: 30 Jun 2027\, 23:59 UTC+12 (assumed)\n
+   Special session and tutorial proposal notification: 30 Jun 2027\, 23:59 
+ UTC+12 (assumed)\n  Camera ready: 15 Jul 2027\, 23:59 UTC+12 (assumed)\n\n
+ The call for papers states no timezone. This is counted as UTC+12\, the ea
+ rliest it could plausibly mean\, so the countdown runs out before the real
+  deadline rather than after it.\n\n6th edition. Abstract-only submissions 
+ are for presentation without publication in the proceedings. The homepage 
+ gives 30 June 2027 for special session proposals\, but the call for specia
+ l sessions says 30 May\; the earlier date is listed here.\n\nCall for pape
+ rs: https://pset.org/\nDetails: https://powersystemdeadlines.org/conferenc
+ e/pset27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pset27-session_proposal@powersystemdeadlines.org
+DTSTAMP:20261217T141823Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Special session proposals (23:59 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nSpecial session proposals: 30 May 2027\, 23:59 UTC+12 
+ (assumed)\n\nConference: August 3-6\, 2027\nLocation: Kyoto\, Japan\nVenue
+ : Kyoto International Conference Center\n\nAll dates:\n  Submission deadli
+ ne (full papers and abstracts): 10 Apr 2027\, 23:59 UTC+12 (assumed)\n  No
+ tification date: 10 May 2027\, 23:59 UTC+12 (assumed)\n  Registration due:
+  30 May 2027\, 23:59 UTC+12 (assumed)\n  Special session proposals: 30 May
+  2027\, 23:59 UTC+12 (assumed)\n  Tutorial proposals: 30 May 2027\, 23:59 
+ UTC+12 (assumed)\n  Early bird registration: 30 Jun 2027\, 23:59 UTC+12 (a
+ ssumed)\n  Special session and tutorial proposal notification: 30 Jun 2027
+ \, 23:59 UTC+12 (assumed)\n  Camera ready: 15 Jul 2027\, 23:59 UTC+12 (ass
+ umed)\n\nThe call for papers states no timezone. This is counted as UTC+12
+ \, the earliest it could plausibly mean\, so the countdown runs out before
+  the real deadline rather than after it.\n\n6th edition. Abstract-only sub
+ missions are for presentation without publication in the proceedings. The 
+ homepage gives 30 June 2027 for special session proposals\, but the call f
+ or special sessions says 30 May\; the earlier date is listed here.\n\nCall
+  for papers: https://pset.org/\nDetails: https://powersystemdeadlines.org/
+ conference/pset27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pset27-tutorial_proposal@powersystemdeadlines.org
+DTSTAMP:20261217T141823Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Tutorial proposals (23:59 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nTutorial proposals: 30 May 2027\, 23:59 UTC+12 (assume
+ d)\n\nConference: August 3-6\, 2027\nLocation: Kyoto\, Japan\nVenue: Kyoto
+  International Conference Center\n\nAll dates:\n  Submission deadline (ful
+ l papers and abstracts): 10 Apr 2027\, 23:59 UTC+12 (assumed)\n  Notificat
+ ion date: 10 May 2027\, 23:59 UTC+12 (assumed)\n  Registration due: 30 May
+  2027\, 23:59 UTC+12 (assumed)\n  Special session proposals: 30 May 2027\,
+  23:59 UTC+12 (assumed)\n  Tutorial proposals: 30 May 2027\, 23:59 UTC+12 
+ (assumed)\n  Early bird registration: 30 Jun 2027\, 23:59 UTC+12 (assumed)
+ \n  Special session and tutorial proposal notification: 30 Jun 2027\, 23:5
+ 9 UTC+12 (assumed)\n  Camera ready: 15 Jul 2027\, 23:59 UTC+12 (assumed)\n
+ \nThe call for papers states no timezone. This is counted as UTC+12\, the 
+ earliest it could plausibly mean\, so the countdown runs out before the re
+ al deadline rather than after it.\n\n6th edition. Abstract-only submission
+ s are for presentation without publication in the proceedings. The homepag
+ e gives 30 June 2027 for special session proposals\, but the call for spec
+ ial sessions says 30 May\; the earlier date is listed here.\n\nCall for pa
+ pers: https://pset.org/\nDetails: https://powersystemdeadlines.org/confere
+ nce/pset27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pset27-early_registration@powersystemdeadlines.org
+DTSTAMP:20261217T141823Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Early bird registration (23:59 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nEarly bird registration: 30 Jun 2027\, 23:59 UTC+12 (a
+ ssumed)\n\nConference: August 3-6\, 2027\nLocation: Kyoto\, Japan\nVenue: 
+ Kyoto International Conference Center\n\nAll dates:\n  Submission deadline
+  (full papers and abstracts): 10 Apr 2027\, 23:59 UTC+12 (assumed)\n  Noti
+ fication date: 10 May 2027\, 23:59 UTC+12 (assumed)\n  Registration due: 3
+ 0 May 2027\, 23:59 UTC+12 (assumed)\n  Special session proposals: 30 May 2
+ 027\, 23:59 UTC+12 (assumed)\n  Tutorial proposals: 30 May 2027\, 23:59 UT
+ C+12 (assumed)\n  Early bird registration: 30 Jun 2027\, 23:59 UTC+12 (ass
+ umed)\n  Special session and tutorial proposal notification: 30 Jun 2027\,
+  23:59 UTC+12 (assumed)\n  Camera ready: 15 Jul 2027\, 23:59 UTC+12 (assum
+ ed)\n\nThe call for papers states no timezone. This is counted as UTC+12\,
+  the earliest it could plausibly mean\, so the countdown runs out before t
+ he real deadline rather than after it.\n\n6th edition. Abstract-only submi
+ ssions are for presentation without publication in the proceedings. The ho
+ mepage gives 30 June 2027 for special session proposals\, but the call for
+  special sessions says 30 May\; the earlier date is listed here.\n\nCall f
+ or papers: https://pset.org/\nDetails: https://powersystemdeadlines.org/co
+ nference/pset27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pset27-session_notification@powersystemdeadlines.org
+DTSTAMP:20261217T141823Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Special session and tutorial proposal notification (23:5
+ 9 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nSpecial session and tutorial proposal notification: 30
+  Jun 2027\, 23:59 UTC+12 (assumed)\n\nConference: August 3-6\, 2027\nLocat
+ ion: Kyoto\, Japan\nVenue: Kyoto International Conference Center\n\nAll da
+ tes:\n  Submission deadline (full papers and abstracts): 10 Apr 2027\, 23:
+ 59 UTC+12 (assumed)\n  Notification date: 10 May 2027\, 23:59 UTC+12 (assu
+ med)\n  Registration due: 30 May 2027\, 23:59 UTC+12 (assumed)\n  Special 
+ session proposals: 30 May 2027\, 23:59 UTC+12 (assumed)\n  Tutorial propos
+ als: 30 May 2027\, 23:59 UTC+12 (assumed)\n  Early bird registration: 30 J
+ un 2027\, 23:59 UTC+12 (assumed)\n  Special session and tutorial proposal 
+ notification: 30 Jun 2027\, 23:59 UTC+12 (assumed)\n  Camera ready: 15 Jul
+  2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states no timezone. 
+ This is counted as UTC+12\, the earliest it could plausibly mean\, so the 
+ countdown runs out before the real deadline rather than after it.\n\n6th e
+ dition. Abstract-only submissions are for presentation without publication
+  in the proceedings. The homepage gives 30 June 2027 for special session p
+ roposals\, but the call for special sessions says 30 May\; the earlier dat
+ e is listed here.\n\nCall for papers: https://pset.org/\nDetails: https://
+ powersystemdeadlines.org/conference/pset27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pset27-camera_ready@powersystemdeadlines.org
+DTSTAMP:20261217T141823Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Camera ready (23:59 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nCamera ready: 15 Jul 2027\, 23:59 UTC+12 (assumed)\n\n
+ Conference: August 3-6\, 2027\nLocation: Kyoto\, Japan\nVenue: Kyoto Inter
+ national Conference Center\n\nAll dates:\n  Submission deadline (full pape
+ rs and abstracts): 10 Apr 2027\, 23:59 UTC+12 (assumed)\n  Notification da
+ te: 10 May 2027\, 23:59 UTC+12 (assumed)\n  Registration due: 30 May 2027\
+ , 23:59 UTC+12 (assumed)\n  Special session proposals: 30 May 2027\, 23:59
+  UTC+12 (assumed)\n  Tutorial proposals: 30 May 2027\, 23:59 UTC+12 (assum
+ ed)\n  Early bird registration: 30 Jun 2027\, 23:59 UTC+12 (assumed)\n  Sp
+ ecial session and tutorial proposal notification: 30 Jun 2027\, 23:59 UTC+
+ 12 (assumed)\n  Camera ready: 15 Jul 2027\, 23:59 UTC+12 (assumed)\n\nThe 
+ call for papers states no timezone. This is counted as UTC+12\, the earlie
+ st it could plausibly mean\, so the countdown runs out before the real dea
+ dline rather than after it.\n\n6th edition. Abstract-only submissions are 
+ for presentation without publication in the proceedings. The homepage give
+ s 30 June 2027 for special session proposals\, but the call for special se
+ ssions says 30 May\; the earlier date is listed here.\n\nCall for papers: 
+ https://pset.org/\nDetails: https://powersystemdeadlines.org/conference/ps
+ et27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ias-am27-abstract@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 TRANSP:TRANSPARENT
@@ -1857,7 +2195,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ias-am27-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 TRANSP:TRANSPARENT
@@ -1896,7 +2234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ias-am27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
@@ -1935,7 +2273,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec26-paper@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20251124
 DTEND;VALUE=DATE:20251125
 TRANSP:TRANSPARENT
@@ -1969,7 +2307,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec26-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260102
 DTEND;VALUE=DATE:20260103
 TRANSP:TRANSPARENT
@@ -2003,7 +2341,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit26-paper@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20251115
 DTEND;VALUE=DATE:20251116
 TRANSP:TRANSPARENT
@@ -2041,7 +2379,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit26-paper-2@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20251130
 DTEND;VALUE=DATE:20251201
 TRANSP:TRANSPARENT
@@ -2079,7 +2417,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit26-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260112
 DTEND;VALUE=DATE:20260113
 TRANSP:TRANSPARENT
@@ -2116,7 +2454,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260131
 DTEND;VALUE=DATE:20260201
 TRANSP:TRANSPARENT
@@ -2153,7 +2491,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit26-author_registration@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260131
 DTEND;VALUE=DATE:20260201
 TRANSP:TRANSPARENT
@@ -2190,7 +2528,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie26-paper@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260315
 DTEND;VALUE=DATE:20260316
 TRANSP:TRANSPARENT
@@ -2227,7 +2565,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie26-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 TRANSP:TRANSPARENT
@@ -2265,7 +2603,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 TRANSP:TRANSPARENT
@@ -2303,7 +2641,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie26-early_registration@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 TRANSP:TRANSPARENT
@@ -2339,7 +2677,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie26-paper-2@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 TRANSP:TRANSPARENT
@@ -2376,7 +2714,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:compel26-paper@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
 TRANSP:TRANSPARENT
@@ -2412,7 +2750,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:compel26-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260514
 DTEND;VALUE=DATE:20260515
 TRANSP:TRANSPARENT
@@ -2448,7 +2786,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:compel26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260623
 DTEND;VALUE=DATE:20260624
 TRANSP:TRANSPARENT
@@ -2485,7 +2823,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce26-abstract@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 TRANSP:TRANSPARENT
@@ -2522,7 +2860,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce26-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 TRANSP:TRANSPARENT
@@ -2559,7 +2897,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260710
 DTEND;VALUE=DATE:20260711
 TRANSP:TRANSPARENT
@@ -2597,7 +2935,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iecon26-paper@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 TRANSP:TRANSPARENT
@@ -2632,7 +2970,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iecon26-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 TRANSP:TRANSPARENT
@@ -2667,7 +3005,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iecon26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 TRANSP:TRANSPARENT
@@ -2703,7 +3041,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:apec27-abstract@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 TRANSP:TRANSPARENT
@@ -2741,7 +3079,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:apec27-notification@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 TRANSP:TRANSPARENT
@@ -2778,7 +3116,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:apec27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261217T122717Z
+DTSTAMP:20261217T141823Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 TRANSP:TRANSPARENT
