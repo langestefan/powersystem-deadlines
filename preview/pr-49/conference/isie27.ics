@@ -1,0 +1,482 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//powersystemdeadlines.org//powersystem-deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ISIE 2027 deadlines
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-CALDESC:Deadlines and dates for IEEE International Symposium on Indust
+ rial Electronics 2027.
+SOURCE;VALUE=URI:https://powersystemdeadlines.org/preview/pr-49/conference/
+ isie27.ics
+BEGIN:VEVENT
+UID:isie27-workshop_proposal@powersystemdeadlines.org
+DTSTAMP:20261217T140634Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:ISIE 2027: Special session proposal (extended) (23:59 UTC+12 (assum
+ ed))
+DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
+ 27)\n\nSpecial session proposal (extended): 1 Dec 2026\, 23:59 UTC+12 (ass
+ umed)\n\nConference: June 30 - July 3\, 2027\nLocation: Paris\, France\nVe
+ nue: Pierre et Marie Curie Campus\n\nAll dates:\n  Special session proposa
+ l (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial session prop
+ osal (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regular paper subm
+ ission (extended): 22 Jan 2027\, 23:59 CET\n  Panel session proposal: 1 Fe
+ b 2027\, 23:59 UTC+12 (assumed)\n  Early acceptance notification for autho
+ rs requiring a visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Regular paper 
+ acceptance notification: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Work-in-p
+ rogress paper submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final man
+ uscript submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author registr
+ ation: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper acce
+ ptance notification: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call for p
+ apers states no timezone. This is counted as UTC+12\, the earliest it coul
+ d plausibly mean\, so the countdown runs out before the real deadline rath
+ er than after it.\n\n36th edition\, themed on industrial electronics for t
+ he energy transition and the digital transformation of industry.\n\nCall f
+ or papers: https://isie2027.ieee-ies.org/\nDetails: https://powersystemdea
+ dlines.org/preview/pr-49/conference/isie27
+LOCATION:Paris\, France
+URL;VALUE=URI:https://isie2027.ieee-ies.org/
+CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isie27-tutorial_proposal@powersystemdeadlines.org
+DTSTAMP:20261217T140634Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:ISIE 2027: Tutorial session proposal (extended) (23:59 UTC+12 (assu
+ med))
+DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
+ 27)\n\nTutorial session proposal (extended): 1 Dec 2026\, 23:59 UTC+12 (as
+ sumed)\n\nConference: June 30 - July 3\, 2027\nLocation: Paris\, France\nV
+ enue: Pierre et Marie Curie Campus\n\nAll dates:\n  Special session propos
+ al (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial session pro
+ posal (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regular paper sub
+ mission (extended): 22 Jan 2027\, 23:59 CET\n  Panel session proposal: 1 F
+ eb 2027\, 23:59 UTC+12 (assumed)\n  Early acceptance notification for auth
+ ors requiring a visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Regular paper
+  acceptance notification: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Work-in-
+ progress paper submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final ma
+ nuscript submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author regist
+ ration: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper acc
+ eptance notification: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call for 
+ papers states no timezone. This is counted as UTC+12\, the earliest it cou
+ ld plausibly mean\, so the countdown runs out before the real deadline rat
+ her than after it.\n\n36th edition\, themed on industrial electronics for 
+ the energy transition and the digital transformation of industry.\n\nCall 
+ for papers: https://isie2027.ieee-ies.org/\nDetails: https://powersystemde
+ adlines.org/preview/pr-49/conference/isie27
+LOCATION:Paris\, France
+URL;VALUE=URI:https://isie2027.ieee-ies.org/
+CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isie27-paper@powersystemdeadlines.org
+DTSTAMP:20261217T140634Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+TRANSP:TRANSPARENT
+SUMMARY:ISIE 2027: Regular paper submission (extended) (23:59 CET)
+DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
+ 27)\n\nRegular paper submission (extended): 22 Jan 2027\, 23:59 CET\n\nCon
+ ference: June 30 - July 3\, 2027\nLocation: Paris\, France\nVenue: Pierre 
+ et Marie Curie Campus\n\nAll dates:\n  Special session proposal (extended)
+ : 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial session proposal (extend
+ ed): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regular paper submission (exte
+ nded): 22 Jan 2027\, 23:59 CET\n  Panel session proposal: 1 Feb 2027\, 23:
+ 59 UTC+12 (assumed)\n  Early acceptance notification for authors requiring
+  a visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Regular paper acceptance n
+ otification: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress pape
+ r submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final manuscript subm
+ ission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author registration: 15 Ap
+ r 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper acceptance notif
+ ication: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states
+  no timezone. This is counted as UTC+12\, the earliest it could plausibly 
+ mean\, so the countdown runs out before the real deadline rather than afte
+ r it.\n\n36th edition\, themed on industrial electronics for the energy tr
+ ansition and the digital transformation of industry.\n\nCall for papers: h
+ ttps://isie2027.ieee-ies.org/\nDetails: https://powersystemdeadlines.org/p
+ review/pr-49/conference/isie27
+LOCATION:Paris\, France
+URL;VALUE=URI:https://isie2027.ieee-ies.org/
+CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isie27-panel_proposal@powersystemdeadlines.org
+DTSTAMP:20261217T140634Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:ISIE 2027: Panel session proposal (23:59 UTC+12 (assumed))
+DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
+ 27)\n\nPanel session proposal: 1 Feb 2027\, 23:59 UTC+12 (assumed)\n\nConf
+ erence: June 30 - July 3\, 2027\nLocation: Paris\, France\nVenue: Pierre e
+ t Marie Curie Campus\n\nAll dates:\n  Special session proposal (extended):
+  1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial session proposal (extende
+ d): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regular paper submission (exten
+ ded): 22 Jan 2027\, 23:59 CET\n  Panel session proposal: 1 Feb 2027\, 23:5
+ 9 UTC+12 (assumed)\n  Early acceptance notification for authors requiring 
+ a visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Regular paper acceptance no
+ tification: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper
+  submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final manuscript submi
+ ssion: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author registration: 15 Apr
+  2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper acceptance notifi
+ cation: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states 
+ no timezone. This is counted as UTC+12\, the earliest it could plausibly m
+ ean\, so the countdown runs out before the real deadline rather than after
+  it.\n\n36th edition\, themed on industrial electronics for the energy tra
+ nsition and the digital transformation of industry.\n\nCall for papers: ht
+ tps://isie2027.ieee-ies.org/\nDetails: https://powersystemdeadlines.org/pr
+ eview/pr-49/conference/isie27
+LOCATION:Paris\, France
+URL;VALUE=URI:https://isie2027.ieee-ies.org/
+CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isie27-notification@powersystemdeadlines.org
+DTSTAMP:20261217T140634Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+TRANSP:TRANSPARENT
+SUMMARY:ISIE 2027: Early acceptance notification for authors requiring a vi
+ sa (23:59 UTC+12 (assumed))
+DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
+ 27)\n\nEarly acceptance notification for authors requiring a visa: 1 Mar 2
+ 027\, 23:59 UTC+12 (assumed)\n\nConference: June 30 - July 3\, 2027\nLocat
+ ion: Paris\, France\nVenue: Pierre et Marie Curie Campus\n\nAll dates:\n  
+ Special session proposal (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n
+   Tutorial session proposal (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed
+ )\n  Regular paper submission (extended): 22 Jan 2027\, 23:59 CET\n  Panel
+  session proposal: 1 Feb 2027\, 23:59 UTC+12 (assumed)\n  Early acceptance
+  notification for authors requiring a visa: 1 Mar 2027\, 23:59 UTC+12 (ass
+ umed)\n  Regular paper acceptance notification: 15 Mar 2027\, 23:59 UTC+12
+  (assumed)\n  Work-in-progress paper submission: 1 Apr 2027\, 23:59 UTC+12
+  (assumed)\n  Final manuscript submission: 15 Apr 2027\, 23:59 UTC+12 (ass
+ umed)\n  Author registration: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work
+ -in-progress paper acceptance notification: 1 May 2027\, 23:59 UTC+12 (ass
+ umed)\n\nThe call for papers states no timezone. This is counted as UTC+12
+ \, the earliest it could plausibly mean\, so the countdown runs out before
+  the real deadline rather than after it.\n\n36th edition\, themed on indus
+ trial electronics for the energy transition and the digital transformation
+  of industry.\n\nCall for papers: https://isie2027.ieee-ies.org/\nDetails:
+  https://powersystemdeadlines.org/preview/pr-49/conference/isie27
+LOCATION:Paris\, France
+URL;VALUE=URI:https://isie2027.ieee-ies.org/
+CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isie27-notification-2@powersystemdeadlines.org
+DTSTAMP:20261217T140634Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+TRANSP:TRANSPARENT
+SUMMARY:ISIE 2027: Regular paper acceptance notification (23:59 UTC+12 (ass
+ umed))
+DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
+ 27)\n\nRegular paper acceptance notification: 15 Mar 2027\, 23:59 UTC+12 (
+ assumed)\n\nConference: June 30 - July 3\, 2027\nLocation: Paris\, France\
+ nVenue: Pierre et Marie Curie Campus\n\nAll dates:\n  Special session prop
+ osal (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial session p
+ roposal (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regular paper s
+ ubmission (extended): 22 Jan 2027\, 23:59 CET\n  Panel session proposal: 1
+  Feb 2027\, 23:59 UTC+12 (assumed)\n  Early acceptance notification for au
+ thors requiring a visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Regular pap
+ er acceptance notification: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Work-i
+ n-progress paper submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final 
+ manuscript submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author regi
+ stration: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper a
+ cceptance notification: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call fo
+ r papers states no timezone. This is counted as UTC+12\, the earliest it c
+ ould plausibly mean\, so the countdown runs out before the real deadline r
+ ather than after it.\n\n36th edition\, themed on industrial electronics fo
+ r the energy transition and the digital transformation of industry.\n\nCal
+ l for papers: https://isie2027.ieee-ies.org/\nDetails: https://powersystem
+ deadlines.org/preview/pr-49/conference/isie27
+LOCATION:Paris\, France
+URL;VALUE=URI:https://isie2027.ieee-ies.org/
+CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isie27-paper-2@powersystemdeadlines.org
+DTSTAMP:20261217T140634Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+TRANSP:TRANSPARENT
+SUMMARY:ISIE 2027: Work-in-progress paper submission (23:59 UTC+12 (assumed
+ ))
+DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
+ 27)\n\nWork-in-progress paper submission: 1 Apr 2027\, 23:59 UTC+12 (assum
+ ed)\n\nConference: June 30 - July 3\, 2027\nLocation: Paris\, France\nVenu
+ e: Pierre et Marie Curie Campus\n\nAll dates:\n  Special session proposal 
+ (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial session propos
+ al (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regular paper submis
+ sion (extended): 22 Jan 2027\, 23:59 CET\n  Panel session proposal: 1 Feb 
+ 2027\, 23:59 UTC+12 (assumed)\n  Early acceptance notification for authors
+  requiring a visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Regular paper ac
+ ceptance notification: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Work-in-pro
+ gress paper submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final manus
+ cript submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author registrat
+ ion: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper accept
+ ance notification: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call for pap
+ ers states no timezone. This is counted as UTC+12\, the earliest it could 
+ plausibly mean\, so the countdown runs out before the real deadline rather
+  than after it.\n\n36th edition\, themed on industrial electronics for the
+  energy transition and the digital transformation of industry.\n\nCall for
+  papers: https://isie2027.ieee-ies.org/\nDetails: https://powersystemdeadl
+ ines.org/preview/pr-49/conference/isie27
+LOCATION:Paris\, France
+URL;VALUE=URI:https://isie2027.ieee-ies.org/
+CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isie27-camera_ready@powersystemdeadlines.org
+DTSTAMP:20261217T140634Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+TRANSP:TRANSPARENT
+SUMMARY:ISIE 2027: Final manuscript submission (23:59 UTC+12 (assumed))
+DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
+ 27)\n\nFinal manuscript submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n
+ \nConference: June 30 - July 3\, 2027\nLocation: Paris\, France\nVenue: Pi
+ erre et Marie Curie Campus\n\nAll dates:\n  Special session proposal (exte
+ nded): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial session proposal (e
+ xtended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regular paper submission 
+ (extended): 22 Jan 2027\, 23:59 CET\n  Panel session proposal: 1 Feb 2027\
+ , 23:59 UTC+12 (assumed)\n  Early acceptance notification for authors requ
+ iring a visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Regular paper accepta
+ nce notification: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress
+  paper submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final manuscript
+  submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author registration: 
+ 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper acceptance 
+ notification: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers s
+ tates no timezone. This is counted as UTC+12\, the earliest it could plaus
+ ibly mean\, so the countdown runs out before the real deadline rather than
+  after it.\n\n36th edition\, themed on industrial electronics for the ener
+ gy transition and the digital transformation of industry.\n\nCall for pape
+ rs: https://isie2027.ieee-ies.org/\nDetails: https://powersystemdeadlines.
+ org/preview/pr-49/conference/isie27
+LOCATION:Paris\, France
+URL;VALUE=URI:https://isie2027.ieee-ies.org/
+CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isie27-author_registration@powersystemdeadlines.org
+DTSTAMP:20261217T140634Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+TRANSP:TRANSPARENT
+SUMMARY:ISIE 2027: Author registration (23:59 UTC+12 (assumed))
+DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
+ 27)\n\nAuthor registration: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n\nConfer
+ ence: June 30 - July 3\, 2027\nLocation: Paris\, France\nVenue: Pierre et 
+ Marie Curie Campus\n\nAll dates:\n  Special session proposal (extended): 1
+  Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial session proposal (extended)
+ : 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regular paper submission (extende
+ d): 22 Jan 2027\, 23:59 CET\n  Panel session proposal: 1 Feb 2027\, 23:59 
+ UTC+12 (assumed)\n  Early acceptance notification for authors requiring a 
+ visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Regular paper acceptance noti
+ fication: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper s
+ ubmission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final manuscript submiss
+ ion: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author registration: 15 Apr 2
+ 027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper acceptance notifica
+ tion: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states no
+  timezone. This is counted as UTC+12\, the earliest it could plausibly mea
+ n\, so the countdown runs out before the real deadline rather than after i
+ t.\n\n36th edition\, themed on industrial electronics for the energy trans
+ ition and the digital transformation of industry.\n\nCall for papers: http
+ s://isie2027.ieee-ies.org/\nDetails: https://powersystemdeadlines.org/prev
+ iew/pr-49/conference/isie27
+LOCATION:Paris\, France
+URL;VALUE=URI:https://isie2027.ieee-ies.org/
+CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isie27-notification-3@powersystemdeadlines.org
+DTSTAMP:20261217T140634Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+TRANSP:TRANSPARENT
+SUMMARY:ISIE 2027: Work-in-progress paper acceptance notification (23:59 UT
+ C+12 (assumed))
+DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
+ 27)\n\nWork-in-progress paper acceptance notification: 1 May 2027\, 23:59 
+ UTC+12 (assumed)\n\nConference: June 30 - July 3\, 2027\nLocation: Paris\,
+  France\nVenue: Pierre et Marie Curie Campus\n\nAll dates:\n  Special sess
+ ion proposal (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial s
+ ession proposal (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regular
+  paper submission (extended): 22 Jan 2027\, 23:59 CET\n  Panel session pro
+ posal: 1 Feb 2027\, 23:59 UTC+12 (assumed)\n  Early acceptance notificatio
+ n for authors requiring a visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Reg
+ ular paper acceptance notification: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n
+   Work-in-progress paper submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n
+   Final manuscript submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Aut
+ hor registration: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress
+  paper acceptance notification: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe
+  call for papers states no timezone. This is counted as UTC+12\, the earli
+ est it could plausibly mean\, so the countdown runs out before the real de
+ adline rather than after it.\n\n36th edition\, themed on industrial electr
+ onics for the energy transition and the digital transformation of industry
+ .\n\nCall for papers: https://isie2027.ieee-ies.org/\nDetails: https://pow
+ ersystemdeadlines.org/preview/pr-49/conference/isie27
+LOCATION:Paris\, France
+URL;VALUE=URI:https://isie2027.ieee-ies.org/
+CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isie27-event@powersystemdeadlines.org
+DTSTAMP:20261217T140634Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270704
+TRANSP:TRANSPARENT
+SUMMARY:ISIE 2027
+DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
+ 27)\n\nConference: June 30 - July 3\, 2027\nLocation: Paris\, France\nVenu
+ e: Pierre et Marie Curie Campus\n\nAll dates:\n  Special session proposal 
+ (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial session propos
+ al (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regular paper submis
+ sion (extended): 22 Jan 2027\, 23:59 CET\n  Panel session proposal: 1 Feb 
+ 2027\, 23:59 UTC+12 (assumed)\n  Early acceptance notification for authors
+  requiring a visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Regular paper ac
+ ceptance notification: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Work-in-pro
+ gress paper submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final manus
+ cript submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author registrat
+ ion: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper accept
+ ance notification: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call for pap
+ ers states no timezone. This is counted as UTC+12\, the earliest it could 
+ plausibly mean\, so the countdown runs out before the real deadline rather
+  than after it.\n\n36th edition\, themed on industrial electronics for the
+  energy transition and the digital transformation of industry.\n\nCall for
+  papers: https://isie2027.ieee-ies.org/\nDetails: https://powersystemdeadl
+ ines.org/preview/pr-49/conference/isie27
+LOCATION:Pierre et Marie Curie Campus\, Paris\, France
+URL;VALUE=URI:https://isie2027.ieee-ies.org/
+CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
