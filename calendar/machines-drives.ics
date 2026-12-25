@@ -12,7 +12,7 @@ SOURCE;VALUE=URI:https://powersystemdeadlines.org/calendar/machines-drives.
  ics
 BEGIN:VEVENT
 UID:tpec27-paper@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 TRANSP:TRANSPARENT
@@ -52,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261005
 DTEND;VALUE=DATE:20261006
 TRANSP:TRANSPARENT
@@ -92,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-paper-2@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 TRANSP:TRANSPARENT
@@ -132,7 +132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-notification-2@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 TRANSP:TRANSPARENT
@@ -172,7 +172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-paper-3@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 TRANSP:TRANSPARENT
@@ -212,7 +212,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec27-notification-3@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 TRANSP:TRANSPARENT
@@ -252,7 +252,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-paper@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 TRANSP:TRANSPARENT
@@ -292,7 +292,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-paper-2@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 TRANSP:TRANSPARENT
@@ -332,7 +332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-tutorial_proposal@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 TRANSP:TRANSPARENT
@@ -370,7 +370,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 TRANSP:TRANSPARENT
@@ -409,7 +409,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
@@ -448,7 +448,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit27-author_registration@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 TRANSP:TRANSPARENT
@@ -486,7 +486,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-workshop_proposal@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 TRANSP:TRANSPARENT
@@ -505,51 +505,7 @@ DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
  rogress paper submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final man
  uscript submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author registr
  ation: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper acce
- ptance notification: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call for p
- apers states no timezone. This is counted as UTC+12\, the earliest it coul
- d plausibly mean\, so the countdown runs out before the real deadline rath
- er than after it.\n\n36th edition\, themed on industrial electronics for t
- he energy transition and the digital transformation of industry.\n\nCall f
- or papers: https://isie2027.ieee-ies.org/\nDetails: https://powersystemdea
- dlines.org/conference/isie27
-LOCATION:Paris\, France
-URL;VALUE=URI:https://isie2027.ieee-ies.org/
-CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
-STATUS:CONFIRMED
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:One week until this submission deadline
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:One day until this submission deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:isie27-tutorial_proposal@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-TRANSP:TRANSPARENT
-SUMMARY:ISIE 2027: Tutorial session proposal (extended) (23:59 UTC+12 (assu
- med))
-DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
- 27)\n\nTutorial session proposal (extended): 1 Dec 2026\, 23:59 UTC+12 (as
- sumed)\n\nConference: June 30 - July 3\, 2027\nLocation: Paris\, France\nV
- enue: Pierre et Marie Curie Campus\n\nAll dates:\n  Special session propos
- al (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial session pro
- posal (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regular paper sub
- mission (extended): 22 Jan 2027\, 23:59 CET\n  Panel session proposal: 1 F
- eb 2027\, 23:59 UTC+12 (assumed)\n  Early acceptance notification for auth
- ors requiring a visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Regular paper
-  acceptance notification: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Work-in-
- progress paper submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final ma
- nuscript submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author regist
- ration: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper acc
- eptance notification: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call for 
+ ptance notification: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n\nThe call for 
  papers states no timezone. This is counted as UTC+12\, the earliest it cou
  ld plausibly mean\, so the countdown runs out before the real deadline rat
  her than after it.\n\n36th edition\, themed on industrial electronics for 
@@ -573,8 +529,52 @@ DESCRIPTION:One day until this submission deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:isie27-tutorial_proposal@powersystemdeadlines.org
+DTSTAMP:20261225T132150Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:ISIE 2027: Tutorial session proposal (extended) (23:59 UTC+12 (assu
+ med))
+DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
+ 27)\n\nTutorial session proposal (extended): 1 Dec 2026\, 23:59 UTC+12 (as
+ sumed)\n\nConference: June 30 - July 3\, 2027\nLocation: Paris\, France\nV
+ enue: Pierre et Marie Curie Campus\n\nAll dates:\n  Special session propos
+ al (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial session pro
+ posal (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regular paper sub
+ mission (extended): 22 Jan 2027\, 23:59 CET\n  Panel session proposal: 1 F
+ eb 2027\, 23:59 UTC+12 (assumed)\n  Early acceptance notification for auth
+ ors requiring a visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Regular paper
+  acceptance notification: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Work-in-
+ progress paper submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final ma
+ nuscript submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author regist
+ ration: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper acc
+ eptance notification: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n\nThe call for
+  papers states no timezone. This is counted as UTC+12\, the earliest it co
+ uld plausibly mean\, so the countdown runs out before the real deadline ra
+ ther than after it.\n\n36th edition\, themed on industrial electronics for
+  the energy transition and the digital transformation of industry.\n\nCall
+  for papers: https://isie2027.ieee-ies.org/\nDetails: https://powersystemd
+ eadlines.org/conference/isie27
+LOCATION:Paris\, France
+URL;VALUE=URI:https://isie2027.ieee-ies.org/
+CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:isie27-paper@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 TRANSP:TRANSPARENT
@@ -592,7 +592,50 @@ DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
  r submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final manuscript subm
  ission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author registration: 15 Ap
  r 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper acceptance notif
- ication: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states
+ ication: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers state
+ s no timezone. This is counted as UTC+12\, the earliest it could plausibly
+  mean\, so the countdown runs out before the real deadline rather than aft
+ er it.\n\n36th edition\, themed on industrial electronics for the energy t
+ ransition and the digital transformation of industry.\n\nCall for papers: 
+ https://isie2027.ieee-ies.org/\nDetails: https://powersystemdeadlines.org/
+ conference/isie27
+LOCATION:Paris\, France
+URL;VALUE=URI:https://isie2027.ieee-ies.org/
+CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:isie27-panel_proposal@powersystemdeadlines.org
+DTSTAMP:20261225T132150Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:ISIE 2027: Panel session proposal (23:59 UTC+12 (assumed))
+DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
+ 27)\n\nPanel session proposal: 1 Feb 2027\, 23:59 UTC+12 (assumed)\n\nConf
+ erence: June 30 - July 3\, 2027\nLocation: Paris\, France\nVenue: Pierre e
+ t Marie Curie Campus\n\nAll dates:\n  Special session proposal (extended):
+  1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial session proposal (extende
+ d): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regular paper submission (exten
+ ded): 22 Jan 2027\, 23:59 CET\n  Panel session proposal: 1 Feb 2027\, 23:5
+ 9 UTC+12 (assumed)\n  Early acceptance notification for authors requiring 
+ a visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Regular paper acceptance no
+ tification: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper
+  submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final manuscript submi
+ ssion: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author registration: 15 Apr
+  2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper acceptance notifi
+ cation: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states
   no timezone. This is counted as UTC+12\, the earliest it could plausibly 
  mean\, so the countdown runs out before the real deadline rather than afte
  r it.\n\n36th edition\, themed on industrial electronics for the energy tr
@@ -616,51 +659,8 @@ DESCRIPTION:One day until this submission deadline
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:isie27-panel_proposal@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-TRANSP:TRANSPARENT
-SUMMARY:ISIE 2027: Panel session proposal (23:59 UTC+12 (assumed))
-DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
- 27)\n\nPanel session proposal: 1 Feb 2027\, 23:59 UTC+12 (assumed)\n\nConf
- erence: June 30 - July 3\, 2027\nLocation: Paris\, France\nVenue: Pierre e
- t Marie Curie Campus\n\nAll dates:\n  Special session proposal (extended):
-  1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial session proposal (extende
- d): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regular paper submission (exten
- ded): 22 Jan 2027\, 23:59 CET\n  Panel session proposal: 1 Feb 2027\, 23:5
- 9 UTC+12 (assumed)\n  Early acceptance notification for authors requiring 
- a visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Regular paper acceptance no
- tification: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper
-  submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final manuscript submi
- ssion: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author registration: 15 Apr
-  2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper acceptance notifi
- cation: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states 
- no timezone. This is counted as UTC+12\, the earliest it could plausibly m
- ean\, so the countdown runs out before the real deadline rather than after
-  it.\n\n36th edition\, themed on industrial electronics for the energy tra
- nsition and the digital transformation of industry.\n\nCall for papers: ht
- tps://isie2027.ieee-ies.org/\nDetails: https://powersystemdeadlines.org/co
- nference/isie27
-LOCATION:Paris\, France
-URL;VALUE=URI:https://isie2027.ieee-ies.org/
-CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
-STATUS:CONFIRMED
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P7D
-DESCRIPTION:One week until this submission deadline
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-P1D
-DESCRIPTION:One day until this submission deadline
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:isie27-notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 TRANSP:TRANSPARENT
@@ -679,13 +679,13 @@ DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
   (assumed)\n  Work-in-progress paper submission: 1 Apr 2027\, 23:59 UTC+12
   (assumed)\n  Final manuscript submission: 15 Apr 2027\, 23:59 UTC+12 (ass
  umed)\n  Author registration: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work
- -in-progress paper acceptance notification: 1 May 2027\, 23:59 UTC+12 (ass
- umed)\n\nThe call for papers states no timezone. This is counted as UTC+12
- \, the earliest it could plausibly mean\, so the countdown runs out before
-  the real deadline rather than after it.\n\n36th edition\, themed on indus
- trial electronics for the energy transition and the digital transformation
-  of industry.\n\nCall for papers: https://isie2027.ieee-ies.org/\nDetails:
-  https://powersystemdeadlines.org/conference/isie27
+ -in-progress paper acceptance notification: 15 Apr 2027\, 23:59 UTC+12 (as
+ sumed)\n\nThe call for papers states no timezone. This is counted as UTC+1
+ 2\, the earliest it could plausibly mean\, so the countdown runs out befor
+ e the real deadline rather than after it.\n\n36th edition\, themed on indu
+ strial electronics for the energy transition and the digital transformatio
+ n of industry.\n\nCall for papers: https://isie2027.ieee-ies.org/\nDetails
+ : https://powersystemdeadlines.org/conference/isie27
 LOCATION:Paris\, France
 URL;VALUE=URI:https://isie2027.ieee-ies.org/
 CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
@@ -704,7 +704,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-notification-2@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -723,13 +723,13 @@ DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
  n-progress paper submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final 
  manuscript submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author regi
  stration: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper a
- cceptance notification: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call fo
- r papers states no timezone. This is counted as UTC+12\, the earliest it c
- ould plausibly mean\, so the countdown runs out before the real deadline r
- ather than after it.\n\n36th edition\, themed on industrial electronics fo
- r the energy transition and the digital transformation of industry.\n\nCal
- l for papers: https://isie2027.ieee-ies.org/\nDetails: https://powersystem
- deadlines.org/conference/isie27
+ cceptance notification: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n\nThe call f
+ or papers states no timezone. This is counted as UTC+12\, the earliest it 
+ could plausibly mean\, so the countdown runs out before the real deadline 
+ rather than after it.\n\n36th edition\, themed on industrial electronics f
+ or the energy transition and the digital transformation of industry.\n\nCa
+ ll for papers: https://isie2027.ieee-ies.org/\nDetails: https://powersyste
+ mdeadlines.org/conference/isie27
 LOCATION:Paris\, France
 URL;VALUE=URI:https://isie2027.ieee-ies.org/
 CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
@@ -748,7 +748,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-paper-2@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 TRANSP:TRANSPARENT
@@ -767,13 +767,13 @@ DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
  gress paper submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final manus
  cript submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author registrat
  ion: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper accept
- ance notification: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call for pap
- ers states no timezone. This is counted as UTC+12\, the earliest it could 
- plausibly mean\, so the countdown runs out before the real deadline rather
-  than after it.\n\n36th edition\, themed on industrial electronics for the
-  energy transition and the digital transformation of industry.\n\nCall for
-  papers: https://isie2027.ieee-ies.org/\nDetails: https://powersystemdeadl
- ines.org/conference/isie27
+ ance notification: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n\nThe call for pa
+ pers states no timezone. This is counted as UTC+12\, the earliest it could
+  plausibly mean\, so the countdown runs out before the real deadline rathe
+ r than after it.\n\n36th edition\, themed on industrial electronics for th
+ e energy transition and the digital transformation of industry.\n\nCall fo
+ r papers: https://isie2027.ieee-ies.org/\nDetails: https://powersystemdead
+ lines.org/conference/isie27
 LOCATION:Paris\, France
 URL;VALUE=URI:https://isie2027.ieee-ies.org/
 CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
@@ -792,7 +792,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
@@ -810,13 +810,13 @@ DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
   paper submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final manuscript
   submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author registration: 
  15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper acceptance 
- notification: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers s
- tates no timezone. This is counted as UTC+12\, the earliest it could plaus
- ibly mean\, so the countdown runs out before the real deadline rather than
-  after it.\n\n36th edition\, themed on industrial electronics for the ener
- gy transition and the digital transformation of industry.\n\nCall for pape
- rs: https://isie2027.ieee-ies.org/\nDetails: https://powersystemdeadlines.
- org/conference/isie27
+ notification: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers 
+ states no timezone. This is counted as UTC+12\, the earliest it could plau
+ sibly mean\, so the countdown runs out before the real deadline rather tha
+ n after it.\n\n36th edition\, themed on industrial electronics for the ene
+ rgy transition and the digital transformation of industry.\n\nCall for pap
+ ers: https://isie2027.ieee-ies.org/\nDetails: https://powersystemdeadlines
+ .org/conference/isie27
 LOCATION:Paris\, France
 URL;VALUE=URI:https://isie2027.ieee-ies.org/
 CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
@@ -835,7 +835,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-author_registration@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
@@ -853,13 +853,13 @@ DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
  ubmission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n  Final manuscript submiss
  ion: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Author registration: 15 Apr 2
  027\, 23:59 UTC+12 (assumed)\n  Work-in-progress paper acceptance notifica
- tion: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states no
-  timezone. This is counted as UTC+12\, the earliest it could plausibly mea
- n\, so the countdown runs out before the real deadline rather than after i
- t.\n\n36th edition\, themed on industrial electronics for the energy trans
- ition and the digital transformation of industry.\n\nCall for papers: http
- s://isie2027.ieee-ies.org/\nDetails: https://powersystemdeadlines.org/conf
- erence/isie27
+ tion: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states n
+ o timezone. This is counted as UTC+12\, the earliest it could plausibly me
+ an\, so the countdown runs out before the real deadline rather than after 
+ it.\n\n36th edition\, themed on industrial electronics for the energy tran
+ sition and the digital transformation of industry.\n\nCall for papers: htt
+ ps://isie2027.ieee-ies.org/\nDetails: https://powersystemdeadlines.org/con
+ ference/isie27
 LOCATION:Paris\, France
 URL;VALUE=URI:https://isie2027.ieee-ies.org/
 CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
@@ -878,32 +878,32 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie27-notification-3@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
+DTSTAMP:20261225T132150Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
 SUMMARY:ISIE 2027: Work-in-progress paper acceptance notification (23:59 UT
  C+12 (assumed))
 DESCRIPTION:IEEE International Symposium on Industrial Electronics (ISIE 20
- 27)\n\nWork-in-progress paper acceptance notification: 1 May 2027\, 23:59 
- UTC+12 (assumed)\n\nConference: June 30 - July 3\, 2027\nLocation: Paris\,
-  France\nVenue: Pierre et Marie Curie Campus\n\nAll dates:\n  Special sess
- ion proposal (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial s
- ession proposal (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regular
-  paper submission (extended): 22 Jan 2027\, 23:59 CET\n  Panel session pro
- posal: 1 Feb 2027\, 23:59 UTC+12 (assumed)\n  Early acceptance notificatio
- n for authors requiring a visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Reg
- ular paper acceptance notification: 15 Mar 2027\, 23:59 UTC+12 (assumed)\n
-   Work-in-progress paper submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\n
-   Final manuscript submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Aut
- hor registration: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progress
-  paper acceptance notification: 1 May 2027\, 23:59 UTC+12 (assumed)\n\nThe
-  call for papers states no timezone. This is counted as UTC+12\, the earli
- est it could plausibly mean\, so the countdown runs out before the real de
- adline rather than after it.\n\n36th edition\, themed on industrial electr
- onics for the energy transition and the digital transformation of industry
- .\n\nCall for papers: https://isie2027.ieee-ies.org/\nDetails: https://pow
- ersystemdeadlines.org/conference/isie27
+ 27)\n\nWork-in-progress paper acceptance notification: 15 Apr 2027\, 23:59
+  UTC+12 (assumed)\n\nConference: June 30 - July 3\, 2027\nLocation: Paris\
+ , France\nVenue: Pierre et Marie Curie Campus\n\nAll dates:\n  Special ses
+ sion proposal (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Tutorial 
+ session proposal (extended): 1 Dec 2026\, 23:59 UTC+12 (assumed)\n  Regula
+ r paper submission (extended): 22 Jan 2027\, 23:59 CET\n  Panel session pr
+ oposal: 1 Feb 2027\, 23:59 UTC+12 (assumed)\n  Early acceptance notificati
+ on for authors requiring a visa: 1 Mar 2027\, 23:59 UTC+12 (assumed)\n  Re
+ gular paper acceptance notification: 15 Mar 2027\, 23:59 UTC+12 (assumed)\
+ n  Work-in-progress paper submission: 1 Apr 2027\, 23:59 UTC+12 (assumed)\
+ n  Final manuscript submission: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Au
+ thor registration: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n  Work-in-progres
+ s paper acceptance notification: 15 Apr 2027\, 23:59 UTC+12 (assumed)\n\nT
+ he call for papers states no timezone. This is counted as UTC+12\, the ear
+ liest it could plausibly mean\, so the countdown runs out before the real 
+ deadline rather than after it.\n\n36th edition\, themed on industrial elec
+ tronics for the energy transition and the digital transformation of indust
+ ry.\n\nCall for papers: https://isie2027.ieee-ies.org/\nDetails: https://p
+ owersystemdeadlines.org/conference/isie27
 LOCATION:Paris\, France
 URL;VALUE=URI:https://isie2027.ieee-ies.org/
 CATEGORIES:Power Electronics,Machines & Drives,Renewables,Smart Grid
@@ -922,7 +922,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pcim-europe27-abstract@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 TRANSP:TRANSPARENT
@@ -960,7 +960,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pcim-europe27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 TRANSP:TRANSPARENT
@@ -999,7 +999,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce-asia27-paper@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 TRANSP:TRANSPARENT
@@ -1034,7 +1034,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce-asia27-notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 TRANSP:TRANSPARENT
@@ -1069,7 +1069,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce-asia27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 TRANSP:TRANSPARENT
@@ -1105,7 +1105,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce-asia27-early_registration@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 TRANSP:TRANSPARENT
@@ -1140,7 +1140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-abstract@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 TRANSP:TRANSPARENT
@@ -1178,7 +1178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-workshop_proposal@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 TRANSP:TRANSPARENT
@@ -1218,7 +1218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-tutorial_proposal@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 TRANSP:TRANSPARENT
@@ -1256,7 +1256,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-session_notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -1294,7 +1294,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 TRANSP:TRANSPARENT
@@ -1332,7 +1332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -1372,7 +1372,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iemdc27-presentation_upload@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 TRANSP:TRANSPARENT
@@ -1412,7 +1412,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-paper@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 TRANSP:TRANSPARENT
@@ -1449,7 +1449,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 TRANSP:TRANSPARENT
@@ -1486,7 +1486,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 TRANSP:TRANSPARENT
@@ -1522,7 +1522,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itec27-author_registration@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 TRANSP:TRANSPARENT
@@ -1557,7 +1557,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pset27-paper@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 TRANSP:TRANSPARENT
@@ -1600,7 +1600,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pset27-notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 TRANSP:TRANSPARENT
@@ -1642,7 +1642,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pset27-author_registration@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
@@ -1684,7 +1684,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pset27-session_proposal@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
@@ -1726,7 +1726,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pset27-tutorial_proposal@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
@@ -1768,7 +1768,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pset27-early_registration@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 TRANSP:TRANSPARENT
@@ -1810,7 +1810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pset27-session_notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 TRANSP:TRANSPARENT
@@ -1853,7 +1853,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pset27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 TRANSP:TRANSPARENT
@@ -1895,7 +1895,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ias-am27-abstract@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 TRANSP:TRANSPARENT
@@ -1934,7 +1934,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ias-am27-notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 TRANSP:TRANSPARENT
@@ -1973,7 +1973,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ias-am27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
@@ -2012,7 +2012,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec26-paper@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20251124
 DTEND;VALUE=DATE:20251125
 TRANSP:TRANSPARENT
@@ -2046,7 +2046,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tpec26-notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260102
 DTEND;VALUE=DATE:20260103
 TRANSP:TRANSPARENT
@@ -2080,7 +2080,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit26-paper@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20251115
 DTEND;VALUE=DATE:20251116
 TRANSP:TRANSPARENT
@@ -2118,7 +2118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit26-paper-2@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20251130
 DTEND;VALUE=DATE:20251201
 TRANSP:TRANSPARENT
@@ -2156,7 +2156,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit26-notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260112
 DTEND;VALUE=DATE:20260113
 TRANSP:TRANSPARENT
@@ -2193,7 +2193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260131
 DTEND;VALUE=DATE:20260201
 TRANSP:TRANSPARENT
@@ -2230,7 +2230,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icit26-author_registration@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260131
 DTEND;VALUE=DATE:20260201
 TRANSP:TRANSPARENT
@@ -2267,7 +2267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie26-paper@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260315
 DTEND;VALUE=DATE:20260316
 TRANSP:TRANSPARENT
@@ -2304,7 +2304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie26-notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 TRANSP:TRANSPARENT
@@ -2342,7 +2342,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 TRANSP:TRANSPARENT
@@ -2380,7 +2380,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie26-early_registration@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 TRANSP:TRANSPARENT
@@ -2416,7 +2416,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:isie26-paper-2@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 TRANSP:TRANSPARENT
@@ -2453,7 +2453,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce26-abstract@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 TRANSP:TRANSPARENT
@@ -2490,7 +2490,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce26-notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 TRANSP:TRANSPARENT
@@ -2527,7 +2527,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecce26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260710
 DTEND;VALUE=DATE:20260711
 TRANSP:TRANSPARENT
@@ -2565,7 +2565,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iecon26-paper@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 TRANSP:TRANSPARENT
@@ -2600,7 +2600,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iecon26-notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 TRANSP:TRANSPARENT
@@ -2635,7 +2635,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iecon26-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 TRANSP:TRANSPARENT
@@ -2671,7 +2671,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:apec27-abstract@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 TRANSP:TRANSPARENT
@@ -2709,7 +2709,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:apec27-notification@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 TRANSP:TRANSPARENT
@@ -2746,7 +2746,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:apec27-camera_ready@powersystemdeadlines.org
-DTSTAMP:20261225T113807Z
+DTSTAMP:20261225T132150Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 TRANSP:TRANSPARENT
