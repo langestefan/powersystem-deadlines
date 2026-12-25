@@ -1,0 +1,383 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//powersystemdeadlines.org//powersystem-deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PSET 2027 deadlines
+X-WR-TIMEZONE:UTC
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-CALDESC:Deadlines and dates for International Conference on Power Syst
+ ems and Electrical Technology 2027.
+SOURCE;VALUE=URI:https://powersystemdeadlines.org/preview/pr-50/conference/
+ pset27.ics
+BEGIN:VEVENT
+UID:pset27-paper@powersystemdeadlines.org
+DTSTAMP:20261225T132048Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Submission deadline (full papers and abstracts) (23:59 U
+ TC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nSubmission deadline (full papers and abstracts): 10 Ap
+ r 2027\, 23:59 UTC+12 (assumed)\n\nConference: August 3-6\, 2027\nLocation
+ : Kyoto\, Japan\nVenue: Kyoto International Conference Center\n\nAll dates
+ :\n  Submission deadline (full papers and abstracts): 10 Apr 2027\, 23:59 
+ UTC+12 (assumed)\n  Notification date: 10 May 2027\, 23:59 UTC+12 (assumed
+ )\n  Registration due: 30 May 2027\, 23:59 UTC+12 (assumed)\n  Special ses
+ sion proposals: 30 May 2027\, 23:59 UTC+12 (assumed)\n  Tutorial proposals
+ : 30 May 2027\, 23:59 UTC+12 (assumed)\n  Early bird registration: 30 Jun 
+ 2027\, 23:59 UTC+12 (assumed)\n  Special session and tutorial proposal not
+ ification: 30 Jun 2027\, 23:59 UTC+12 (assumed)\n  Camera ready: 15 Jul 20
+ 27\, 23:59 UTC+12 (assumed)\n\nThe call for papers states no timezone. Thi
+ s is counted as UTC+12\, the earliest it could plausibly mean\, so the cou
+ ntdown runs out before the real deadline rather than after it.\n\n6th edit
+ ion. Abstract-only submissions are for presentation without publication in
+  the proceedings. The homepage gives 30 June 2027 for special session prop
+ osals\, but the call for special sessions says 30 May\; the earlier date i
+ s listed here.\n\nCall for papers: https://pset.org/\nDetails: https://pow
+ ersystemdeadlines.org/preview/pr-50/conference/pset27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pset27-notification@powersystemdeadlines.org
+DTSTAMP:20261225T132048Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Notification date (23:59 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nNotification date: 10 May 2027\, 23:59 UTC+12 (assumed
+ )\n\nConference: August 3-6\, 2027\nLocation: Kyoto\, Japan\nVenue: Kyoto 
+ International Conference Center\n\nAll dates:\n  Submission deadline (full
+  papers and abstracts): 10 Apr 2027\, 23:59 UTC+12 (assumed)\n  Notificati
+ on date: 10 May 2027\, 23:59 UTC+12 (assumed)\n  Registration due: 30 May 
+ 2027\, 23:59 UTC+12 (assumed)\n  Special session proposals: 30 May 2027\, 
+ 23:59 UTC+12 (assumed)\n  Tutorial proposals: 30 May 2027\, 23:59 UTC+12 (
+ assumed)\n  Early bird registration: 30 Jun 2027\, 23:59 UTC+12 (assumed)\
+ n  Special session and tutorial proposal notification: 30 Jun 2027\, 23:59
+  UTC+12 (assumed)\n  Camera ready: 15 Jul 2027\, 23:59 UTC+12 (assumed)\n\
+ nThe call for papers states no timezone. This is counted as UTC+12\, the e
+ arliest it could plausibly mean\, so the countdown runs out before the rea
+ l deadline rather than after it.\n\n6th edition. Abstract-only submissions
+  are for presentation without publication in the proceedings. The homepage
+  gives 30 June 2027 for special session proposals\, but the call for speci
+ al sessions says 30 May\; the earlier date is listed here.\n\nCall for pap
+ ers: https://pset.org/\nDetails: https://powersystemdeadlines.org/preview/
+ pr-50/conference/pset27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pset27-author_registration@powersystemdeadlines.org
+DTSTAMP:20261225T132048Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Registration due (23:59 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nRegistration due: 30 May 2027\, 23:59 UTC+12 (assumed)
+ \n\nConference: August 3-6\, 2027\nLocation: Kyoto\, Japan\nVenue: Kyoto I
+ nternational Conference Center\n\nAll dates:\n  Submission deadline (full 
+ papers and abstracts): 10 Apr 2027\, 23:59 UTC+12 (assumed)\n  Notificatio
+ n date: 10 May 2027\, 23:59 UTC+12 (assumed)\n  Registration due: 30 May 2
+ 027\, 23:59 UTC+12 (assumed)\n  Special session proposals: 30 May 2027\, 2
+ 3:59 UTC+12 (assumed)\n  Tutorial proposals: 30 May 2027\, 23:59 UTC+12 (a
+ ssumed)\n  Early bird registration: 30 Jun 2027\, 23:59 UTC+12 (assumed)\n
+   Special session and tutorial proposal notification: 30 Jun 2027\, 23:59 
+ UTC+12 (assumed)\n  Camera ready: 15 Jul 2027\, 23:59 UTC+12 (assumed)\n\n
+ The call for papers states no timezone. This is counted as UTC+12\, the ea
+ rliest it could plausibly mean\, so the countdown runs out before the real
+  deadline rather than after it.\n\n6th edition. Abstract-only submissions 
+ are for presentation without publication in the proceedings. The homepage 
+ gives 30 June 2027 for special session proposals\, but the call for specia
+ l sessions says 30 May\; the earlier date is listed here.\n\nCall for pape
+ rs: https://pset.org/\nDetails: https://powersystemdeadlines.org/preview/p
+ r-50/conference/pset27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pset27-session_proposal@powersystemdeadlines.org
+DTSTAMP:20261225T132048Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Special session proposals (23:59 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nSpecial session proposals: 30 May 2027\, 23:59 UTC+12 
+ (assumed)\n\nConference: August 3-6\, 2027\nLocation: Kyoto\, Japan\nVenue
+ : Kyoto International Conference Center\n\nAll dates:\n  Submission deadli
+ ne (full papers and abstracts): 10 Apr 2027\, 23:59 UTC+12 (assumed)\n  No
+ tification date: 10 May 2027\, 23:59 UTC+12 (assumed)\n  Registration due:
+  30 May 2027\, 23:59 UTC+12 (assumed)\n  Special session proposals: 30 May
+  2027\, 23:59 UTC+12 (assumed)\n  Tutorial proposals: 30 May 2027\, 23:59 
+ UTC+12 (assumed)\n  Early bird registration: 30 Jun 2027\, 23:59 UTC+12 (a
+ ssumed)\n  Special session and tutorial proposal notification: 30 Jun 2027
+ \, 23:59 UTC+12 (assumed)\n  Camera ready: 15 Jul 2027\, 23:59 UTC+12 (ass
+ umed)\n\nThe call for papers states no timezone. This is counted as UTC+12
+ \, the earliest it could plausibly mean\, so the countdown runs out before
+  the real deadline rather than after it.\n\n6th edition. Abstract-only sub
+ missions are for presentation without publication in the proceedings. The 
+ homepage gives 30 June 2027 for special session proposals\, but the call f
+ or special sessions says 30 May\; the earlier date is listed here.\n\nCall
+  for papers: https://pset.org/\nDetails: https://powersystemdeadlines.org/
+ preview/pr-50/conference/pset27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pset27-tutorial_proposal@powersystemdeadlines.org
+DTSTAMP:20261225T132048Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Tutorial proposals (23:59 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nTutorial proposals: 30 May 2027\, 23:59 UTC+12 (assume
+ d)\n\nConference: August 3-6\, 2027\nLocation: Kyoto\, Japan\nVenue: Kyoto
+  International Conference Center\n\nAll dates:\n  Submission deadline (ful
+ l papers and abstracts): 10 Apr 2027\, 23:59 UTC+12 (assumed)\n  Notificat
+ ion date: 10 May 2027\, 23:59 UTC+12 (assumed)\n  Registration due: 30 May
+  2027\, 23:59 UTC+12 (assumed)\n  Special session proposals: 30 May 2027\,
+  23:59 UTC+12 (assumed)\n  Tutorial proposals: 30 May 2027\, 23:59 UTC+12 
+ (assumed)\n  Early bird registration: 30 Jun 2027\, 23:59 UTC+12 (assumed)
+ \n  Special session and tutorial proposal notification: 30 Jun 2027\, 23:5
+ 9 UTC+12 (assumed)\n  Camera ready: 15 Jul 2027\, 23:59 UTC+12 (assumed)\n
+ \nThe call for papers states no timezone. This is counted as UTC+12\, the 
+ earliest it could plausibly mean\, so the countdown runs out before the re
+ al deadline rather than after it.\n\n6th edition. Abstract-only submission
+ s are for presentation without publication in the proceedings. The homepag
+ e gives 30 June 2027 for special session proposals\, but the call for spec
+ ial sessions says 30 May\; the earlier date is listed here.\n\nCall for pa
+ pers: https://pset.org/\nDetails: https://powersystemdeadlines.org/preview
+ /pr-50/conference/pset27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pset27-early_registration@powersystemdeadlines.org
+DTSTAMP:20261225T132048Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Early bird registration (23:59 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nEarly bird registration: 30 Jun 2027\, 23:59 UTC+12 (a
+ ssumed)\n\nConference: August 3-6\, 2027\nLocation: Kyoto\, Japan\nVenue: 
+ Kyoto International Conference Center\n\nAll dates:\n  Submission deadline
+  (full papers and abstracts): 10 Apr 2027\, 23:59 UTC+12 (assumed)\n  Noti
+ fication date: 10 May 2027\, 23:59 UTC+12 (assumed)\n  Registration due: 3
+ 0 May 2027\, 23:59 UTC+12 (assumed)\n  Special session proposals: 30 May 2
+ 027\, 23:59 UTC+12 (assumed)\n  Tutorial proposals: 30 May 2027\, 23:59 UT
+ C+12 (assumed)\n  Early bird registration: 30 Jun 2027\, 23:59 UTC+12 (ass
+ umed)\n  Special session and tutorial proposal notification: 30 Jun 2027\,
+  23:59 UTC+12 (assumed)\n  Camera ready: 15 Jul 2027\, 23:59 UTC+12 (assum
+ ed)\n\nThe call for papers states no timezone. This is counted as UTC+12\,
+  the earliest it could plausibly mean\, so the countdown runs out before t
+ he real deadline rather than after it.\n\n6th edition. Abstract-only submi
+ ssions are for presentation without publication in the proceedings. The ho
+ mepage gives 30 June 2027 for special session proposals\, but the call for
+  special sessions says 30 May\; the earlier date is listed here.\n\nCall f
+ or papers: https://pset.org/\nDetails: https://powersystemdeadlines.org/pr
+ eview/pr-50/conference/pset27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pset27-session_notification@powersystemdeadlines.org
+DTSTAMP:20261225T132048Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Special session and tutorial proposal notification (23:5
+ 9 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nSpecial session and tutorial proposal notification: 30
+  Jun 2027\, 23:59 UTC+12 (assumed)\n\nConference: August 3-6\, 2027\nLocat
+ ion: Kyoto\, Japan\nVenue: Kyoto International Conference Center\n\nAll da
+ tes:\n  Submission deadline (full papers and abstracts): 10 Apr 2027\, 23:
+ 59 UTC+12 (assumed)\n  Notification date: 10 May 2027\, 23:59 UTC+12 (assu
+ med)\n  Registration due: 30 May 2027\, 23:59 UTC+12 (assumed)\n  Special 
+ session proposals: 30 May 2027\, 23:59 UTC+12 (assumed)\n  Tutorial propos
+ als: 30 May 2027\, 23:59 UTC+12 (assumed)\n  Early bird registration: 30 J
+ un 2027\, 23:59 UTC+12 (assumed)\n  Special session and tutorial proposal 
+ notification: 30 Jun 2027\, 23:59 UTC+12 (assumed)\n  Camera ready: 15 Jul
+  2027\, 23:59 UTC+12 (assumed)\n\nThe call for papers states no timezone. 
+ This is counted as UTC+12\, the earliest it could plausibly mean\, so the 
+ countdown runs out before the real deadline rather than after it.\n\n6th e
+ dition. Abstract-only submissions are for presentation without publication
+  in the proceedings. The homepage gives 30 June 2027 for special session p
+ roposals\, but the call for special sessions says 30 May\; the earlier dat
+ e is listed here.\n\nCall for papers: https://pset.org/\nDetails: https://
+ powersystemdeadlines.org/preview/pr-50/conference/pset27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pset27-camera_ready@powersystemdeadlines.org
+DTSTAMP:20261225T132048Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027: Camera ready (23:59 UTC+12 (assumed))
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nCamera ready: 15 Jul 2027\, 23:59 UTC+12 (assumed)\n\n
+ Conference: August 3-6\, 2027\nLocation: Kyoto\, Japan\nVenue: Kyoto Inter
+ national Conference Center\n\nAll dates:\n  Submission deadline (full pape
+ rs and abstracts): 10 Apr 2027\, 23:59 UTC+12 (assumed)\n  Notification da
+ te: 10 May 2027\, 23:59 UTC+12 (assumed)\n  Registration due: 30 May 2027\
+ , 23:59 UTC+12 (assumed)\n  Special session proposals: 30 May 2027\, 23:59
+  UTC+12 (assumed)\n  Tutorial proposals: 30 May 2027\, 23:59 UTC+12 (assum
+ ed)\n  Early bird registration: 30 Jun 2027\, 23:59 UTC+12 (assumed)\n  Sp
+ ecial session and tutorial proposal notification: 30 Jun 2027\, 23:59 UTC+
+ 12 (assumed)\n  Camera ready: 15 Jul 2027\, 23:59 UTC+12 (assumed)\n\nThe 
+ call for papers states no timezone. This is counted as UTC+12\, the earlie
+ st it could plausibly mean\, so the countdown runs out before the real dea
+ dline rather than after it.\n\n6th edition. Abstract-only submissions are 
+ for presentation without publication in the proceedings. The homepage give
+ s 30 June 2027 for special session proposals\, but the call for special se
+ ssions says 30 May\; the earlier date is listed here.\n\nCall for papers: 
+ https://pset.org/\nDetails: https://powersystemdeadlines.org/preview/pr-50
+ /conference/pset27
+LOCATION:Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:One week until this submission deadline
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:One day until this submission deadline
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pset27-event@powersystemdeadlines.org
+DTSTAMP:20261225T132048Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270807
+TRANSP:TRANSPARENT
+SUMMARY:PSET 2027
+DESCRIPTION:International Conference on Power Systems and Electrical Techno
+ logy (PSET 2027)\n\nConference: August 3-6\, 2027\nLocation: Kyoto\, Japan
+ \nVenue: Kyoto International Conference Center\n\nAll dates:\n  Submission
+  deadline (full papers and abstracts): 10 Apr 2027\, 23:59 UTC+12 (assumed
+ )\n  Notification date: 10 May 2027\, 23:59 UTC+12 (assumed)\n  Registrati
+ on due: 30 May 2027\, 23:59 UTC+12 (assumed)\n  Special session proposals:
+  30 May 2027\, 23:59 UTC+12 (assumed)\n  Tutorial proposals: 30 May 2027\,
+  23:59 UTC+12 (assumed)\n  Early bird registration: 30 Jun 2027\, 23:59 UT
+ C+12 (assumed)\n  Special session and tutorial proposal notification: 30 J
+ un 2027\, 23:59 UTC+12 (assumed)\n  Camera ready: 15 Jul 2027\, 23:59 UTC+
+ 12 (assumed)\n\nThe call for papers states no timezone. This is counted as
+  UTC+12\, the earliest it could plausibly mean\, so the countdown runs out
+  before the real deadline rather than after it.\n\n6th edition. Abstract-o
+ nly submissions are for presentation without publication in the proceeding
+ s. The homepage gives 30 June 2027 for special session proposals\, but the
+  call for special sessions says 30 May\; the earlier date is listed here.\
+ n\nCall for papers: https://pset.org/\nDetails: https://powersystemdeadlin
+ es.org/preview/pr-50/conference/pset27
+LOCATION:Kyoto International Conference Center\, Kyoto\, Japan
+URL;VALUE=URI:https://pset.org/
+CATEGORIES:Power Systems,Power Electronics,Machines & Drives
+STATUS:CONFIRMED
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
