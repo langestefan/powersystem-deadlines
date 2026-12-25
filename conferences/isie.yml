@@ -58,7 +58,7 @@ editions:
     country: France
     venue: Pierre et Marie Curie Campus
     date: June 30 - July 3, 2027
-    verified: 2026-12-14
+    verified: 2026-12-25
     start: 2027-06-30
     end: 2027-07-03
     format: in-person
@@ -95,7 +95,7 @@ editions:
         date: '2027-04-15 23:59:59'
       - type: notification
         label: Work-in-progress paper acceptance notification
-        date: '2027-05-01 23:59:59'
+        date: '2027-04-15 23:59:59'
     note: >-
       36th edition, themed on industrial electronics for the energy transition
       and the digital transformation of industry.
@@ -124,3 +124,7 @@ editions:
         field: paper
         old: '2026-12-15'
         new: '2027-01-22'
+      - date: 2026-12-25
+        field: notification
+        old: '2027-05-01'
+        new: '2027-04-15'
