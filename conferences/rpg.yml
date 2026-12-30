@@ -23,7 +23,7 @@ editions:
     country: United Kingdom
     venue: 'IET Birmingham: Austin Court'
     date: May 26-27, 2027
-    verified: 2026-11-14
+    verified: 2026-12-30
     start: 2027-05-26
     end: 2027-05-27
     format: in-person
@@ -31,8 +31,8 @@ editions:
     submission_type: full-paper
     deadlines:
       - type: paper
-        label: Full paper submission
-        date: '2026-12-11 23:59:59'
+        label: Full paper submission (extended)
+        date: '2027-01-15 23:59:59'
         link: https://renewablepower.theiet.org/rpg-global-2027/call-for-submissions
       - type: notification
         label: Author notification
@@ -43,6 +43,11 @@ editions:
     note: >-
       RPG Global 2027. Full papers are peer reviewed and indexed in IET Inspec,
       IEEE Xplore and Ei Compendex.
+    changes:
+      - date: 2026-12-30
+        field: paper
+        old: 2026-12-11
+        new: 2027-01-15
 
   - year: 2027
     id: rpg-china27
